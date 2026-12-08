@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>国際ビジネスルーム · Melaleuca Sarangbang</title>
+<title>国際ビジネスルーム · メラルーカ 家族の輪</title>
 <meta name="description" content="このルームに入ると、すぐに本日からプロモーションや募集ができます。国と語言語を選び、オーバービュー動画と文言・カード・招待リンクをそのままご利用ください。">
 <meta name="theme-color" content="#0F2E22">
 <link rel="canonical" href="https://taeguad1-crypto.github.io/Mela1/ja/business/">
@@ -19,7 +19,7 @@
 <link rel="alternate" hreflang="ms" href="https://taeguad1-crypto.github.io/Mela1/ms/business/">
 <link rel="alternate" hreflang="x-default" href="https://taeguad1-crypto.github.io/Mela1/business/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="国際ビジネスルーム · Melaleuca Sarangbang">
+<meta property="og:title" content="国際ビジネスルーム · メラルーカ 家族の輪">
 <meta property="og:description" content="このルームに入ると、すぐに本日からプロモーションや募集ができます。国と語言語を選び、オーバービュー動画と文言・カード・招待リンクをそのままご利用ください。">
 <meta property="og:image" content="../../assets/global/hero-og.jpg">
 <meta property="og:locale" content="ja_JP">
@@ -30,7 +30,7 @@
   --gold:#B57E45;--gold2:#EAD8BD;--gold3:#7A5123;
   --ink:#1D2620;--muted:#57645B;--line:rgba(28,59,43,.14);
   --shadow:0 26px 60px rgba(10,33,24,.16);--shadow-sm:0 10px 26px rgba(10,33,24,.10);
-  --serif:"Cormorant Garamond","Noto Serif KR","Nanum Myeongjo",Georgia,serif;
+  --serif:"Plus Jakarta Sans","Pretendard","Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif;
   --sans:"Plus Jakarta Sans","Pretendard","Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif;
   --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
 }
@@ -44,7 +44,7 @@ button{font:inherit;cursor:pointer}
 .serif{font-family:var(--serif)}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold3);font-weight:700;margin:0 0 14px}
 .eyebrow:before{content:"";width:26px;height:1px;background:var(--gold)}
-h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.015em;line-height:1.16;margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:-.02em;line-height:1.2;margin:0;font-variant-numeric:lining-nums}
 h2{font-size:clamp(26px,3.4vw,42px)}
 h3{font-size:clamp(18px,2vw,22px)}
 p{margin:0}
@@ -70,8 +70,11 @@ section{position:relative}
 .top-in{display:flex;align-items:center;gap:10px;height:62px}
 .home{width:38px;height:38px;border-radius:11px;border:1px solid var(--line);display:grid;place-items:center;color:var(--forest);flex:0 0 auto}
 .brand{display:flex;align-items:center;gap:9px;min-width:0}
-.brand img{height:30px;width:auto}
-.brand b{font-family:var(--serif);font-size:17px;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bsym{width:34px;height:34px;border-radius:11px;background:linear-gradient(145deg,#0A2118,#1f4c38);display:grid;place-items:center;flex:0 0 auto}
+.bsym svg{width:22px;height:22px;display:block}
+.btxt{min-width:0;display:block}
+.brand b{display:block;font-family:var(--sans);font-variant-numeric:lining-nums;font-weight:800;font-size:15px;letter-spacing:-.01em;line-height:1.16;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:190px}
+.brand small{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.01em;line-height:1.25;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:200px}
 .top-act{margin-left:auto;display:flex;align-items:center;gap:6px}
 .top-act .cta{background:var(--gold);color:#20180A;font-weight:800;font-size:13px;padding:10px 16px;border-radius:999px;white-space:nowrap}
 .top-act .mini{padding:9px 12px;border-radius:999px;border:1px solid var(--line);font-size:12.5px;font-weight:700;color:var(--forest);white-space:nowrap}
@@ -80,12 +83,15 @@ section{position:relative}
 .langsel:after{content:"▾";position:absolute;right:10px;top:50%;transform:translateY(-50%);font-size:10px;color:var(--gold3);pointer-events:none}
 .toc-btn{padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;font-size:12.5px;font-weight:800;color:var(--forest);white-space:nowrap}
 .toc-ico{display:none;font-size:16px;line-height:1}
-@media(max-width:600px){.brand b{display:none}.toc-lbl{display:none}.toc-ico{display:block}
-  .top-act .cta{font-size:11.5px;padding:8px 11px}.langsel select{font-size:11px;padding:7px 18px 7px 8px}.toc-btn{padding:8px 11px}}
+@media(max-width:600px){.toc-lbl{display:none}.toc-ico{display:block}
+  .top-act .cta{display:none}
+  .bsym{width:29px;height:29px;border-radius:9px}.bsym svg{width:19px;height:19px}
+  .brand b{font-size:12px;max-width:112px;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.2}
+  .brand small{font-size:8px;max-width:116px;white-space:normal;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+  .langsel select{font-size:10.5px;padding:7px 16px 7px 7px}.toc-btn{padding:8px 10px}}
 @media(max-width:820px){
   .home{display:none}
-  .brand b{font-size:15px}
-  .brand img{height:26px}
+  .brand b{font-size:14px}
   .top-act .mini{display:none}
   .top-act .cta{font-size:12px;padding:9px 13px}
   .langsel select{font-size:12px;padding:8px 22px 8px 10px}
@@ -93,7 +99,7 @@ section{position:relative}
 @media(max-width:430px){
   .brand small{display:none}
   .top-in{gap:6px;height:58px}
-  .brand b{font-size:13.5px}
+  .brand b{font-size:12.5px}
   .top-act{gap:4px}
   .top-act .cta{font-size:11.5px;padding:8px 10px}
   .langsel select{font-size:11px;padding:7px 18px 7px 8px}
@@ -158,7 +164,7 @@ video::cue{background:rgba(6,24,17,.74);color:#FDFBF2;font-size:15px;line-height
 /* stats */
 .stats{position:relative;z-index:2;background:rgba(6,24,17,.55);border-top:1px solid rgba(231,213,172,.22);backdrop-filter:blur(6px)}
 .stats-in{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:18px 0}
-.stats b{display:block;font-family:var(--serif);font-size:clamp(20px,2.4vw,30px);color:var(--gold2)}
+.stats b{display:block;font-family:var(--serif);font-variant-numeric:lining-nums;font-size:clamp(20px,2.4vw,30px);color:var(--gold2);letter-spacing:-.01em}
 .stats span{font-size:11.5px;color:#D6DCCF;letter-spacing:.02em}
 @media(max-width:620px){.stats-in{grid-template-columns:repeat(2,1fr);row-gap:14px}}
 
@@ -420,15 +426,157 @@ footer b{color:#EFEBDD}
 .mkt .go.sub{margin-top:6px;background:var(--sand);color:var(--forest);font-size:12px}
 .vid .frame img.nat{width:100%;height:100%;object-fit:cover;opacity:.9}
 .vid .frame .vtag{position:absolute;left:12px;bottom:12px;background:rgba(18,38,28,.78);color:#FAF8F3;font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px;letter-spacing:.04em}
+
+/* host presenter */
+.hostsec{background:linear-gradient(180deg,#FBF8EE 0%,#F3EFE0 100%)}
+.host-stage{display:grid;grid-template-columns:1.35fr .9fr;gap:18px;align-items:stretch;margin-top:8px}
+.host-slide{position:relative;background:#0C2A1F;border-radius:20px;overflow:hidden;min-height:320px;border:1px solid rgba(20,60,44,.18)}
+.host-slide .hs-img{position:relative;height:150px;overflow:hidden}
+.host-slide .hs-img img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92}
+.host-slide .hs-img:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,26,18,.05),rgba(8,26,18,.85))}
+.host-slide .hs-tag{position:absolute;left:14px;bottom:10px;font-size:11px;font-weight:800;letter-spacing:.12em;color:#E6C98B;text-transform:uppercase}
+.host-slide .hs-txt{padding:16px 20px 22px;color:#FBF8EE}
+.host-slide .hs-txt b{display:block;font-size:20px;line-height:1.25;margin-bottom:10px;color:#FBF8EE}
+.host-slide .hs-txt ul{margin:0;padding-left:18px;display:grid;gap:7px}
+.host-slide .hs-txt li{font-size:14px;line-height:1.45;color:#CBD8CB}
+.host-slide.hs-in{animation:hsIn .45s ease both}
+@keyframes hsIn{from{opacity:.2;transform:translateY(6px)}to{opacity:1;transform:none}}
+.host-side{background:#FFFDF6;border:1px solid var(--line);border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:10px;min-height:320px}
+.host-char{flex:1;display:grid;place-items:center;min-height:210px}
+.host-char svg{width:100%;max-width:230px;height:auto;overflow:visible}
+.host-char .eye{transform-box:fill-box;transform-origin:center;animation:blink 5.4s infinite}
+.host-char .eye-r{animation-delay:.12s}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+.host-char .arm-l,.host-char .arm-r{transform-box:view-box;transform-origin:130px 180px;transition:transform .5s cubic-bezier(.4,.1,.2,1)}
+.host-char.g-wave .arm-r{animation:wave 1.1s ease-in-out infinite;transform-origin:156px 176px}
+@keyframes wave{0%,100%{transform:rotate(0)}30%{transform:rotate(-118deg)}55%{transform:rotate(-94deg)}80%{transform:rotate(-116deg)}}
+.host-char.g-present .arm-l{transform:rotate(12deg) translateY(-4px)}
+.host-char.g-present .arm-r{transform:rotate(-12deg) translateY(-4px)}
+.host-char.g-point .arm-r{transform:rotate(-52deg) translateY(-10px)}
+.host-char.g-clasp .arm-l{transform:rotate(18deg) translateX(10px)}
+.host-char.g-clasp .arm-r{transform:rotate(-18deg) translateX(-10px)}
+.host-caption{margin:0;font-size:14.5px;line-height:1.55;color:#243B30;min-height:66px;background:#F7F2E2;border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:10px 12px}
+.host-badge{align-self:flex-start;background:var(--gold);color:#20180A;border:0;border-radius:999px;padding:9px 14px;font-weight:800;font-size:12.5px}
+.host-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.host-bar button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 15px;font-weight:800;font-size:13px;color:var(--forest);cursor:pointer}
+.host-bar .host-play{background:var(--forest);color:#F6EBD2;border-color:var(--forest)}
+.host-bar .host-mic[data-state="rec"]{background:#B33A3A;color:#fff;border-color:#B33A3A}
+.host-bar .host-mic[data-state="on"]{background:#1E6A4A;color:#fff;border-color:#1E6A4A}
+.host-ask{display:flex;gap:6px;flex:1;min-width:220px}
+.host-ask input{flex:1;min-width:0;border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:13.5px;background:#fff;color:var(--ink)}
+.host-ask button{border:1px solid var(--forest);background:var(--forest);color:#F6EBD2;border-radius:999px;padding:10px 16px;font-weight:800;font-size:13px}
+.host-status{font-size:12px;color:var(--muted)}
+.host-topics{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.host-topics .hchip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 15px;font-size:13px;font-weight:700;color:#1D3A2B;cursor:pointer}
+.host-topics .hchip:hover{border-color:var(--gold);color:#8A5A1E}
+.host-note{margin-top:14px;font-size:11.5px;line-height:1.6;color:var(--muted)}
+@media(max-width:820px){
+  .host-stage{grid-template-columns:1fr}
+  .host-slide{min-height:0}
+  .host-side{min-height:0;padding:12px}
+  .host-char{min-height:150px}
+  .host-char svg{max-width:170px}
+  .host-caption{font-size:13.5px;min-height:0}
+  .host-bar button{padding:9px 12px;font-size:12px}
+  .host-ask{min-width:100%;order:5}
+}
+
+
+/* ---------- 2026-12-08 additions ---------- */
+.cuts{background:var(--ivory);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cutbar{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.cutsel{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cutsel span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold3);font-weight:700}
+.cutsel select{appearance:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 30px 9px 14px;font-size:13px;font-weight:700;color:var(--forest);max-width:100%}
+.cutgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cut{display:flex;flex-direction:column;gap:6px;padding:16px 15px;border-radius:16px;background:#fff;border:1px solid var(--line);min-width:0;transition:.18s}
+.cut:hover{border-color:var(--gold);box-shadow:0 12px 26px rgba(167,135,72,.16);transform:translateY(-2px)}
+.cut i{font-style:normal;font-size:10.5px;font-weight:900;letter-spacing:.14em;color:var(--gold3)}
+.cut b{font-family:var(--sans);font-size:13.5px;font-weight:800;color:var(--forest);line-height:1.3;overflow-wrap:anywhere}
+.cut em{font-style:normal;font-size:11px;color:var(--muted);overflow-wrap:anywhere;line-height:1.4}
+@media(max-width:760px){.cutgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* five films */
+.filmtabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:14px;scrollbar-width:none}
+.filmtabs::-webkit-scrollbar{display:none}
+.filmtabs button{flex:0 0 auto;padding:9px 14px;border-radius:999px;border:1px solid rgba(231,213,172,.34);background:transparent;color:#DDE4D8;font-size:12px;font-weight:700;white-space:nowrap}
+.filmtabs button.on{background:var(--gold);border-color:var(--gold);color:#20180A}
+.filmtabs button small{display:block;font-weight:600;font-size:10px;opacity:.75;margin-top:2px}
+.filmp{width:100%;max-width:760px;border-radius:22px;padding:6px}
+.filmp .player-in{border-radius:17px}
+.filmp video{aspect-ratio:16/9;object-fit:contain;background:#05130E;width:100%;display:block}
+.filmsubrow{display:flex;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-top:14px}
+.filmsubrow>span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold3);font-weight:700;padding-top:8px}
+.filmsubrow .subchips{justify-content:flex-start;margin-top:0}
+.filmnote{max-width:760px}
+@media(max-width:600px){.filmp{border-radius:16px;padding:4px}.filmp .player-in{border-radius:13px}}
+
+/* seven steps */
+.steps7{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.steps7 .step:last-child{grid-column:span 1}
+@media(max-width:980px){.steps7{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps7{grid-template-columns:minmax(0,1fr)}}
+
+/* leaders */
+.leadgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:6px}
+.ld{padding:14px 14px 12px;border-radius:14px;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;gap:7px;min-width:0}
+.ld b{font-size:13px;color:var(--forest);line-height:1.3}
+.ld small{font-size:10.5px;letter-spacing:.14em;font-weight:900;color:var(--gold3)}
+.ld .st{font-size:11.5px;color:var(--muted);line-height:1.45;min-height:32px}
+.ld .st.open{color:#8A6B35;font-weight:700}
+.ld .st.on{color:var(--forest);font-weight:700}
+.ld a{margin-top:auto;font-size:11.5px;font-weight:800;color:var(--forest);text-decoration:underline;text-underline-offset:3px}
+.leadget{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:22px}
+.leadget div{padding:14px;border-radius:14px;background:rgba(255,255,255,.55);border:1px solid var(--line);font-size:12.5px;line-height:1.55}
+.leadget b{display:block;font-size:10.5px;letter-spacing:.14em;color:var(--gold3);margin-bottom:6px}
+@media(max-width:980px){.leadgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.leadget{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.leadgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.leadget{grid-template-columns:minmax(0,1fr)}}
+
+/* team */
+.teamwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.teamcard{background:var(--ivory);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,26px);min-width:0}
+.teamrow{display:flex;gap:8px;flex-wrap:wrap}
+.teamrow input,.teamrow select{flex:1 1 140px;min-width:0;border:1px solid var(--line);border-radius:12px;padding:11px 13px;font-size:13.5px;background:#fff;font-family:var(--sans)}
+.teamrow button{flex:0 0 auto;border:0;border-radius:12px;padding:11px 18px;background:var(--forest);color:var(--gold2);font-weight:800;font-size:13px}
+.teamfield{display:block;margin-bottom:10px}
+.teamfield span{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold3);font-weight:800;margin-bottom:5px}
+.teamfield input{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 13px;font-size:14px;background:#fff;font-variant-numeric:lining-nums}
+.teambadge{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;background:var(--forest);color:var(--gold2);font-size:11.5px;font-weight:800}
+.teammid{font-size:12.5px;color:var(--muted);margin:2px 0 12px;overflow-wrap:anywhere}
+.teamlink{display:flex;gap:8px;align-items:center;margin-top:6px}
+.teamlink input{flex:1 1 auto;min-width:0;border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-size:12px;background:#fff;color:var(--ink)}
+.teamlink button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 13px;font-size:12px;font-weight:800;color:var(--forest)}
+.teammsg{font-size:12.5px;color:var(--muted);margin-top:10px;min-height:18px}
+.teammsg.err{color:#9B3B2E}
+.teammsg.ok{color:#26613F}
+.teamadmin{margin-top:18px;border-top:1px dashed var(--line);padding-top:14px}
+.teamadmin summary{cursor:pointer;font-size:12px;font-weight:800;color:var(--forest)}
+.adm table{width:100%;border-collapse:collapse;margin-top:12px;font-size:12px}
+.adm th,.adm td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.adm th{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold3)}
+.adm code{font-size:11.5px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:2px 5px}
+.adm .mini2{border:1px solid var(--line);background:#fff;border-radius:8px;padding:5px 8px;font-size:11px;font-weight:700;margin:2px 3px 2px 0}
+.price3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.price3 div{padding:18px;border-radius:16px;border:1px solid var(--line);background:#fff}
+.price3 b{display:block;font-size:15px;color:var(--forest);line-height:1.35}
+.price3 span{display:block;font-size:12px;color:var(--muted);margin-top:6px;line-height:1.5}
+.price3 .now{border-color:var(--gold);box-shadow:0 10px 24px rgba(167,135,72,.16)}
+.price3 em{display:inline-block;font-style:normal;font-size:10.5px;font-weight:900;letter-spacing:.12em;color:var(--gold3);margin-top:9px}
+@media(max-width:860px){.teamwrap{grid-template-columns:minmax(0,1fr)}.price3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.teamrow input,.teamrow select{flex:1 1 100%}.teamrow button{width:100%}}
+
+.cnguide .plan3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){.cnguide .plan3{grid-template-columns:minmax(0,1fr)}}
+
 </style>
 </head>
 <body>
 <header class="top">
   <div class="wrap top-in">
     <a class="home" href="../../" aria-label="home">⌂</a>
-    <a class="brand" href="../../">
-      <img src="../../melaleuca-logo-dark.svg" alt="Melaleuca">
-      <b>Melaleuca Sarangbang</b>
+    <a class="brand" href="../../" aria-label="メラルーカ 家族の輪">
+      <span class="bsym" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 27c0-7 4-11 10-12-1 8-4 12-10 12z" fill="#D6B36A" opacity=".9"/><path d="M16 27C16 20 12 16 6 15c1 8 4 12 10 12z" fill="#7FA98B"/><path d="M16 27V13" stroke="#FBF8EE" stroke-width="1.6" stroke-linecap="round"/><circle cx="16" cy="7.5" r="3" fill="#FBF8EE" opacity=".85"/></svg></span>
+      <span class="btxt"><b>メラルーカ 家族の輪</b><small>暮らしに寄り添うメラルーカのグローバルチーム</small></span>
     </a>
     <div class="top-act">
       <a class="cta" href="#k7">ご加入・ご相談</a>
@@ -455,10 +603,101 @@ footer b{color:#EFEBDD}
   </div>
 </section>
 
+
+<section class="pad cuts" id="shortcuts">
+  <div class="wrap">
+    <div class="shead">
+      <div><p class="eyebrow">あなたの国のための4つのショートカット</p><h2>国を選んですぐに始めましょう</h2></div>
+      <p class="lead">国を選んで、その市場のカタログ、今月のオファー、報酬プラン、会員登録を開いてください。</p>
+    </div>
+    <div class="cutbar">
+      <label class="cutsel"><span>国</span><select id="cutCountry" aria-label="国"><option value="US">United States</option><option value="CA">Canada</option><option value="MX">México</option><option value="KR">대한민국</option><option value="JP" selected>日本</option><option value="CN">中国</option><option value="TW">台灣</option><option value="HK">香港</option><option value="SG">Singapore</option><option value="MY">Malaysia</option><option value="PH">Philippines</option><option value="AU">Australia</option><option value="NZ">New Zealand</option><option value="GB">United Kingdom</option><option value="IE">Ireland</option><option value="DE">Deutschland</option><option value="AT">Österreich</option><option value="NL">Nederland</option><option value="PL">Polska</option><option value="LT">Lietuva</option></select></label>
+      <div class="cutgrid" data-default="JP"><a class="cut" data-cut="catalog" href="#" target="_blank" rel="noopener"><i>01</i><b>カタログ</b><em data-cuturl></em></a>
+<a class="cut" data-cut="specials" href="#" target="_blank" rel="noopener"><i>02</i><b>今月</b><em data-cuturl></em></a>
+<a class="cut" data-cut="plan" href="#" target="_blank" rel="noopener"><i>03</i><b>報酬プラン</b><em data-cuturl></em></a>
+<a class="cut" data-cut="join" href="#" target="_blank" rel="noopener"><i>04</i><b>登録する</b><em data-cuturl></em></a></div>
+    </div>
+    <p class="note">各リンクはその国の公式Melaleucaサイトを開きます。ローカルの通知がオファー、価格、条件を規定します。</p>
+  </div>
+</section>
+
+<section class="pad hostsec" id="host" data-assets="../../assets/global/">
+  <div class="wrap">
+    <div class="shead">
+      <div>
+        <p class="eyebrow">ガイドツアー</p>
+        <h2>この家のサランバンの案内役</h2>
+      </div>
+      <p class="lead">国と言語を合わせて案内し、話しかければ声で答えます。気になることはいつでもどうぞ。</p>
+    </div>
+    <div class="host-stage">
+      <div class="host-slide" aria-live="polite"></div>
+      <div class="host-side">
+        <div class="host-char" aria-hidden="true">
+          <svg viewBox="0 0 260 300">
+            <defs>
+              <linearGradient id="hgCoat" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#20503A"/><stop offset="1" stop-color="#123528"/>
+              </linearGradient>
+              <linearGradient id="hgSkin" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#F6D6BC"/><stop offset="1" stop-color="#E9BE9C"/>
+              </linearGradient>
+            </defs>
+            <ellipse class="shadow" cx="130" cy="288" rx="62" ry="9" fill="#0A2118" opacity=".18"/>
+            <!-- arms behind the body -->
+            <g class="arm-l">
+              <path d="M104 176 C88 196 82 222 84 246" stroke="url(#hgCoat)" stroke-width="19" stroke-linecap="round" fill="none"/>
+              <circle cx="84" cy="250" r="10" fill="url(#hgSkin)"/>
+            </g>
+            <g class="arm-r">
+              <path d="M156 176 C172 196 178 222 176 246" stroke="url(#hgCoat)" stroke-width="19" stroke-linecap="round" fill="none"/>
+              <circle cx="176" cy="250" r="10" fill="url(#hgSkin)"/>
+            </g>
+            <!-- body -->
+            <path d="M96 174 C96 162 110 154 130 154 C150 154 164 162 164 174 L172 268 C172 280 160 286 130 286 C100 286 88 280 88 268 Z" fill="url(#hgCoat)"/>
+            <path d="M130 158 L122 178 L130 196 L138 178 Z" fill="#F6EFDF" opacity=".92"/>
+            <path d="M124 170 L130 182 L136 170" stroke="#B0843F" stroke-width="2" fill="none"/>
+            <!-- neck + head -->
+            <rect x="119" y="132" width="22" height="26" rx="10" fill="#E9BE9C"/>
+            <ellipse cx="130" cy="98" rx="46" ry="48" fill="url(#hgSkin)"/>
+            <path d="M84 96 C84 58 104 42 130 42 C156 42 176 58 176 96 C170 78 158 68 130 68 C102 68 90 78 84 96 Z" fill="#2C3B33"/>
+            <path d="M86 92 C80 108 84 120 92 124 C88 112 88 100 90 92 Z" fill="#2C3B33"/>
+            <path d="M174 92 C180 108 176 120 168 124 C172 112 172 100 170 92 Z" fill="#2C3B33"/>
+            <!-- brows -->
+            <path d="M106 86 C112 82 120 82 126 86" stroke="#2C3B33" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+            <path d="M134 86 C140 82 148 82 154 86" stroke="#2C3B33" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+            <!-- eyes -->
+            <g class="eye eye-l"><ellipse cx="114" cy="99" rx="4.6" ry="5.4" fill="#20302A"/></g>
+            <g class="eye eye-r"><ellipse cx="146" cy="99" rx="4.6" ry="5.4" fill="#20302A"/></g>
+            <ellipse cx="104" cy="114" rx="7" ry="4" fill="#E8A98F" opacity=".5"/>
+            <ellipse cx="156" cy="114" rx="7" ry="4" fill="#E8A98F" opacity=".5"/>
+            <!-- mouth (lip-sync target) -->
+            <g transform="translate(130 130)"><g class="mouth"><ellipse cx="0" cy="0" rx="13" ry="5.2" fill="#7C3B33"/></g></g>
+            <!-- collar -->
+            <path d="M116 150 L130 166 L144 150" stroke="#F6EFDF" stroke-width="4" fill="none" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <p class="host-caption" aria-live="polite"></p>
+        <button class="host-badge" hidden>🔊 ウェルカムを聞く</button>
+      </div>
+    </div>
+    <div class="host-bar">
+      <button class="host-play" data-on="0"><span class="pp">▶</span><span>ツアー開始</span></button>
+      <button class="host-next">次のトピック</button>
+      <button class="host-mic" data-state="off" title="音声で質問">🎙 <span>音声で質問</span></button>
+      <form class="host-ask"><input type="text" placeholder="質問を入力" aria-label="質問を入力"><button type="submit">送信</button></form>
+      <span class="host-status" aria-live="polite"></span>
+    </div>
+    <div class="host-topics" hidden></div>
+    <p class="host-note">音声はリアルタイムで会話を変換するためだけに使用され、保存されることはありません。 · 収入は保証されません·これは独立販売員向けガイドであり、公式Melaleucaサイトではありません。</p>
+  </div>
+</section>
+
 <nav class="roomnav" id="roomnav">
   <div class="wrap">
     <a href="#k1">オーバービュー ・ 会社</a><a href="#k2">製品</a><a href="#k3">優待会員</a><a href="#k4">ディレクター ・ 報酬</a>
     <a href="#k5">IMEA グローバル</a><a href="#k6">12月イベント</a><a href="#k7">加入 ・ 相談</a>
+    <a href="#leaders">国のリーダー</a><a href="#team">チームアクセス</a>
   </div>
 </nav>
 
@@ -470,25 +709,37 @@ footer b{color:#EFEBDD}
     </div>
     <div class="ov-grid">
       <div>
-        <div class="player">
-          <div class="player-in">
-            <video id="film" playsinline muted loop preload="metadata" poster="../../assets/global/blueprint-poster.jpg">
-              <source src="../../assets/global/blueprint.mp4" type="video/mp4">
-              <track kind="subtitles" srclang="ko" label="한국어" src="../../assets/global/subs/ko.vtt">
-<track kind="subtitles" srclang="en" label="English" src="../../assets/global/subs/en.vtt">
-<track kind="subtitles" srclang="ja" label="日本語" src="../../assets/global/subs/ja.vtt">
-<track kind="subtitles" srclang="zh-Hant" label="繁體中文" src="../../assets/global/subs/zhHant.vtt">
-<track kind="subtitles" srclang="zh-Hans" label="简体中文" src="../../assets/global/subs/zhHans.vtt">
-<track kind="subtitles" srclang="es" label="Español" src="../../assets/global/subs/es.vtt">
-<track kind="subtitles" srclang="de" label="Deutsch" src="../../assets/global/subs/de.vtt">
-<track kind="subtitles" srclang="nl" label="Nederlands" src="../../assets/global/subs/nl.vtt">
-<track kind="subtitles" srclang="pl" label="Polski" src="../../assets/global/subs/pl.vtt">
-<track kind="subtitles" srclang="ms" label="Bahasa Melayu" src="../../assets/global/subs/ms.vtt">
-            </video>
-          </div>
-        </div>
-        <div class="subchips" id="subChips"><button data-href="https://taeguad1-crypto.github.io/Mela1/business/">한국어</button><button data-href="https://taeguad1-crypto.github.io/Mela1/en/business/">English</button><button data-href="https://taeguad1-crypto.github.io/Mela1/ja/business/" class="on">日本語</button><button data-href="https://taeguad1-crypto.github.io/Mela1/zh-tw/business/">繁體中文</button><button data-href="https://taeguad1-crypto.github.io/Mela1/zh-cn/business/">简体中文</button><button data-href="https://taeguad1-crypto.github.io/Mela1/es/business/">Español</button><button data-href="https://taeguad1-crypto.github.io/Mela1/de/business/">Deutsch</button><button data-href="https://taeguad1-crypto.github.io/Mela1/nl/business/">Nederlands</button><button data-href="https://taeguad1-crypto.github.io/Mela1/pl/business/">Polski</button><button data-href="https://taeguad1-crypto.github.io/Mela1/ms/business/">Bahasa Melayu</button></div>
-        <p class="deck">メンバー概要・ウェルネスの青写真 · 字幕10言語・韓国語原音</p>
+        <section class="pad " id="films">
+  <div class="wrap">
+    <div class="filmwrap">
+      <div class="filmtabs" role="tablist"><button data-part="0" class="on">1 · 会社<small>3:52</small></button>
+<button data-part="1" class="">2 · 日用品<small>3:39</small></button>
+<button data-part="2" class="">3 · 会員資格<small>3:39</small></button>
+<button data-part="3" class="">4 · ディレクターとプラン<small>4:14</small></button>
+<button data-part="4" class="">5 · 始める<small>3:52</small></button></div>
+      <div class="player filmp"><div class="player-in">
+        <video id="filmMain" controls playsinline preload="metadata" poster="../../assets/global/films/poster.jpg">
+          <source src="../../assets/global/films/part1-company.mp4" type="video/mp4">
+          <track kind="subtitles" srclang="ko" label="한국어" src="../../assets/global/films/subs/part1-company/ko.vtt">
+<track kind="subtitles" srclang="en" label="English" src="../../assets/global/films/subs/part1-company/en.vtt">
+<track kind="subtitles" srclang="ja" label="日本語" src="../../assets/global/films/subs/part1-company/ja.vtt">
+<track kind="subtitles" srclang="zh-Hant" label="繁體中文" src="../../assets/global/films/subs/part1-company/zhHant.vtt">
+<track kind="subtitles" srclang="zh-Hans" label="简体中文" src="../../assets/global/films/subs/part1-company/zhHans.vtt">
+<track kind="subtitles" srclang="es" label="Español" src="../../assets/global/films/subs/part1-company/es.vtt">
+<track kind="subtitles" srclang="de" label="Deutsch" src="../../assets/global/films/subs/part1-company/de.vtt">
+<track kind="subtitles" srclang="nl" label="Nederlands" src="../../assets/global/films/subs/part1-company/nl.vtt">
+<track kind="subtitles" srclang="pl" label="Polski" src="../../assets/global/films/subs/part1-company/pl.vtt">
+<track kind="subtitles" srclang="ms" label="Bahasa Melayu" src="../../assets/global/films/subs/part1-company/ms.vtt">
+        </video>
+      </div></div>
+      <div class="filmsubrow"><span>字幕の言語</span>
+        <div class="subchips" id="filmSubs"><button data-l="ko">한국어</button><button data-l="en">English</button><button data-l="ja">日本語</button><button data-l="zhHant">繁體中文</button><button data-l="zhHans">简体中文</button><button data-l="es">Español</button><button data-l="de">Deutsch</button><button data-l="nl">Nederlands</button><button data-l="pl">Polski</button><button data-l="ms">Bahasa Melayu</button><button data-l="off">字幕をオフ</button></div>
+      </div>
+      <p class="note filmnote">ナレーションは英語です · 収入は保証されません · これは独立したディストリビューターガイドであり、公式サイトではありません。</p>
+    </div>
+  </div>
+</section>
+
       </div>
       <div>
         <div class="ov-cards">
@@ -504,6 +755,16 @@ footer b{color:#EFEBDD}
         <p class="note">各国の概要ページでは、その国の言語の概要動画とブックレットをご覧いただけます。</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="pad" id="seven" style="background:var(--ivory);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="shead">
+      <div><h2>7つのステップ</h2></div>
+      <p class="lead">実践で効果的な7つの活動です。順番に進めることで、新しいパートナーが経験者と同じ道を歩むことができます。</p>
+    </div>
+    <div class="steps7"><div class="step"><i>01</i><b>知っている人をリストアップ</b><span>家族、友人、隣人、同僚。まだ判断しないでください。</span></div><div class="step"><i>02</i><b>アポイントを設定</b><span>15分間、一緒に過ごす時間を彼らの都合に合わせて。</span></div><div class="step"><i>03</i><b>概要を提示</b><span>5本の映画や公式資料を使って、会社とプランを説明します。</span></div><div class="step"><i>04</i><b>48時間以内にフォローアップ</b><span>質問に答え、次のステップを一緒に決めます。</span></div><div class="step"><i>05</i><b>目標を設定し、祝う</b><span>30日間の目標を書き、達成したら一緒に祝います。</span></div><div class="step"><i>06</i><b>公式トレーニングに参加</b><span>市場の公式トレーニングに、私たちのチームのオンボーディングを併せて行います。</span></div><div class="step"><i>07</i><b>製品を毎日使う</b><span>使用する人だけが、落ち着いて説明できます。</span></div></div>
   </div>
 </section>
 
@@ -606,6 +867,99 @@ footer b{color:#EFEBDD}
   </div>
 </section>
 
+<section class="pad" id="leaders" style="background:var(--sand)">
+  <div class="wrap">
+    <div class="shead">
+      <div><p class="eyebrow">国のリーダー</p><h2>各国に1人のリーダーを探しています</h2></div>
+      <p class="lead">国ごとに1つの席があります。その国の言語で説明し、メンバーをサポートする人です。</p>
+    </div>
+    <div class="leadgrid" id="leadGrid"><div class="ld" data-iso="US">
+  <small>US</small><b>United States</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="US">リーダーに応募する</a>
+</div><div class="ld" data-iso="CA">
+  <small>CA</small><b>Canada</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="CA">リーダーに応募する</a>
+</div><div class="ld" data-iso="MX">
+  <small>MX</small><b>México</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="MX">リーダーに応募する</a>
+</div><div class="ld" data-iso="KR">
+  <small>KR</small><b>대한민국</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="KR">リーダーに応募する</a>
+</div><div class="ld" data-iso="JP">
+  <small>JP</small><b>日本</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="JP">リーダーに応募する</a>
+</div><div class="ld" data-iso="CN">
+  <small>CN</small><b>中国</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="CN">リーダーに応募する</a>
+</div><div class="ld" data-iso="TW">
+  <small>TW</small><b>台灣</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="TW">リーダーに応募する</a>
+</div><div class="ld" data-iso="HK">
+  <small>HK</small><b>香港</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="HK">リーダーに応募する</a>
+</div><div class="ld" data-iso="SG">
+  <small>SG</small><b>Singapore</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="SG">リーダーに応募する</a>
+</div><div class="ld" data-iso="MY">
+  <small>MY</small><b>Malaysia</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="MY">リーダーに応募する</a>
+</div><div class="ld" data-iso="PH">
+  <small>PH</small><b>Philippines</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="PH">リーダーに応募する</a>
+</div><div class="ld" data-iso="AU">
+  <small>AU</small><b>Australia</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="AU">リーダーに応募する</a>
+</div><div class="ld" data-iso="NZ">
+  <small>NZ</small><b>New Zealand</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="NZ">リーダーに応募する</a>
+</div><div class="ld" data-iso="GB">
+  <small>GB</small><b>United Kingdom</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="GB">リーダーに応募する</a>
+</div><div class="ld" data-iso="IE">
+  <small>IE</small><b>Ireland</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="IE">リーダーに応募する</a>
+</div><div class="ld" data-iso="DE">
+  <small>DE</small><b>Deutschland</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="DE">リーダーに応募する</a>
+</div><div class="ld" data-iso="AT">
+  <small>AT</small><b>Österreich</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="AT">リーダーに応募する</a>
+</div><div class="ld" data-iso="NL">
+  <small>NL</small><b>Nederland</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="NL">リーダーに応募する</a>
+</div><div class="ld" data-iso="PL">
+  <small>PL</small><b>Polska</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="PL">リーダーに応募する</a>
+</div><div class="ld" data-iso="LT">
+  <small>LT</small><b>Lietuva</b>
+  <span class="st" data-st>·&nbsp;</span>
+  <a href="#k7" data-apply data-iso="LT">リーダーに応募する</a>
+</div></div>
+    <h3 style="margin-top:26px">リーダーが受け取るもの</h3>
+    <div class="leadget"><div><b>01</b>10言語の資料と5本の概要動画</div><div><b>02</b>トーキングガイドと相談ツール</div><div><b>03</b>7ステップのトレーニングとオンボーディング</div><div><b>04</b>あなたのメンバー番号を持つ招待リンク</div><div><b>05</b>個人チームアクセスコードと専用ルーム</div></div>
+    <p class="note">リーダーは自国で構築します。国境を越えた直接のスポンサーシップはありません。リーダーの個人情報は公開されません。収入は保証されません。</p>
+  </div>
+</section>
+
 <section class="pad dark" id="k5">
   <div class="wrap">
     <div class="shead"><div><p class="eyebrow">05 · GLOBAL BUSINESS · IMEA</p><h2>20か国をひとつの事業として</h2></div><p class="lead">MelaleucaはMarketing Executiveの皆様に国際ビジネスを構築する機会を提供します。国際独立事業者（IMEA）として承認されれば、本国以外の市場でも活動でき、各国支社とは別途契約と同意が必要です。</p></div>
@@ -673,11 +1027,67 @@ footer b{color:#EFEBDD}
   </div>
 </section>
 
+<section class="pad" id="team">
+  <div class="wrap">
+    <div class="shead">
+      <div><p class="eyebrow">チームアクセス</p><h2>あなたのチームアクセスコード</h2></div>
+      <p class="lead">すべてのパートナーには個人コードがあります。入室すると、あなたの名前とメンバー番号がこのルームの招待リンクと相談リファラーに流れます。</p>
+    </div>
+    <div class="teamwrap">
+      <div class="teamcard">
+        <div id="teamLogin">
+          <label class="teamfield"><span>アクセスコード</span>
+            <input id="teamCode" autocomplete="off" spellcheck="false" placeholder="SRB-XXXXXX"></label>
+          <div class="teamrow"><button type="button" id="teamGo">ログイン</button></div>
+        </div>
+        <div id="teamBody" hidden>
+          <span class="teambadge" id="teamPlan">·</span>
+          <div class="teammid" id="teamMeta"></div>
+          <label class="teamfield"><span>名前</span><input id="teamName" maxlength="40"></label>
+          <label class="teamfield"><span>Melaleucaメンバー番号</span><input id="teamMid" inputmode="numeric" maxlength="14"></label>
+          <div class="teamrow"><button type="button" id="teamSave">保存</button>
+            <button type="button" id="teamOut" style="background:#fff;color:var(--forest);border:1px solid var(--line)">サインアウト</button></div>
+          <label class="teamfield" style="margin-top:14px"><span>私の招待リンク</span></label>
+          <div class="teamlink"><input id="teamLink" readonly><button type="button" id="teamCopy">コピー</button></div>
+        </div>
+        <p class="teammsg" id="teamMsg"></p>
+
+        <details class="teamadmin">
+          <summary>管理者 · パートナーコード</summary>
+          <div class="adm">
+            <label class="teamfield" style="margin-top:12px"><span>管理者キー</span><input id="admKey" type="password" autocomplete="off"></label>
+            <div class="teamrow"><button type="button" id="admLoad">リストを読み込む</button></div>
+            <div id="admList"></div>
+            <div style="margin-top:14px" class="teamrow">
+              <input id="admName" placeholder="名前">
+              <input id="admMid" placeholder="Melaleucaメンバー番号" inputmode="numeric">
+              <select id="admCountry"><option value="US">United States</option><option value="CA">Canada</option><option value="MX">México</option><option value="KR">대한민국</option><option value="JP" selected>日本</option><option value="CN">中国</option><option value="TW">台灣</option><option value="HK">香港</option><option value="SG">Singapore</option><option value="MY">Malaysia</option><option value="PH">Philippines</option><option value="AU">Australia</option><option value="NZ">New Zealand</option><option value="GB">United Kingdom</option><option value="IE">Ireland</option><option value="DE">Deutschland</option><option value="AT">Österreich</option><option value="NL">Nederland</option><option value="PL">Polska</option><option value="LT">Lietuva</option></select>
+              <button type="button" id="admAdd">パートナーを追加</button>
+            </div>
+            <div id="admOut" class="teammsg"></div>
+          </div>
+        </details>
+      </div>
+      <div class="teamcard">
+        <p class="eyebrow">仕組み</p>
+        <h3>現在、すべてのチームメンバーが無料</h3>
+        <p class="note" style="margin-top:8px">すべてのチームメンバーは、今日無料のチームプランに参加しています。後で有料プランが通知と共に開放されます。それまでは請求されません。</p>
+        <div class="price3">
+          <div class="now"><b>チーム無料</b><span>今日のすべてのメンバー、すべての機能</span><em>現在利用中</em></div>
+          <div><b>月額15,000 KRW</b><span>約$11 · 有料プラン開始時</span><em>準備中、未請求</em></div>
+          <div><b>年額99,000 KRW</b><span>約$72 · 有料プラン開始時</span><em>準備中、未請求</em></div>
+        </div>
+        <p class="note">ドルの金額は為替レートによって変動します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     <div class="f-grid">
       <div>
-        <b style="font-family:var(--serif);font-size:18px">Melaleuca Sarangbang</b>
+        <b style="font-family:var(--serif);font-size:18px">メラルーカ 家族の輪</b>
         <p style="margin-top:8px">Sarangbangは、Melaleuca Executive Directorのクォン・ギイルが運営する独立した案内サイトです。</p>
         <p style="margin-top:10px">お問い合わせ · <a href="mailto:ccn21@naver.com">ccn21@naver.com</a> · カカオトーク ccn21</p>
         <p style="margin-top:6px"><a href="https://www.instagram.com/mela_kwon/" target="_blank" rel="noopener">インスタグラム @mela_kwon</a></p>
@@ -720,12 +1130,14 @@ footer b{color:#EFEBDD}
 <script>
 window.SB = {
   lang: "ja", base: "../../", referrer: "1611466936", inviteLink: "https://taeguad1-crypto.github.io/Mela1/ja/business/",
-  data: {"greeting": "国・製品・加入条件について、ここで即座にお答えします。ご希望であれば、加入手続きまで一緒にご案内いたします。", "topics": [{"id": "c1", "label": "Preferred Memberの条件"}, {"id": "c2", "label": "Directorになるには"}, {"id": "c3", "label": "製品のおすすめ"}, {"id": "c4", "label": "お客様の国の手続き"}, {"id": "c5", "label": "収益は保証されますか"}, {"id": "c6", "label": "ビジネスパートナーの違い"}, {"id": "c7", "label": "解約・変更"}], "faq": [{"id": "c1", "q": "Preferred Memberになるにはどうすればよいですか？", "a": "Melaleucaへのご入会は、既存会員のご紹介から始まります。各国の公式サイトで会員申請書をご記入いただき、毎月35 Product Pointsを満たすことにご同意いただくと、会員価格とリワードを受け取れます。会費と割引率は国によって異なります（例：米国 年19ドル、オーストラリア 年25オーストラリアドル）。下記の申請フォームをご送信いただければ、その国の手続きとご紹介者の接続まで整理してご案内いたします。", "kw": ["Preferred", "Memberになるにはどうすればよいですか", "member", "preferred", "우대", "회원", "入会", "会員", "会员", "membre", "miembro", "mitglied", "lid"]}, {"id": "c2", "q": "Directorになるにはどうすればよいですか？", "a": "Directorは最初のリーダーシップステップです。米国の資料を基準とすると、個人でご紹介いただいたお客様8名が最初の目標となり、その後Director 2・3、Senior Director、Executive Directorへと進みます。コミッションは、ご自身がご紹介されたお客様のpurchasesと組織の購入に対して、各国のプランに従って支払われます。金額と資格は国によって異なりますので、該当国の公式報酬プランをご確認ください。", "kw": ["Directorになるにはどうすればよいですか", "director", "디렉터", "ディレクター", "董事", "总监"]}, {"id": "c3", "q": "どの製品からお使いいただくとよいでしょうか？", "a": "よく始められる順序は、洗濯・キッチン用のEcoSense、シャワー後のRenew、そして必要に応じてPureティーツリーオイルやPeak Performance Packです。製品ラインナップは国によって販売品目が異なるため、公式サイトの該当国ストアでご確認ください。", "kw": ["どの製品からお使いいただくとよいでしょうか", "product", "제품", "製品", "产品", "producto", "produkt"]}, {"id": "c4", "q": "お客様の国でも加入できますか？", "a": "Melaleucaは、アメリカ・カナダ・メキシコ・イギリス・アイルランド・オランダ・ドイツ・オーストリア・ポーランド・リトアニア・オーストラリア・ニュージーランド・シンガポール・マレーシア・日本・韓国・中国・台湾・香港・フィリピンで展開しています。中国は別法人とドメインで運営されているため手続きが異なります。オープン国セクションで該当国のカードを開くと、公式サイトとお問い合わせ先をご確認いただけます。", "kw": ["お客様の国でも加入できますか", "country", "국가", "나라", "国", "país", "land"]}, {"id": "c5", "q": "収入は保証されますか？", "a": "いいえ。Melaleucaビジネスの収入は活動と市場によって異なり、いかなる金額も保証されません。会社資料によると、購入者の大半（約81％）は製品のみを購入するお客様です。本業を続けながら空き時間に始めることをお勧めします。", "kw": ["収入は保証されますか", "income", "수익", "수입", "収入", "收入", "ingreso", "einkommen"]}, {"id": "c6", "q": "優待会員とビジネスパートナーは何が違いますか？", "a": "優待会員は、製品を会員価格で購入するお客様です。ビジネスパートナー（Marketing Executive）は、同じ会員資格に加え、ご紹介したお客様の購入に対するコミッションを受け取ります。在庫・販売・配送・回収はMelaleucaが直接行うため、パートナーが在庫を抱えて販売することはありません。", "kw": ["優待会員とビジネスパートナーは何が違いますか", "partner", "파트너", "ビジネス", "partner", "socio"]}, {"id": "c7", "q": "招待リンクはどのように使いますか？", "a": "パートナーセクションの招待状で言語を選び、文言をコピーして知人に送れば完了です。リンクを開いた方は自分の言語でサイトをご覧になれ、申請書を送信すると招待コードが一緒に受理されます。", "kw": ["招待リンクはどのように使いますか", "invite", "초대", "招待", "邀请", "invitación", "einladung"]}, {"id": "c8", "q": "メンバーシップを解約または変更するには？", "a": "メンバーシップの解約・保留、バックアップオーダーの変更、決済カードや住所の変更は、マイページで行うか、Melaleuca Korea カスタマーセンター（1544-3600）へご依頼ください。解約後でも既に決済済みの注文は通常通り配送され、再加入は再度ご紹介を受けて進めます。このサイトは解約手続きを代行いたしません。", "kw": ["メンバーシップを解約または変更するには", "cancel", "해지", "변경", "解約", "取消", "cancelar", "kündigen"]}, {"id": "c9", "q": "配送・返品はどのようになりますか？", "a": "配送と返品は各国の公式サイトおよび支社のポリシーに従います。韓国では35ポイント以上のご注文で送料無料となり、製品に問題がある場合はカスタマーセンター（1544-3600）へお問い合わせください。国ごとに期間や条件が異なるため、該当国の公式案内をご確認ください。", "kw": ["配送・返品はどのようになりますか", "shipping", "배송", "반품", "配送", "退货", "envío", "versand"]}, {"id": "c10", "q": "海外で国際事業（IMEA）もできますか？", "a": "Melaleuca はマーケティングエグゼクティブの方すべてに国際ビジネスの機会を提供します。国際独立事業者（IMEA）は、18歳以上の大韓民国在住者で、Melaleuca Korea と契約し、活動する各国支社と別途契約・同意を行います。国別に承認された製品と資料のみ使用でき、未承認製品の国間直接輸入・販売は禁止されています。インセンティブは各国の要件を満たした場合に支給され、輸入は保証されません。", "kw": ["もできますか", "海外で国際事業", "IMEA", "imea", "international", "국제", "国際", "国际", "internacional"]}], "markets": [{"iso": "US", "name": "United States", "en": "United States", "region": "americas", "langs": ["EN", "ES"], "url": "https://www.melaleuca.com/", "phone": "+1 208-522-0870", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "CA", "name": "Canada", "en": "Canada", "region": "americas", "langs": ["EN", "FR"], "url": "https://ca.melaleuca.com/", "phone": "+1 800-282-3000", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "MX", "name": "México", "en": "Mexico", "region": "americas", "langs": ["ES"], "url": "https://mx.melaleuca.com/", "phone": "+52 55-8869-4480", "email": "soporte@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "KR", "name": "대한민국", "en": "Korea", "region": "asia", "langs": ["KO"], "url": "https://kr.melaleuca.com/", "phone": "+82 1544-3600", "email": "wellness@melaleuca.com", "note": "", "hash": "멜라루카", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "JP", "name": "日本", "en": "Japan", "region": "asia", "langs": ["JA"], "url": "https://jp.melaleuca.com/", "phone": "0120-515-055", "email": "japan@melaleuca.com", "note": "", "hash": "メラルーカ", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "CN", "name": "中国", "en": "China", "region": "asia", "langs": ["ZH"], "url": "https://www.melaleuca.com.cn/", "phone": "+86 21-2607-4000", "email": "melaservice9@melaleuca.com.cn", "note": "中国は別法人およびドメイン(melaleuca.com.cn)で運営されており、制度と加入手続きが他国とは異なります。", "hash": "美乐家", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "TW", "name": "台灣", "en": "Taiwan", "region": "asia", "langs": ["ZH-TW"], "url": "https://tw.melaleuca.com/home", "phone": "+886 2-8787-5442", "email": "melaservice@melaleuca.com", "note": "", "hash": "美樂家", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "HK", "name": "香港", "en": "Hong Kong", "region": "asia", "langs": ["ZH-HK"], "url": "https://hk.melaleuca.com/home", "phone": "+852 2577-5266", "email": "hkinfo@melaleuca.com", "note": "", "hash": "美樂家", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "SG", "name": "Singapore", "en": "Singapore", "region": "asia", "langs": ["EN", "ZH"], "url": "https://sg.melaleuca.com/", "phone": "+65 6737-0020", "email": "singapore@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "MY", "name": "Malaysia", "en": "Malaysia", "region": "asia", "langs": ["EN", "ZH", "MS"], "url": "https://malaysia.melaleuca.com/", "phone": "1-800-182-182", "email": "csmalaysia@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "PH", "name": "Philippines", "en": "Philippines", "region": "asia", "langs": ["EN"], "url": "https://ph.melaleuca.com/", "phone": "+63 2-8537-9070", "email": "customerserviceph@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "AU", "name": "Australia", "en": "Australia", "region": "oceania", "langs": ["EN"], "url": "https://australia.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "NZ", "name": "New Zealand", "en": "New Zealand", "region": "oceania", "langs": ["EN"], "url": "https://newzealand.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "GB", "name": "United Kingdom", "en": "United Kingdom", "region": "europe", "langs": ["EN"], "url": "https://uk.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutuk@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "IE", "name": "Ireland", "en": "Ireland", "region": "europe", "langs": ["EN"], "url": "https://ie.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutie@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "DE", "name": "Deutschland", "en": "Germany", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "+49 6105 9802401", "email": "germany@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "AT", "name": "Österreich", "en": "Austria", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "0800 123-44-22", "email": "austria@melaleuca.com", "note": "オーストリアはドイツのサイト(de.melaleuca.com)にリンクしています。", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "NL", "name": "Nederland", "en": "Netherlands", "region": "europe", "langs": ["NL"], "url": "https://nl.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutnl@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "PL", "name": "Polska", "en": "Poland", "region": "europe", "langs": ["PL"], "url": "https://pl.melaleuca.com/", "phone": "800-007-120", "email": "poland@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "LT", "name": "Lietuva", "en": "Lithuania", "region": "europe", "langs": ["LT"], "url": "https://lt.melaleuca.com/", "phone": "+49 6105 9802800", "email": "customerservice@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}], "marketIsos": ["US", "CA", "MX", "KR", "JP", "CN", "TW", "HK", "SG", "MY", "PH", "AU", "NZ", "GB", "IE", "DE", "AT", "NL", "PL", "LT"], "products": [{"id": "p1", "name": "EcoSense · MelaPower 9X", "title": "9倍濃縮洗濯洗剤", "usage": "粉末の代わりに液体キャップ1つで、タンパク質・デンプン・色落ちそれぞれを狙った3種類の酵素が汚れを落とします。", "img": "../../assets/global/product-melapower.png", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent", "tags": ["#EcoSense", "#MelaPower", "#laundry"]}, {"id": "p2", "name": "EcoSense", "title": "濃縮ホームクリーニング", "usage": "濃縮洗浄剤1本でスプレー12本分です。植物由来・生分解性成分でキッチンとバスルームを軽く拭き取れます。", "img": "../../assets/global/product-ecosense.jpg", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning", "tags": ["#EcoSense", "#homecare"]}, {"id": "p3", "name": "Renew®", "title": "インテンシブ スキン セラピー", "usage": "シャワー後3分以内に全身に薄く塗布します。臨床試験2回で、皮膚の保湿バリアが代表ブランドより17倍よく回復したと報告されています。", "img": "../../assets/global/product-renew.png", "link": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy", "tags": ["#Renew", "#skincare"]}, {"id": "p4", "name": "Pure™ Essential Oils", "title": "Melaleucaオイルから始まった香り", "usage": "1985年の最初の製品から続くティーツリー（Melaleuca）オイルです。手のひらに一滴、または夜のディフューザーに二、三滴お使いください。", "img": "../../assets/global/product-oils.png", "link": "https://australia.melaleuca.com/productstore/essential-oils", "tags": ["#MelaleucaOil", "#EssentialOils", "#teatree"]}, {"id": "p5", "name": "Peak Performance Pack", "title": "6種類のデイリーサプリメント", "usage": "朝食の横に1パック。フリーラジカルとバランスの取れた栄養を狙ったデイリールーティンです。", "img": "../../assets/global/nature-europe.jpg", "link": "https://www.melaleuca.com/productstore/supplements/peak-performance", "tags": ["#Vitality", "#supplements"]}, {"id": "p6", "name": "GC Control", "title": "低糖質プロテインシェイク", "usage": "午後3時のおやつ代わりに1杯。56日間の臨床試験で、エネルギー・疲労・食欲の項目が改善されたと報告されています。", "img": "../../assets/global/nature-oceania.jpg", "link": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake", "tags": ["#GCControl", "#shake"]}], "portals": {"KR": ["kakao", "naverblog"], "JP": ["line", "x"], "CN": ["wechat", "xiaohongshu"], "TW": ["line", "facebook"], "HK": ["whatsapp", "facebook"], "SG": ["whatsapp", "facebook"], "MY": ["whatsapp", "facebook", "tiktok"], "US": ["facebook", "youtube", "reddit"], "CA": ["facebook", "youtube", "reddit"], "MX": ["facebook", "whatsapp"], "GB": ["facebook", "whatsapp", "youtube"], "IE": ["facebook", "whatsapp"], "DE": ["facebook", "whatsapp", "google"], "AT": ["facebook", "whatsapp"], "NL": ["facebook", "whatsapp"], "PL": ["facebook", "youtube"], "LT": ["facebook", "instagram"], "AU": ["facebook", "youtube"], "NZ": ["facebook", "youtube"], "PH": ["facebook", "tiktok"]}, "portalNames": {"instagram": "Instagram", "blog": "Blog / 네이버", "x": "X", "reddit": "Reddit", "xiaohongshu": "小紅書", "whatsapp": "WhatsApp", "facebook": "Facebook", "youtube": "YouTube Shorts", "line": "LINE", "kakao": "KakaoTalk", "wechat": "微信", "tiktok": "TikTok", "google": "Google Business"}, "langCodes": ["ko", "en", "ja", "zhHant", "zhHans", "es", "de", "nl", "pl", "ms"], "labelProduct": "製品ストーリー（日常活用）", "labelBusiness": "ビジネスストーリー（会社・制度）", "bizTitle": "ご紹介が積み重なるとディレクターになれます", "bizLine": "Melaleucaの報酬構造は、自分がご紹介したお客様と組織がご紹介したお客様が継続してご購入されている限り、毎月続きます。ディレクターは、その構造における最初のリーダーシップステージです。", "bizPrefix": "企業理念", "businessBlocks": ["1985年、アイダホ州で始まった6つのトータルウェルネス。", "会員価格 30〜50%割引 · 米国基準の定価に対して30〜50%割引。オーストラリアは20〜40%で、国によって異なります。", "米国資料に基づき、個人のご紹介8名が最初の目標となります。その後、ディレクター2・3へと進みます。", "MelaleucaはMarketing Executiveの皆様に国際ビジネスを構築する機会を提供します。国際独立事業者（IMEA）として承認されれば、本国以外の市場でも活動でき、各国支社とは別途契約と同意が必要です。", "すべてのお客様は、他のお客様のご紹介から始まります。広告ではなく、人が架け橋となります。"], "slotLines": {"09": "朝9時・一日を始める製品", "12": "昼12時・家事の合間のひとコマ", "15": "午後3時・午後のリセット", "18": "夕方6時・帰宅した家の香り", "21": "夜9時・就寝前のルーティン"}, "cta": "国と言語はコメント・プロフィールリンクでご確認ください。", "ctaShort": "Melaleuca Sarangbang", "blogTitlePrefix": "日常で使う製品から始めます", "copyLabel": "招待文をコピー", "tags": {"wellness": "ウェルネス"}, "inviteBodies": {"ko": "안녕하세요, 멜라루카 이그제큐티브 디렉터 권기일입니다.\n\n제가 오래 써 온 멜라루카 제품과 회원 제도를 정리한 사랑방을 열었습니다. 20개국 공식 사이트와 국가별 가입 절차, 85초 소개 영상이 한곳에 있습니다.\n\n궁금하시면 아래 링크에서 편하신 언어로 보시고, 원하시는 국가를 남겨 주세요. 제가 그 나라 절차로 안내드리겠습니다.\n\n{link}", "en": "Hello, this is Kiil Kwon, a Melaleuca Executive Director.\n\nI have opened Sarangbang, a small house that gathers the Melaleuca products I have used for years and the membership system behind them — official sites for 20 markets, enrollment steps by country, and an 85-second introduction.\n\nIf you are curious, open the link below in the language you prefer and leave the country you would like to start in. I will walk you through that market's steps.\n\n{link}", "ja": "こんにちは、Melaleuca Executive Directorのクォン・ギイルです。\n\n私が長年愛用してきたMelaleucaの製品と会員制度をまとめたSarangbangを開設しました。20カ国の公式サイトと国別の加入手続き、85秒の紹介動画が一緒にあります。\n\nご興味がおありでしたら、下記のリンクからお好きな言語でご覧いただき、ご希望の国をお知らせください。その国の手続きでご案内いたします。\n\n{link}", "zhHant": "您好，我是 Melaleuca Executive Director 權基一。\n\n我開啟了整理我長期使用的 Melaleuca 產品與會員制度的 Sarangbang。這裡集結了 20 個國家的官方網站、各國加入流程以及 85 秒介紹影片。\n\n若您有興趣，請從下方連結以您習慣的語言查看，並告知我您想了解的國家。我將為您引導該國的加入流程。\n\n{link}", "zhHans": "您好，我是 Melaleuca Executive Director 权기일。\n\n我开设了一个整理了我长期使用的 Melaleuca 产品和会员制度的Sarangbang。这里汇集了20个国家的官方网站、各国的注册流程以及85秒的介绍视频。\n\n如果您感兴趣，请在下面的链接中选择您方便的语言查看，并留下您想要的国家。我将按照该国的流程为您指引。\n\n{link}", "es": "Hola, soy Kwon Ki-il, Executive Director de Melaleuca.\n\nHe abierto una Sarangbang donde he recopilado los productos de Melaleuca que he usado durante mucho tiempo y el sistema de membresía. Encontrarás los sitios oficiales de 20 países, los procedimientos de registro por país y un video de presentación de 85 segundos, todo en un solo lugar.\n\nSi tienes curiosidad, visita el enlace a continuación en el idioma que prefieras y déjanos el país que deseas. Te guiaré a través del proceso de ese país.\n\n{link}", "de": "Sehr geehrte Damen und Herren, mein Name ist Kwon Ki-il, Executive Director bei Melaleuca.\n\nIch habe einen Sarangbang eingerichtet, in dem ich die von mir seit langem genutzten Melaleuca‑Produkte und das Mitgliedschaftsprogramm zusammengefasst habe. Dort finden Sie die offiziellen Websites von 20 Ländern, die jeweiligen Anmeldeverfahren sowie ein 85‑Sekunden‑Vorstellungsvideo an einem Ort.\n\nFalls Sie Interesse haben, klicken Sie bitte auf den untenstehenden Link, wählen Sie Ihre bevorzugte Sprache und geben Sie das gewünschte Land an. Ich werde Sie dann durch das jeweilige Anmeldeverfahren führen.\n\n{link}", "nl": "Hallo, ik ben Kwon Ki-il, Executive Director bij Melaleuca.\n\nIk heb een Sarangbang opgezet waarin ik de Melaleuca-producten en het lidmaatschapsprogramma die ik al lange tijd gebruik, overzichtelijk heb samengevat. De officiële sites van 20 landen, de aanmeldprocedures per land en een introductievideo van 85 seconden staan allemaal op één plek.\n\nAls u nieuwsgierig bent, bekijk dan de onderstaande link in de taal die u prettig vindt en laat de gewenste land achter. Ik zal u vervolgens door de procedure van dat land leiden.\n\n{link}", "pl": "Hello, this is Kiil Kwon, a Melaleuca Executive Director.\n\nI have opened Sarangbang, a small house that gathers the Melaleuca products I have used for years and the membership system behind them — official sites for 20 markets, enrollment steps by country, and an 85-second introduction.\n\nIf you are curious, open the link below in the language you prefer and leave the country you would like to start in. I will walk you through that market's steps.\n\n{link}", "ms": "Hello, this is Kiil Kwon, a Melaleuca Executive Director.\n\nI have opened Sarangbang, a small house that gathers the Melaleuca products I have used for years and the membership system behind them — official sites for 20 markets, enrollment steps by country, and an 85-second introduction.\n\nIf you are curious, open the link below in the language you prefer and leave the country you would like to start in. I will walk you through that market's steps.\n\n{link}"}, "kb": [{"id": "kb_price", "q": "Korea member / regular price examples", "a": "Korea member / regular price examples · Sol-U-Mel 21,900 / 31,300 KRW · Tub & Tile 12X 10,600 / 15,200 KRW · Tough & Tender 12X 8,900 / 12,800 KRW · MelaPower 9X 39,900 / 81,600 KRW\nPrices differ by market and date; these examples are Korea.", "kw": ["가격", "얼마", "price", "cost", "値段", "価格", "价格", "precio", "preis", "prix"]}, {"id": "kb_dir", "q": "韓国報酬 — Director階段 (2026年12月版)", "a": "In Korea, Director requires eight personal referrals and pays KRW 410,000; Director 2 is ten referrals with KRW 1,072,500 cumulative; Director 3 is eleven with KRW 2,561,250 cumulative.\nMelaleuca Korea 公式オーバービュー基準金額です。昇格・奨励金は条件を満たしたときに支給され、国や時点により異なります。", "kw": ["디렉터", "승급", "director", "보상", "commission", "報酬", "奖励"]}, {"id": "kb_income", "q": "2025年平均支援手当の公示", "a": "The 2025 disclosure shows KRW 6,226,670,157 paid in total, averaging KRW 1,534,418 per person. Income depends on individual effort and is not guaranteed.", "kw": ["수입", "수당", "income", "공시", "平均", "average"]}, {"id": "kb_dec", "q": "12月、Sarangbangで始まる3つのポイント", "a": "December brings the Together promotion (35 points in December and January for three wellness products), point-up gifts at 55/75/95 points, eleven specials and three business incentives.\nイベントの条件・期間はMelaleuca Koreaの告知が優先されます。電話・書類アップロードの登録は一部のイベントで除外されます。", "kw": ["12월", "행사", "프로모션", "december", "promotion", "キャンペーン", "活动"]}, {"id": "kb_prod", "q": "日常で使う製品から始めます", "a": "Home care is EcoSense (MelaPower 9X, Sol-U-Mel, Tub & Tile), skin is Renew and Sei Bella, nutrition is the Peak Performance Pack and FiberWise, oils are the Pure line.", "kw": ["제품", "product", "제품군", "라인", "line", "产品", "製品"]}], "wizardMember": "Melaleucaの会員は、毎月定められたポイントを満たし、その対価として会員価格とリワードを受け取ります。ご入会は必ず既存会員のご紹介によって行われます。", "wizardPartner": "Melaleucaの報酬構造は、自分がご紹介したお客様と組織がご紹介したお客様が継続してご購入されている限り、毎月続きます。ディレクターは、その構造における最初のリーダーシップステージです。"},
+  data: {"greeting": "国・製品・加入条件について、ここで即座にお答えします。ご希望であれば、加入手続きまで一緒にご案内いたします。", "topics": [{"id": "c1", "label": "Preferred Memberの条件"}, {"id": "c2", "label": "Directorになるには"}, {"id": "c3", "label": "製品のおすすめ"}, {"id": "c4", "label": "お客様の国の手続き"}, {"id": "c5", "label": "収益は保証されますか"}, {"id": "c6", "label": "ビジネスパートナーの違い"}, {"id": "c7", "label": "解約・変更"}], "faq": [{"id": "c1", "q": "Preferred Memberになるにはどうすればよいですか？", "a": "Melaleucaへのご入会は、既存会員のご紹介から始まります。各国の公式サイトで会員申請書をご記入いただき、毎月35 Product Pointsを満たすことにご同意いただくと、会員価格とリワードを受け取れます。会費と割引率は国によって異なります（例：米国 年19ドル、オーストラリア 年25オーストラリアドル）。下記の申請フォームをご送信いただければ、その国の手続きとご紹介者の接続まで整理してご案内いたします。", "kw": ["Preferred", "Memberになるにはどうすればよいですか", "member", "preferred", "우대", "회원", "入会", "会員", "会员", "membre", "miembro", "mitglied", "lid"]}, {"id": "c2", "q": "Directorになるにはどうすればよいですか？", "a": "Directorは最初のリーダーシップステップです。米国の資料を基準とすると、個人でご紹介いただいたお客様8名が最初の目標となり、その後Director 2・3、Senior Director、Executive Directorへと進みます。コミッションは、ご自身がご紹介されたお客様のpurchasesと組織の購入に対して、各国のプランに従って支払われます。金額と資格は国によって異なりますので、該当国の公式報酬プランをご確認ください。", "kw": ["Directorになるにはどうすればよいですか", "director", "디렉터", "ディレクター", "董事", "总监"]}, {"id": "c3", "q": "どの製品からお使いいただくとよいでしょうか？", "a": "よく始められる順序は、洗濯・キッチン用のEcoSense、シャワー後のRenew、そして必要に応じてPureティーツリーオイルやPeak Performance Packです。製品ラインナップは国によって販売品目が異なるため、公式サイトの該当国ストアでご確認ください。", "kw": ["どの製品からお使いいただくとよいでしょうか", "product", "제품", "製品", "产品", "producto", "produkt"]}, {"id": "c4", "q": "お客様の国でも加入できますか？", "a": "Melaleucaは、アメリカ・カナダ・メキシコ・イギリス・アイルランド・オランダ・ドイツ・オーストリア・ポーランド・リトアニア・オーストラリア・ニュージーランド・シンガポール・マレーシア・日本・韓国・中国・台湾・香港・フィリピンで展開しています。中国は別法人とドメインで運営されているため手続きが異なります。オープン国セクションで該当国のカードを開くと、公式サイトとお問い合わせ先をご確認いただけます。", "kw": ["お客様の国でも加入できますか", "country", "국가", "나라", "国", "país", "land"]}, {"id": "c5", "q": "収入は保証されますか？", "a": "いいえ。Melaleucaビジネスの収入は活動と市場によって異なり、いかなる金額も保証されません。会社資料によると、購入者の大半（約81％）は製品のみを購入するお客様です。本業を続けながら空き時間に始めることをお勧めします。", "kw": ["収入は保証されますか", "income", "수익", "수입", "収入", "收入", "ingreso", "einkommen"]}, {"id": "c6", "q": "優待会員とビジネスパートナーは何が違いますか？", "a": "優待会員は、製品を会員価格で購入するお客様です。ビジネスパートナー（Marketing Executive）は、同じ会員資格に加え、ご紹介したお客様の購入に対するコミッションを受け取ります。在庫・販売・配送・回収はMelaleucaが直接行うため、パートナーが在庫を抱えて販売することはありません。", "kw": ["優待会員とビジネスパートナーは何が違いますか", "partner", "파트너", "ビジネス", "partner", "socio"]}, {"id": "c7", "q": "招待リンクはどのように使いますか？", "a": "パートナーセクションの招待状で言語を選び、文言をコピーして知人に送れば完了です。リンクを開いた方は自分の言語でサイトをご覧になれ、申請書を送信すると招待コードが一緒に受理されます。", "kw": ["招待リンクはどのように使いますか", "invite", "초대", "招待", "邀请", "invitación", "einladung"]}, {"id": "c8", "q": "メンバーシップを解約または変更するには？", "a": "メンバーシップの解約・保留、バックアップオーダーの変更、決済カードや住所の変更は、マイページで行うか、Melaleuca Korea カスタマーセンター（1544-3600）へご依頼ください。解約後でも既に決済済みの注文は通常通り配送され、再加入は再度ご紹介を受けて進めます。このサイトは解約手続きを代行いたしません。", "kw": ["メンバーシップを解約または変更するには", "cancel", "해지", "변경", "解約", "取消", "cancelar", "kündigen"]}, {"id": "c9", "q": "配送・返品はどのようになりますか？", "a": "配送と返品は各国の公式サイトおよび支社のポリシーに従います。韓国では35ポイント以上のご注文で送料無料となり、製品に問題がある場合はカスタマーセンター（1544-3600）へお問い合わせください。国ごとに期間や条件が異なるため、該当国の公式案内をご確認ください。", "kw": ["配送・返品はどのようになりますか", "shipping", "배송", "반품", "配送", "退货", "envío", "versand"]}, {"id": "c10", "q": "海外で国際事業（IMEA）もできますか？", "a": "Melaleuca はマーケティングエグゼクティブの方すべてに国際ビジネスの機会を提供します。国際独立事業者（IMEA）は、18歳以上の大韓民国在住者で、Melaleuca Korea と契約し、活動する各国支社と別途契約・同意を行います。国別に承認された製品と資料のみ使用でき、未承認製品の国間直接輸入・販売は禁止されています。インセンティブは各国の要件を満たした場合に支給され、輸入は保証されません。", "kw": ["IMEA", "海外で国際事業", "もできますか", "imea", "international", "국제", "国際", "国际", "internacional"]}], "markets": [{"iso": "US", "name": "United States", "en": "United States", "region": "americas", "langs": ["EN", "ES"], "url": "https://www.melaleuca.com/", "phone": "+1 208-522-0870", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "CA", "name": "Canada", "en": "Canada", "region": "americas", "langs": ["EN", "FR"], "url": "https://ca.melaleuca.com/", "phone": "+1 800-282-3000", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "MX", "name": "México", "en": "Mexico", "region": "americas", "langs": ["ES"], "url": "https://mx.melaleuca.com/", "phone": "+52 55-8869-4480", "email": "soporte@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "KR", "name": "대한민국", "en": "Korea", "region": "asia", "langs": ["KO"], "url": "https://kr.melaleuca.com/", "phone": "+82 1544-3600", "email": "wellness@melaleuca.com", "note": "", "hash": "멜라루카", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "JP", "name": "日本", "en": "Japan", "region": "asia", "langs": ["JA"], "url": "https://jp.melaleuca.com/", "phone": "0120-515-055", "email": "japan@melaleuca.com", "note": "", "hash": "メラルーカ", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "CN", "name": "中国", "en": "China", "region": "asia", "langs": ["ZH"], "url": "https://www.melaleuca.com.cn/", "phone": "+86 21-2607-4000", "email": "melaservice9@melaleuca.com.cn", "note": "中国は別法人およびドメイン(melaleuca.com.cn)で運営されており、制度と加入手続きが他国とは異なります。", "hash": "美乐家", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "TW", "name": "台灣", "en": "Taiwan", "region": "asia", "langs": ["ZH-TW"], "url": "https://tw.melaleuca.com/home", "phone": "+886 2-8787-5442", "email": "melaservice@melaleuca.com", "note": "", "hash": "美樂家", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "HK", "name": "香港", "en": "Hong Kong", "region": "asia", "langs": ["ZH-HK"], "url": "https://hk.melaleuca.com/home", "phone": "+852 2577-5266", "email": "hkinfo@melaleuca.com", "note": "", "hash": "美樂家", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "SG", "name": "Singapore", "en": "Singapore", "region": "asia", "langs": ["EN", "ZH"], "url": "https://sg.melaleuca.com/", "phone": "+65 6737-0020", "email": "singapore@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "MY", "name": "Malaysia", "en": "Malaysia", "region": "asia", "langs": ["EN", "ZH", "MS"], "url": "https://malaysia.melaleuca.com/", "phone": "1-800-182-182", "email": "csmalaysia@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "PH", "name": "Philippines", "en": "Philippines", "region": "asia", "langs": ["EN"], "url": "https://ph.melaleuca.com/", "phone": "+63 2-8537-9070", "email": "customerserviceph@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "AU", "name": "Australia", "en": "Australia", "region": "oceania", "langs": ["EN"], "url": "https://australia.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "NZ", "name": "New Zealand", "en": "New Zealand", "region": "oceania", "langs": ["EN"], "url": "https://newzealand.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "GB", "name": "United Kingdom", "en": "United Kingdom", "region": "europe", "langs": ["EN"], "url": "https://uk.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutuk@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "IE", "name": "Ireland", "en": "Ireland", "region": "europe", "langs": ["EN"], "url": "https://ie.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutie@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "DE", "name": "Deutschland", "en": "Germany", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "+49 6105 9802401", "email": "germany@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "AT", "name": "Österreich", "en": "Austria", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "0800 123-44-22", "email": "austria@melaleuca.com", "note": "オーストリアはドイツのサイト(de.melaleuca.com)にリンクしています。", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "NL", "name": "Nederland", "en": "Netherlands", "region": "europe", "langs": ["NL"], "url": "https://nl.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutnl@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "PL", "name": "Polska", "en": "Poland", "region": "europe", "langs": ["PL"], "url": "https://pl.melaleuca.com/", "phone": "800-007-120", "email": "poland@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}, {"iso": "LT", "name": "Lietuva", "en": "Lithuania", "region": "europe", "langs": ["LT"], "url": "https://lt.melaleuca.com/", "phone": "+49 6105 9802800", "email": "customerservice@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "お名前とご希望の国のみをお知らせいただければ、その国の加入手順と優待会員の条件をまとめてご連絡いたします。Melaleucaの加入はご紹介から始まります。"}], "marketIsos": ["US", "CA", "MX", "KR", "JP", "CN", "TW", "HK", "SG", "MY", "PH", "AU", "NZ", "GB", "IE", "DE", "AT", "NL", "PL", "LT"], "products": [{"id": "p1", "name": "EcoSense · MelaPower 9X", "title": "9倍濃縮洗濯洗剤", "usage": "粉末の代わりに液体キャップ1つで、タンパク質・デンプン・色落ちそれぞれを狙った3種類の酵素が汚れを落とします。", "img": "../../assets/global/product-melapower.png", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent", "tags": ["#EcoSense", "#MelaPower", "#laundry"]}, {"id": "p2", "name": "EcoSense", "title": "濃縮ホームクリーニング", "usage": "濃縮洗浄剤1本でスプレー12本分です。植物由来・生分解性成分でキッチンとバスルームを軽く拭き取れます。", "img": "../../assets/global/product-ecosense.jpg", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning", "tags": ["#EcoSense", "#homecare"]}, {"id": "p3", "name": "Renew®", "title": "インテンシブ スキン セラピー", "usage": "シャワー後3分以内に全身に薄く塗布します。臨床試験2回で、皮膚の保湿バリアが代表ブランドより17倍よく回復したと報告されています。", "img": "../../assets/global/product-renew.png", "link": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy", "tags": ["#Renew", "#skincare"]}, {"id": "p4", "name": "Pure™ Essential Oils", "title": "Melaleucaオイルから始まった香り", "usage": "1985年の最初の製品から続くティーツリー（Melaleuca）オイルです。手のひらに一滴、または夜のディフューザーに二、三滴お使いください。", "img": "../../assets/global/product-oils.png", "link": "https://australia.melaleuca.com/productstore/essential-oils", "tags": ["#MelaleucaOil", "#EssentialOils", "#teatree"]}, {"id": "p5", "name": "Peak Performance Pack", "title": "6種類のデイリーサプリメント", "usage": "朝食の横に1パック。フリーラジカルとバランスの取れた栄養を狙ったデイリールーティンです。", "img": "../../assets/global/nature-europe.jpg", "link": "https://www.melaleuca.com/productstore/supplements/peak-performance", "tags": ["#Vitality", "#supplements"]}, {"id": "p6", "name": "GC Control", "title": "低糖質プロテインシェイク", "usage": "午後3時のおやつ代わりに1杯。56日間の臨床試験で、エネルギー・疲労・食欲の項目が改善されたと報告されています。", "img": "../../assets/global/nature-oceania.jpg", "link": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake", "tags": ["#GCControl", "#shake"]}], "portals": {"KR": ["kakao", "naverblog"], "JP": ["line", "x"], "CN": ["wechat", "xiaohongshu"], "TW": ["line", "facebook"], "HK": ["whatsapp", "facebook"], "SG": ["whatsapp", "facebook"], "MY": ["whatsapp", "facebook", "tiktok"], "US": ["facebook", "youtube", "reddit"], "CA": ["facebook", "youtube", "reddit"], "MX": ["facebook", "whatsapp"], "GB": ["facebook", "whatsapp", "youtube"], "IE": ["facebook", "whatsapp"], "DE": ["facebook", "whatsapp", "google"], "AT": ["facebook", "whatsapp"], "NL": ["facebook", "whatsapp"], "PL": ["facebook", "youtube"], "LT": ["facebook", "instagram"], "AU": ["facebook", "youtube"], "NZ": ["facebook", "youtube"], "PH": ["facebook", "tiktok"]}, "portalNames": {"instagram": "Instagram", "blog": "Blog / 네이버", "x": "X", "reddit": "Reddit", "xiaohongshu": "小紅書", "whatsapp": "WhatsApp", "facebook": "Facebook", "youtube": "YouTube Shorts", "line": "LINE", "kakao": "KakaoTalk", "wechat": "微信", "tiktok": "TikTok", "google": "Google Business"}, "langCodes": ["ko", "en", "ja", "zhHant", "zhHans", "es", "de", "nl", "pl", "ms"], "labelProduct": "製品ストーリー（日常活用）", "labelBusiness": "ビジネスストーリー（会社・制度）", "bizTitle": "ご紹介が積み重なるとディレクターになれます", "bizLine": "Melaleucaの報酬構造は、自分がご紹介したお客様と組織がご紹介したお客様が継続してご購入されている限り、毎月続きます。ディレクターは、その構造における最初のリーダーシップステージです。", "bizPrefix": "企業理念", "businessBlocks": ["1985年、アイダホ州で始まった6つのトータルウェルネス。", "会員価格 30〜50%割引 · 米国基準の定価に対して30〜50%割引。オーストラリアは20〜40%で、国によって異なります。", "米国資料に基づき、個人のご紹介8名が最初の目標となります。その後、ディレクター2・3へと進みます。", "MelaleucaはMarketing Executiveの皆様に国際ビジネスを構築する機会を提供します。国際独立事業者（IMEA）として承認されれば、本国以外の市場でも活動でき、各国支社とは別途契約と同意が必要です。", "すべてのお客様は、他のお客様のご紹介から始まります。広告ではなく、人が架け橋となります。"], "slotLines": {"09": "朝9時・一日を始める製品", "12": "昼12時・家事の合間のひとコマ", "15": "午後3時・午後のリセット", "18": "夕方6時・帰宅した家の香り", "21": "夜9時・就寝前のルーティン"}, "cta": "国と言語はコメント・プロフィールリンクでご確認ください。", "ctaShort": "メラルーカ 家族の輪", "blogTitlePrefix": "日常で使う製品から始めます", "copyLabel": "招待文をコピー", "tags": {"wellness": "ウェルネス"}, "inviteBodies": {"ko": "안녕하세요, 멜라루카 이그제큐티브 디렉터 권기일입니다.\n\n제가 오래 써 온 멜라루카 제품과 회원 제도를 정리한 사랑방을 열었습니다. 20개국 공식 사이트와 국가별 가입 절차, 85초 소개 영상이 한곳에 있습니다.\n\n궁금하시면 아래 링크에서 편하신 언어로 보시고, 원하시는 국가를 남겨 주세요. 제가 그 나라 절차로 안내드리겠습니다.\n\n{link}", "en": "Hello, this is Kiil Kwon, a Melaleuca Executive Director.\n\nI have opened Sarangbang, a small house that gathers the Melaleuca products I have used for years and the membership system behind them — official sites for 20 markets, enrollment steps by country, and an 85-second introduction.\n\nIf you are curious, open the link below in the language you prefer and leave the country you would like to start in. I will walk you through that market's steps.\n\n{link}", "ja": "こんにちは、Melaleuca Executive Directorのクォン・ギイルです。\n\n私が長年愛用してきたMelaleucaの製品と会員制度をまとめたSarangbangを開設しました。20カ国の公式サイトと国別の加入手続き、85秒の紹介動画が一緒にあります。\n\nご興味がおありでしたら、下記のリンクからお好きな言語でご覧いただき、ご希望の国をお知らせください。その国の手続きでご案内いたします。\n\n{link}", "zhHant": "您好，我是 Melaleuca Executive Director 權基一。\n\n我開啟了整理我長期使用的 Melaleuca 產品與會員制度的 Sarangbang。這裡集結了 20 個國家的官方網站、各國加入流程以及 85 秒介紹影片。\n\n若您有興趣，請從下方連結以您習慣的語言查看，並告知我您想了解的國家。我將為您引導該國的加入流程。\n\n{link}", "zhHans": "您好，我是 Melaleuca Executive Director 权기일。\n\n我开设了一个整理了我长期使用的 Melaleuca 产品和会员制度的Sarangbang。这里汇集了20个国家的官方网站、各国的注册流程以及85秒的介绍视频。\n\n如果您感兴趣，请在下面的链接中选择您方便的语言查看，并留下您想要的国家。我将按照该国的流程为您指引。\n\n{link}", "es": "Hola, soy Kwon Ki-il, Executive Director de Melaleuca.\n\nHe abierto una Sarangbang donde he recopilado los productos de Melaleuca que he usado durante mucho tiempo y el sistema de membresía. Encontrarás los sitios oficiales de 20 países, los procedimientos de registro por país y un video de presentación de 85 segundos, todo en un solo lugar.\n\nSi tienes curiosidad, visita el enlace a continuación en el idioma que prefieras y déjanos el país que deseas. Te guiaré a través del proceso de ese país.\n\n{link}", "de": "Sehr geehrte Damen und Herren, mein Name ist Kwon Ki-il, Executive Director bei Melaleuca.\n\nIch habe einen Sarangbang eingerichtet, in dem ich die von mir seit langem genutzten Melaleuca‑Produkte und das Mitgliedschaftsprogramm zusammengefasst habe. Dort finden Sie die offiziellen Websites von 20 Ländern, die jeweiligen Anmeldeverfahren sowie ein 85‑Sekunden‑Vorstellungsvideo an einem Ort.\n\nFalls Sie Interesse haben, klicken Sie bitte auf den untenstehenden Link, wählen Sie Ihre bevorzugte Sprache und geben Sie das gewünschte Land an. Ich werde Sie dann durch das jeweilige Anmeldeverfahren führen.\n\n{link}", "nl": "Hallo, ik ben Kwon Ki-il, Executive Director bij Melaleuca.\n\nIk heb een Sarangbang opgezet waarin ik de Melaleuca-producten en het lidmaatschapsprogramma die ik al lange tijd gebruik, overzichtelijk heb samengevat. De officiële sites van 20 landen, de aanmeldprocedures per land en een introductievideo van 85 seconden staan allemaal op één plek.\n\nAls u nieuwsgierig bent, bekijk dan de onderstaande link in de taal die u prettig vindt en laat de gewenste land achter. Ik zal u vervolgens door de procedure van dat land leiden.\n\n{link}", "pl": "Cześć, nazywam się Kiil Kwon, jestem Dyrektorem Wykonawczym Melaleuca.\n\nOtworzyłem Sarangbang, mały dom, który gromadzi produkty Melaleuca, których używam od lat oraz system członkostwa, który je wspiera — oficjalne strony dla 20 rynków, kroki rejestracji według kraju oraz 85-sekundowe wprowadzenie.\n\nJeśli jesteś ciekawy, otwórz poniższy link w preferowanym przez siebie języku i podaj kraj, w którym chciałbyś zacząć. Poprowadzę cię przez kroki tego rynku.\n\n{link}", "ms": "Halo, ini Kiil Kwon, Pengarah Eksekutif Melaleuca.\n\nSaya telah membuka Sarangbang, sebuah rumah kecil yang mengumpulkan produk Melaleuca yang telah saya gunakan selama bertahun-tahun dan sistem keahlian di sebaliknya — laman rasmi untuk 20 pasaran, langkah pendaftaran mengikut negara, dan pengenalan selama 85 saat.\n\nJika anda ingin tahu, buka pautan di bawah dalam bahasa yang anda pilih dan tinggalkan negara yang anda ingin mulakan. Saya akan membimbing anda melalui langkah-langkah pasaran itu.\n\n{link}"}, "kb": [{"id": "kb_price", "q": "韓国会員 / 通常価格例", "a": "韓国会員 / 通常価格例 · Sol-U-Mel 21,900 / 31,300 KRW · Tub & Tile 12X 10,600 / 15,200 KRW · Tough & Tender 12X 8,900 / 12,800 KRW · MelaPower 9X 39,900 / 81,600 KRW\n価格は市場や日時により異なります。こちらは韓国の例です。", "kw": ["가격", "얼마", "price", "cost", "値段", "価格", "价格", "precio", "preis", "prix"]}, {"id": "kb_dir", "q": "韓国報酬 — Director階段 (2026年12月版)", "a": "韓国では、ディレクターは個人紹介8件でKRW 410,000、ディレクター2は紹介10件で累計KRW 1,072,500、ディレクター3は紹介11件で累計KRW 2,561,250 が必要です。\nMelaleuca Korea 公式オーバービュー基準金額です。昇格・奨励金は条件を満たしたときに支給され、国や時点により異なります。", "kw": ["디렉터", "승급", "director", "보상", "commission", "報酬", "奖励"]}, {"id": "kb_income", "q": "2025年平均支援手当の公示", "a": "2025年の開示では総支払額KRW 6,226,670,157、1人あたり平均KRW 1,534,418 と示されています。収入は個人の努力に左右され、保証はありません。", "kw": ["수입", "수당", "income", "공시", "平均", "average"]}, {"id": "kb_dec", "q": "12月、Sarangbangで始まる3つのポイント", "a": "12月はTogetherプロモーション（12月と1月に3つのウェルネス製品で35ポイント）や、55/75/95ポイントのポイントアップギフト、11の特別商品、3つのビジネスインセンティブがあります。\nイベントの条件・期間はMelaleuca Koreaの告知が優先されます。電話・書類アップロードの登録は一部のイベントで除外されます。", "kw": ["12월", "행사", "프로모션", "december", "promotion", "キャンペーン", "活动"]}, {"id": "kb_prod", "q": "日常で使う製品から始めます", "a": "ホームケアはEcoSense（MelaPower 9X、Sol-U-Mel、Tub & Tile）、スキンはRenewとSei Bella、栄養はPeak Performance PackとFiberWise、オイルはPureラインです。", "kw": ["제품", "product", "제품군", "라인", "line", "产品", "製品"]}], "wizardMember": "Melaleucaの会員は、毎月定められたポイントを満たし、その対価として会員価格とリワードを受け取ります。ご入会は必ず既存会員のご紹介によって行われます。", "wizardPartner": "Melaleucaの報酬構造は、自分がご紹介したお客様と組織がご紹介したお客様が継続してご購入されている限り、毎月続きます。ディレクターは、その構造における最初のリーダーシップステージです。", "shortcuts": {"US": {"catalog": "https://www.melaleuca.com/productstore", "specials": "https://www.melaleuca.com/productstore/extra-savings/monthly-specials", "plan": "https://www.melaleuca.com/help-center/incomestatistics", "join": "https://www.melaleuca.com/account/create-account"}, "CA": {"catalog": "https://ca.melaleuca.com/productstore", "specials": "https://ca.melaleuca.com/productstore/extra-savings/monthly-specials", "plan": "https://ca.melaleuca.com/help-center/incomestatistics", "join": "https://ca.melaleuca.com/account/create-account"}, "MX": {"catalog": "https://mx.melaleuca.com/productstore", "specials": "https://mx.melaleuca.com/productstore", "plan": "https://mx.melaleuca.com/help-center/incomestatistics", "join": "https://mx.melaleuca.com/account/create-account"}, "KR": {"catalog": "https://kr.melaleuca.com/productstore", "specials": "https://kr.melaleuca.com/productstore/ppup-promotion", "plan": "https://kr.melaleuca.com/help-center/incomestatistics", "join": "https://kr.melaleuca.com/account/create-account"}, "JP": {"catalog": "https://jp.melaleuca.com/productstore", "specials": "https://jp.melaleuca.com/productstore/extra-savings", "plan": "https://jp.melaleuca.com/help-center/incomestatistics", "join": "https://jp.melaleuca.com/account/create-account"}, "CN": {"catalog": "https://www.melaleuca.com.cn/productstore", "specials": "https://www.melaleuca.com.cn/productstore", "plan": "https://www.melaleuca.com.cn/our-story/become-a-member", "join": "https://www.melaleuca.com.cn/account/create-account"}, "TW": {"catalog": "https://tw.melaleuca.com/home/productstore", "specials": "https://tw.melaleuca.com/home/productstore/extra-savings/monthly-specials", "plan": "https://tw.melaleuca.com/home/help-center/incomestatistics", "join": "https://tw.melaleuca.com/home/account/create-account"}, "HK": {"catalog": "https://hk.melaleuca.com/home/productstore", "specials": "https://hk.melaleuca.com/home/productstore/extra-savings/monthly-specials", "plan": "https://hk.melaleuca.com/home/help-center/incomestatistics", "join": "https://hk.melaleuca.com/home/account/create-account"}, "SG": {"catalog": "https://sg.melaleuca.com/productstore", "specials": "https://sg.melaleuca.com/productstore/extra-savings", "plan": "https://sg.melaleuca.com/help-center/incomestatistics", "join": "https://sg.melaleuca.com/account/create-account"}, "MY": {"catalog": "https://malaysia.melaleuca.com/productstore", "specials": "https://malaysia.melaleuca.com/productstore/extra-savings", "plan": "https://malaysia.melaleuca.com/help-center/incomestatistics", "join": "https://malaysia.melaleuca.com/account/create-account"}, "PH": {"catalog": "https://ph.melaleuca.com/productstore", "specials": "https://ph.melaleuca.com/productstore/extra-savings", "plan": "https://ph.melaleuca.com/help-center/incomestatistics", "join": "https://ph.melaleuca.com/account/create-account"}, "AU": {"catalog": "https://australia.melaleuca.com/productstore", "specials": "https://australia.melaleuca.com/productstore/extra-savings", "plan": "https://australia.melaleuca.com/help-center/incomestatistics", "join": "https://australia.melaleuca.com/account/create-account"}, "NZ": {"catalog": "https://newzealand.melaleuca.com/productstore", "specials": "https://newzealand.melaleuca.com/productstore/extra-savings", "plan": "https://newzealand.melaleuca.com/help-center/incomestatistics", "join": "https://newzealand.melaleuca.com/account/create-account"}, "GB": {"catalog": "https://uk.melaleuca.com/productstore", "specials": "https://uk.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://uk.melaleuca.com/account/create-account"}, "IE": {"catalog": "https://ie.melaleuca.com/productstore", "specials": "https://ie.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://ie.melaleuca.com/account/create-account"}, "DE": {"catalog": "https://de.melaleuca.com/productstore", "specials": "https://de.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://de.melaleuca.com/account/create-account"}, "AT": {"catalog": "https://de.melaleuca.com/productstore", "specials": "https://de.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://de.melaleuca.com/account/create-account"}, "NL": {"catalog": "https://nl.melaleuca.com/productstore", "specials": "https://nl.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://nl.melaleuca.com/account/create-account"}, "PL": {"catalog": "https://pl.melaleuca.com/productstore", "specials": "https://pl.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://pl.melaleuca.com/account/create-account"}, "LT": {"catalog": "https://lt.melaleuca.com/productstore", "specials": "https://lt.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://lt.melaleuca.com/account/create-account"}}, "defaultIso": "JP", "films": [{"id": "part1-company", "title": "part1-company", "src": "../../assets/global/films/part1-company.mp4", "subs": "../../assets/global/films/subs/part1-company/"}, {"id": "part2-products", "title": "part2-products", "src": "../../assets/global/films/part2-products.mp4", "subs": "../../assets/global/films/subs/part2-products/"}, {"id": "part3-membership", "title": "part3-membership", "src": "../../assets/global/films/part3-membership.mp4", "subs": "../../assets/global/films/subs/part3-membership/"}, {"id": "part4-director", "title": "part4-director", "src": "../../assets/global/films/part4-director.mp4", "subs": "../../assets/global/films/subs/part4-director/"}, {"id": "part5-start", "title": "part5-start", "src": "../../assets/global/films/part5-start.mp4", "subs": "../../assets/global/films/subs/part5-start/"}], "tracks": [{"code": "ko", "hl": "ko", "label": "한국어"}, {"code": "en", "hl": "en", "label": "English"}, {"code": "ja", "hl": "ja", "label": "日本語"}, {"code": "zhHant", "hl": "zh-Hant", "label": "繁體中文"}, {"code": "zhHans", "hl": "zh-Hans", "label": "简体中文"}, {"code": "es", "hl": "es", "label": "Español"}, {"code": "de", "hl": "de", "label": "Deutsch"}, {"code": "nl", "hl": "nl", "label": "Nederlands"}, {"code": "pl", "hl": "pl", "label": "Polski"}, {"code": "ms", "hl": "ms", "label": "Bahasa Melayu"}]},
+  ui: {"cuts.eyebrow": "あなたの国のための4つのショートカット", "cuts.lead": "国を選んで、その市場のカタログ、今月のオファー、報酬プラン、会員登録を開いてください。", "cuts.catalog": "カタログ", "cuts.specials": "今月", "cuts.plan": "報酬プラン", "cuts.join": "登録する", "cuts.country": "国", "cuts.note": "各リンクはその国の公式Melaleucaサイトを開きます。ローカルの通知がオファー、価格、条件を規定します。", "cuts.alt": "公式サイト", "films.eyebrow": "5部構成の概要", "films.title": "5本の短編映画で見るMelaleuca", "films.lead": "英語のナレーション付きの5本の映画、合計19分です。ページの言語で字幕が自動的に始まり、字幕の言語を変更できます。", "films.p1": "1 · 会社", "films.p2": "2 · 日用品", "films.p3": "3 · 会員資格", "films.p4": "4 · ディレクターとプラン", "films.p5": "5 · 始める", "films.subLabel": "字幕の言語", "films.off": "字幕をオフ", "films.note": "ナレーションは英語です · 収入は保証されません · これは独立したディストリビューターガイドであり、公式サイトではありません。", "films.part": "部", "films.nojs": "映画を再生するにはJavaScriptをオンにしてください。", "seven.eyebrow": "7つのステップ", "seven.title": "7つのステップ", "seven.lead": "実践で効果的な7つの活動です。順番に進めることで、新しいパートナーが経験者と同じ道を歩むことができます。", "seven.s1t": "知っている人をリストアップ", "seven.s1s": "家族、友人、隣人、同僚。まだ判断しないでください。", "seven.s2t": "アポイントを設定", "seven.s2s": "15分間、一緒に過ごす時間を彼らの都合に合わせて。", "seven.s3t": "概要を提示", "seven.s3s": "5本の映画や公式資料を使って、会社とプランを説明します。", "seven.s4t": "48時間以内にフォローアップ", "seven.s4s": "質問に答え、次のステップを一緒に決めます。", "seven.s5t": "目標を設定し、祝う", "seven.s5s": "30日間の目標を書き、達成したら一緒に祝います。", "seven.s6t": "公式トレーニングに参加", "seven.s6s": "市場の公式トレーニングに、私たちのチームのオンボーディングを併せて行います。", "seven.s7t": "製品を毎日使う", "seven.s7s": "使用する人だけが、落ち着いて説明できます。", "lead.eyebrow": "国のリーダー", "lead.title": "各国に1人のリーダーを探しています", "lead.lead": "国ごとに1つの席があります。その国の言語で説明し、メンバーをサポートする人です。", "lead.free": "この席はまだ空いています", "lead.taken": "ここにはすでにリーダーが活動しています", "lead.apply": "リーダーに応募する", "lead.ask": "この席について尋ねる", "lead.get": "リーダーが受け取るもの", "lead.g1": "10言語の資料と5本の概要動画", "lead.g2": "トーキングガイドと相談ツール", "lead.g3": "7ステップのトレーニングとオンボーディング", "lead.g4": "あなたのメンバー番号を持つ招待リンク", "lead.g5": "個人チームアクセスコードと専用ルーム", "lead.count": "市場の数", "lead.note": "リーダーは自国で構築します。国境を越えた直接のスポンサーシップはありません。リーダーの個人情報は公開されません。収入は保証されません。", "team.eyebrow": "チームアクセス", "team.title": "あなたのチームアクセスコード", "team.lead": "すべてのパートナーには個人コードがあります。入室すると、あなたの名前とメンバー番号がこのルームの招待リンクと相談リファラーに流れます。", "team.code": "アクセスコード", "team.login": "ログイン", "team.logout": "サインアウト", "team.name": "名前", "team.mid": "Melaleucaメンバー番号", "team.save": "保存", "team.saved": "保存されました。あなたの招待リンクはこれを使用します。", "team.plan": "プラン", "team.bad": "コードを確認してください。", "team.err": "現在接続できません。しばらくしてから再試行してください。", "team.myLink": "私の招待リンク", "team.copy": "コピー", "team.admin": "管理者", "team.adminTitle": "管理者 · パートナーコード", "team.key": "管理者キー", "team.load": "リストを読み込む", "team.add": "パートナーを追加", "team.suspend": "一時停止", "team.resume": "再有効化", "team.planSet": "プラン", "team.seat": "リーダー席", "team.seatSet": "ここでリーダーにする", "team.seatClear": "リーダーを解除", "team.ok": "完了。", "team.codeCopy": "コードをコピー", "team.needCode": "最初にコードを入力してください。", "price.eyebrow": "仕組み", "price.title": "現在、すべてのチームメンバーが無料", "price.lead": "すべてのチームメンバーは、今日無料のチームプランに参加しています。後で有料プランが通知と共に開放されます。それまでは請求されません。", "price.free": "チーム無料", "price.freeS": "今日のすべてのメンバー、すべての機能", "price.m": "月額15,000 KRW", "price.mS": "約$11 · 有料プラン開始時", "price.a": "年額99,000 KRW", "price.aS": "約$72 · 有料プラン開始時", "price.now": "現在利用中", "price.soon": "準備中、未請求", "price.fx": "ドルの金額は為替レートによって変動します。", "ovr.eyebrow": "概要フィルム", "ovr.title": "5本のフィルムによる概要", "ovr.lead": "英語ナレーション付きの5本のフィルム、合計19分; 字幕は自動的にページの言語に切り替わります。", "cn.guideTitle": "中国 · 美乐家爱心之家", "cn.guideLead": "中国ではこのサイトは製品体験と美悦会员のガイドのみをカバーしています; 勧誘やラインビルディングの内容は現地の規則により省略されています。", "cn.p1t": "美悦会员", "cn.p1s": "月額18ポイントから、定価の20%引き（2026年4月1日施行）", "cn.p2t": "製品体験", "cn.p2s": "製品を試し、健康生活馆でアドバイスを求めてください。", "cn.p3t": "公式連絡先", "cn.p3s": "021-2607-4000 · www.melaleuca.com.cn", "cn.note": "中国におけるビジネス構造と報酬は、公式ルールの確認が必要なためここでは省略されています。", "cuts.title": "国を選んですぐに始めましょう", "films.dur": "長さ"},
+  fn: "https://melaleuca-sarangbang.netlify.app/.netlify/functions",
   i18n: {
     copied: "コピーしました", sending: "送信中…", okTitle: "受け付けました", okBody: "ご記入いただいた連絡先へ、24時間以内に該当国の加入手続きをまとめてお送りします。", err: "送信に失敗しました。しばらくしてから再度お試しいただくか、メールでお知らせください。",
     asst: {name: "Sarangbangアシスタント", fallback: "その質問には正確にお答えできません。下記からお選びいただくか、お問い合わせをお送りいただければ担当者が直接お答えいたします。", start: "加入アシスタント開始", step1: "どの国から始められますか？", step2: "何についてお知りになりたいですか？",
       step3: "ご連絡先をお知らせください。", stepDone: "整理いたしました。以下のご相談お申し込みへ進みます。", toForm: "申請書へ移動", answerLead: "このようにご案内いたします",
-      listening: "お聞きしています…", thinking: "整理中…", speakOn: "音声でお答えします", escalate: "Let me confirm that from the official materials. Leave it in the 1:1 request below and the director will answer directly.", noVoice: "This device has no voice for this language. Type your question and you will get the same answer.",
+      listening: "お聞きしています…", thinking: "整理中…", speakOn: "音声でお答えします", escalate: "公式資料で確認します。下の1対1リクエストに残しておけば、ディレクターが直接回答します。", noVoice: "このデバイスはこの言語に音声がありません。質問を入力すれば同じ回答が得られます。",
       contact: "1:1 カウンセリング接続", contactNote: "詳細なカウンセリングはKakaoTalk ccn21、メール、または以下の申請書で受け付けます。", kakao: "KakaoTalk ccn21 コピー", email: "メール送信"},
     soundOn: "音声をオンにする", soundOff: "音声をオフにする", noPhone: "このブラウザでは音声認識がサポートされていません。テキストでお尋ねください。"
   }
@@ -878,6 +1290,11 @@ window.SB = {
       b.addEventListener("click", function () { renderInvite(b.getAttribute("data-lang")); });
     });
     renderInvite(L);
+    window.SB_setRef = function (id) {
+      try { localStorage.setItem("sb_ref", id || ""); } catch (e) {}
+      var cf = $("#inviteCodeField"); if (cf) cf.value = id || "";
+      renderInvite(curInvite);
+    };
     $("#copyInvite") && $("#copyInvite").addEventListener("click", function () { copy(ta.value); });
     $("#copyLink") && $("#copyLink").addEventListener("click", function () { copy(inviteLinkFor(curInvite)); });
   }
@@ -1367,6 +1784,286 @@ window.SB = {
     b.addEventListener("click", function () { copy(b.getAttribute("data-copy-text")); });
   });
 })();
+
+/* 2026-12-08 additions: five-film player, country shortcuts, team access, leader seats. */
+(function () {
+  "use strict";
+  var SB = window.SB || {}, UI = SB.ui || {}, D = SB.data || {};
+  var L = SB.lang || "en";
+  var FN = SB.fn || "";
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function U(k) { return UI[k] || ""; }
+  function toast(msg) {
+    var t = $("#toast"); if (!t) return;
+    t.textContent = msg; t.classList.add("on");
+    clearTimeout(t._t); t._t = setTimeout(function () { t.classList.remove("on"); }, 2100);
+  }
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () { toast(U("team.ok")); }, function () {});
+      return;
+    }
+    var ta = document.createElement("textarea"); ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); toast(U("team.ok")); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+  function post(path, body, headers) {
+    var h = { "Content-Type": "application/json" };
+    if (headers) for (var k in headers) h[k] = headers[k];
+    return fetch(FN + path, { method: "POST", headers: h, body: JSON.stringify(body) })
+      .then(function (r) { return r.json().catch(function () { return {}; }); });
+  }
+
+  /* ---------------- country shortcuts ---------------- */
+  var sc = D.shortcuts || {}, cutSel = $("#cutCountry"), cutGrid = $(".cutgrid");
+  function paintCuts(iso) {
+    if (!cutGrid) return;
+    var row = sc[iso] || {};
+    $$(".cut", cutGrid).forEach(function (a) {
+      var k = a.getAttribute("data-cut"), u = row[k] || "";
+      var em = a.querySelector("[data-cuturl]");
+      if (u) {
+        a.href = u; a.removeAttribute("aria-disabled");
+        if (em) { try { em.textContent = u.replace(/^https?:\/\//, "").replace(/\/$/, ""); } catch (e) {} }
+      } else {
+        a.href = "https://www.melaleuca.com/"; a.setAttribute("aria-disabled", "true");
+        if (em) em.textContent = U("cuts.alt");
+      }
+    });
+  }
+  if (cutSel && cutGrid) {
+    paintCuts(cutSel.value || cutGrid.getAttribute("data-default"));
+    cutSel.addEventListener("change", function () { paintCuts(cutSel.value); });
+  }
+
+  /* ---------------- five-film player ---------------- */
+  var video = $("#filmMain"), tabs = $(".filmtabs"), films = D.films || [], tracks = D.tracks || [];
+  var subLang = L, curPart = 0;
+  function subButtons() {
+    $$("#filmSubs button").forEach(function (b) {
+      b.classList.toggle("on", (b.getAttribute("data-l") === "off" ? "off" : b.getAttribute("data-l")) === (subLang || "off"));
+    });
+  }
+  var HL = { zhHant: "zh-hant", zhHans: "zh-hans" };
+  function applySub() {
+    if (!video) return;
+    var want = (HL[subLang] || subLang || "").toLowerCase();
+    var tt = video.textTracks || [];
+    for (var i = 0; i < tt.length; i++) {
+      var code = (HL[tt[i].language] || tt[i].language || "").toLowerCase();
+      tt[i].mode = (want && code && (code.indexOf(want) === 0 || want.indexOf(code) === 0)) ? "showing" : "disabled";
+    }
+  }
+  function loadPart(i, keepTime) {
+    if (!video || !films[i]) return;
+    curPart = i;
+    var f = films[i];
+    $$(".filmtabs button").forEach(function (b) { b.classList.toggle("on", +b.getAttribute("data-part") === i); });
+    video.querySelectorAll("track").forEach(function (t) { t.remove(); });
+    tracks.forEach(function (t) {
+      var el = document.createElement("track");
+      el.kind = "subtitles"; el.srclang = t.hl; el.label = t.label; el.src = f.subs + t.code + ".vtt";
+      video.appendChild(el);
+    });
+    var src = video.querySelector("source");
+    if (src) src.src = f.src; else { src = document.createElement("source"); src.type = "video/mp4"; src.src = f.src; video.appendChild(src); }
+    video.load(); subButtons();
+    video.addEventListener("loadedmetadata", applySub, { once: true });
+    if (keepTime) { try { video.play(); } catch (e) {} }
+  }
+  if (video && films.length) {
+    // the markup already carries part 1 with every <track>: just turn the page language on
+    applySub(); subButtons();
+    if (tabs) $$("button", tabs).forEach(function (b) {
+      b.addEventListener("click", function () { loadPart(+b.getAttribute("data-part"), true); });
+    });
+    $$("#filmSubs button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        subLang = b.getAttribute("data-l") === "off" ? "" : b.getAttribute("data-l");
+        applySub(); subButtons();
+        if (video.textTracks && video.textTracks.length) { try { video.textTracks[0].oncuechange = null; } catch (e) {} }
+      });
+    });
+    subButtons();
+  }
+
+  /* ---------------- country leader seats ---------------- */
+  function paintSeats(seats) {
+    $$("#leadGrid .ld").forEach(function (c) {
+      var iso = c.getAttribute("data-iso"), st = c.querySelector("[data-st]"), a = c.querySelector("[data-apply]");
+      if (!st) return;
+      if (seats[iso]) {
+        st.textContent = U("lead.taken"); st.className = "st on";
+        if (a) a.textContent = U("lead.ask");
+      } else {
+        st.textContent = U("lead.free"); st.className = "st open";
+        if (a) a.textContent = U("lead.apply");
+      }
+    });
+  }
+  var leadGrid = $("#leadGrid");
+  if (leadGrid) {
+    fetch(FN + "/api/leaders", { headers: { "Accept": "application/json" } })
+      .then(function (r) { return r.json(); })
+      .then(function (j) { if (j && j.seats) paintSeats(j.seats); })
+      .catch(function () {});
+    leadGrid.addEventListener("click", function (e) {
+      var a = e.target.closest("[data-apply]");
+      if (!a) return;
+      var iso = a.getAttribute("data-iso");
+      var formCountry = $("#formCountry");
+      if (formCountry) { formCountry.value = iso; }
+      var msg = $("#joinForm textarea[name=message]");
+      if (msg && !msg.value) {
+        msg.value = (U("lead.apply") + " — " + iso);
+      }
+    });
+  }
+
+  /* ---------------- team access ---------------- */
+  var teamEls = {
+    login: $("#teamLogin"), body: $("#teamBody"), code: $("#teamCode"), go: $("#teamGo"),
+    name: $("#teamName"), mid: $("#teamMid"), save: $("#teamSave"), out: $("#teamOut"),
+    plan: $("#teamPlan"), meta: $("#teamMeta"), link: $("#teamLink"), copy: $("#teamCopy"),
+    msg: $("#teamMsg")
+  };
+  var member = null;
+  function setMsg(text, kind) {
+    if (!teamEls.msg) return;
+    teamEls.msg.textContent = text || "";
+    teamEls.msg.className = "teammsg" + (kind ? " " + kind : "");
+  }
+  function planLabel(p) {
+    if (p === "owner") return U("team.plan") + " · ED7";
+    if (p === "monthly") return U("price.m");
+    if (p === "annual") return U("price.a");
+    return U("price.free");
+  }
+  function inviteLinkFor(id) {
+    var base = (SB.inviteLink || location.href).split("#")[0].split("?")[0];
+    return base + (id ? "?ref=" + encodeURIComponent(id) : "");
+  }
+  function showMember(m) {
+    member = m; localStorage.setItem("sb_team", m.code || "");
+    if (teamEls.login) teamEls.login.hidden = true;
+    if (teamEls.body) teamEls.body.hidden = false;
+    if (teamEls.name) teamEls.name.value = m.name || "";
+    if (teamEls.mid) teamEls.mid.value = m.memberId || "";
+    if (teamEls.plan) teamEls.plan.textContent = planLabel(m.plan);
+    if (teamEls.meta) teamEls.meta.textContent = (m.country ? m.country + " · " : "") + (m.code || "");
+    if (teamEls.link) teamEls.link.value = inviteLinkFor(m.memberId);
+    if (window.SB_setRef) window.SB_setRef(m.memberId || "");
+    setMsg("", "");
+  }
+  function clearMember() {
+    member = null; localStorage.removeItem("sb_team");
+    if (teamEls.login) teamEls.login.hidden = false;
+    if (teamEls.body) teamEls.body.hidden = true;
+    if (window.SB_setRef) window.SB_setRef("");
+  }
+  function login(code) {
+    if (!code) { setMsg(U("team.needCode"), "err"); return; }
+    setMsg("…", "");
+    post("/api/team-auth", { action: "login", code: code }).then(function (j) {
+      if (j && j.ok && j.member) { showMember(j.member); }
+      else if (j && j.error === "storage_unavailable") { setMsg(U("team.err"), "err"); }
+      else { setMsg(U("team.bad"), "err"); }
+    }).catch(function () { setMsg(U("team.err"), "err"); });
+  }
+  if (teamEls.go) {
+    teamEls.go.addEventListener("click", function () { login((teamEls.code.value || "").trim()); });
+    teamEls.code.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); login((teamEls.code.value || "").trim()); } });
+  }
+  if (teamEls.save) teamEls.save.addEventListener("click", function () {
+    if (!member) return;
+    setMsg("…", "");
+    post("/api/team-auth", { action: "save", code: member.code, name: teamEls.name.value.trim(), memberId: teamEls.mid.value.trim() })
+      .then(function (j) {
+        if (j && j.ok && j.member) { showMember(j.member); setMsg(U("team.saved"), "ok"); }
+        else if (j && j.error === "storage_unavailable") setMsg(U("team.err"), "err");
+        else setMsg(U("team.bad"), "err");
+      }).catch(function () { setMsg(U("team.err"), "err"); });
+  });
+  if (teamEls.out) teamEls.out.addEventListener("click", clearMember);
+  if (teamEls.copy) teamEls.copy.addEventListener("click", function () { copyText(teamEls.link.value || ""); });
+  if (teamEls.code) { try { var saved = localStorage.getItem("sb_team"); if (saved) login(saved); } catch (e) {} }
+
+  /* admin */
+  var adm = { key: $("#admKey"), load: $("#admLoad"), list: $("#admList"), name: $("#admName"),
+    mid: $("#admMid"), country: $("#admCountry"), add: $("#admAdd"), out: $("#admOut") };
+  function admOut(text, kind) {
+    if (!adm.out) return;
+    adm.out.textContent = text || ""; adm.out.className = "teammsg" + (kind ? " " + kind : "");
+  }
+  function admCall(op, extra) {
+    var body = { op: op };
+    if (extra) for (var k in extra) body[k] = extra[k];
+    return post("/api/team-admin", body, { "X-Admin-Key": (adm.key.value || "").trim() });
+  }
+  var PLAN_OPTS = [["team_free", "price.free"], ["monthly", "price.m"], ["annual", "price.a"], ["owner", "team.plan"]];
+  function renderList(members) {
+    if (!adm.list) return;
+    var rows = members.map(function (m) {
+      var opts = PLAN_OPTS.map(function (p) {
+        return '<option value="' + p[0] + '"' + (m.plan === p[0] ? " selected" : "") + ">" + U(p[1]) + "</option>";
+      }).join("");
+      return "<tr data-code=\"" + m.code + "\"><td>" + (m.name || "—") + "<br><code>" + m.code + "</code>" +
+        (m.active === false ? " · ✕" : "") + "</td><td>" + (m.memberId || "—") + "<br>" + (m.country || "") + "</td>" +
+        "<td><select data-plan>" + opts + "</select></td>" +
+        "<td>" + (m.seat ? "★ " + m.seat : "—") + "<br>" +
+        '<button class="mini2" data-seat-set>' + U("team.seatSet") + "</button>" +
+        '<button class="mini2" data-seat-clear>' + U("team.seatClear") + "</button>" +
+        '<button class="mini2" data-toggle>' + (m.active === false ? U("team.resume") : U("team.suspend")) + "</button>" +
+        '<button class="mini2" data-copy>' + U("team.codeCopy") + "</button></td></tr>";
+    }).join("");
+    adm.list.innerHTML = '<table><thead><tr><th>' + U("team.name") + " / " + U("team.code") + "</th><th>" +
+      U("team.mid") + "</th><th>" + U("team.plan") + "</th><th>" + U("team.seat") + "</th></tr></thead><tbody>" + rows + "</tbody></table>";
+  }
+  function loadList() {
+    admOut("…", "");
+    admCall("list").then(function (j) {
+      if (j && j.ok) { renderList(j.members || []); admOut(U("team.ok") + " · " + (j.members || []).length, "ok"); }
+      else admOut(U("team.bad"), "err");
+    }).catch(function () { admOut(U("team.err"), "err"); });
+  }
+  if (adm.load) adm.load.addEventListener("click", loadList);
+  if (adm.add) adm.add.addEventListener("click", function () {
+    admOut("…", "");
+    admCall("create", { name: adm.name.value.trim(), memberId: adm.mid.value.trim(), country: adm.country.value, plan: "team_free" })
+      .then(function (j) {
+        if (j && j.ok) { admOut(U("team.ok") + " · " + j.member.code, "ok"); adm.name.value = ""; adm.mid.value = ""; loadList(); }
+        else admOut(U("team.bad"), "err");
+      }).catch(function () { admOut(U("team.err"), "err"); });
+  });
+  if (adm.list) adm.list.addEventListener("click", function (e) {
+    var tr = e.target.closest("tr[data-code]"); if (!tr) return;
+    var code = tr.getAttribute("data-code");
+    if (e.target.matches("[data-copy]")) { copyText(code); return; }
+    if (e.target.matches("[data-toggle]")) {
+      var on = e.target.textContent === U("team.suspend");
+      admCall("active", { code: code, active: !on }).then(loadList).catch(function () { admOut(U("team.err"), "err"); });
+      return;
+    }
+    if (e.target.matches("[data-seat-set]")) {
+      admCall("seat", { code: code, iso: (adm.country.value || "") }).then(function (j) {
+        if (j && j.ok) loadList(); else admOut(j && j.error === "seat_taken" ? U("lead.taken") : U("team.bad"), "err");
+      }).catch(function () { admOut(U("team.err"), "err"); });
+      return;
+    }
+    if (e.target.matches("[data-seat-clear]")) {
+      admCall("seat", { code: code, clear: true }).then(loadList).catch(function () { admOut(U("team.err"), "err"); });
+    }
+  });
+  if (adm.list) adm.list.addEventListener("change", function (e) {
+    var tr = e.target.closest("tr[data-code]"); if (!tr || !e.target.matches("[data-plan]")) return;
+    admCall("plan", { code: tr.getAttribute("data-code"), plan: e.target.value })
+      .then(function (j) { if (j && j.ok) loadList(); else admOut(U("team.bad"), "err"); })
+      .catch(function () { admOut(U("team.err"), "err"); });
+  });
+})();
 </script>
+<script src="../../assets/global/presenter.js" defer></script>
 </body>
 </html>

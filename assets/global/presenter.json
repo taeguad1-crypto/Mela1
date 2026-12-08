@@ -1,0 +1,2682 @@
+{
+ "ko": {
+  "name": "사랑방 안내자",
+  "greet": [
+   {
+    "t": "어서 오세요. 멜라루카 사랑방에 오신 것을 진심으로 환영합니다.",
+    "slide": "company",
+    "gesture": "wave"
+   },
+   {
+    "t": "저는 이 집의 사랑방 안내자입니다. 궁금한 건 언제든지 편하게 물어보세요. 저는 여기 있습니다.",
+    "slide": "company",
+    "gesture": "present"
+   },
+   {
+    "t": "먼저 어떤 이야기가 궁금하신가요? 이번 달 행사와 소비자 혜택, 회사 소개, 우대회원 혜택, 보상플랜, 글로벌 팀과 시작 방법 중에서 골라 주세요.",
+    "slide": "topics",
+    "gesture": "point"
+   }
+  ],
+  "topics": [
+   {
+    "id": "events",
+    "label": "이번 달 행사·혜택",
+    "say": [
+     {
+      "t": "이번 달 우리나라 행사부터 보여 드릴게요. 카탈로그와 멜라라이프 할인·선물 행사는 매달 달라집니다.",
+      "slide": "events",
+      "gesture": "present"
+     },
+     {
+      "t": "한국에서는 12월에 새로 가입하거나 돌아온 회원이 12월과 1월에 35포인트를 사면, 1월 주문 때 49,600원 상당의 웰니스 제품 세 가지를 받습니다.",
+      "slide": "events2",
+      "gesture": "point"
+     },
+     {
+      "t": "55, 75, 95포인트 구간별 사은품과 열한 가지 특가, 세 가지 비즈니스 인센티브도 함께 진행 중입니다. 조건과 기간은 그 나라 공식 공지를 따릅니다.",
+      "slide": "events2",
+      "gesture": "present"
+     }
+    ]
+   },
+   {
+    "id": "company",
+    "label": "회사 소개",
+    "say": [
+     {
+      "t": "멜라루카는 1985년 미국 아이다호 폴스에서 시작했습니다. 광고가 아니라 소개로 자란 회사입니다.",
+      "slide": "company",
+      "gesture": "present"
+     },
+     {
+      "t": "지금은 20개국에서 450가지가 넘는 제품을 만들고, 연 매출은 20억 달러를 넘습니다.",
+      "slide": "company2",
+      "gesture": "point"
+     },
+     {
+      "t": "재고를 떠안기거나 판매를 강요하지 않습니다. 회사가 만들어 소비자에게 직접 파는 구조라서 중간 단계가 없습니다.",
+      "slide": "company3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "member",
+    "label": "우대회원 혜택",
+    "say": [
+     {
+      "t": "우대회원은 매달 35포인트를 사면 회원가로 제품을 받습니다. 회원가는 정상가보다 30에서 50퍼센트 낮습니다.",
+      "slide": "member",
+      "gesture": "present"
+     },
+     {
+      "t": "구매할 때마다 적립금이 쌓여 제품으로 돌아오고, 한 달을 거르면 미리 정한 백업오더가 대신 나가 혜택이 유지됩니다.",
+      "slide": "member2",
+      "gesture": "point"
+     },
+     {
+      "t": "첫 6개월은 매달 환영 프로모션이 있고, 카탈로그와 멜라라이프 특가는 매달 새로 나옵니다.",
+      "slide": "member3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "plan",
+    "label": "보상플랜·수익 구조",
+    "say": [
+     {
+      "t": "보상플랜은 소개한 고객이 계속 구매할 때 반복해서 발생하는 구조입니다. 그래서 먼저 디렉터가 되는 이유부터 말씀드릴게요.",
+      "slide": "plan",
+      "gesture": "present"
+     },
+     {
+      "t": "한국에서는 개인 추천 8명이면 디렉터, 10명이면 디렉터2, 11명과 디렉터 1명이면 디렉터3입니다. 보너스는 41만 원, 누적 107만 2,500원, 누적 256만 1,250원입니다.",
+      "slide": "plan2",
+      "gesture": "point"
+     },
+     {
+      "t": "2025년 공시를 보면 한국 전체 후원수당은 62억 2,667만 원, 1인 평균 153만 4,418원이었습니다. 수입은 노력과 시장에 따라 다르고 보장되지 않습니다.",
+      "slide": "plan3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "global",
+    "label": "글로벌 팀·시작",
+    "say": [
+     {
+      "t": "우리 팀은 20개 오픈 마켓에서 글로벌 라인 형성을 돕습니다. 다국어 안내와 온보딩, 교육, 성공의 7단계가 준비되어 있습니다.",
+      "slide": "global",
+      "gesture": "present"
+     },
+     {
+      "t": "시작은 간단합니다. 사는 나라의 공식 사이트에서 가입하고, 추천인 번호 1611466936을 쓰고, 35포인트로 시작하시면 됩니다.",
+      "slide": "start",
+      "gesture": "point"
+     },
+     {
+      "t": "해외로 넓힐 때는 IMEA 승인을 받고 국가마다 별도 동의를 합니다. 제품은 각 국가 시장이 직접 배송합니다.",
+      "slide": "global2",
+      "gesture": "clasp"
+     }
+    ]
+   }
+  ],
+  "askInvite": "궁금한 게 있으면 말로 물어보세요. 아는 건 바로 답하고, 모르는 건 공식 자료로 확인해서 알려 드릴게요.",
+  "resume": "다른 주제로 안내해 드릴까요? 아니면 더 물어보실 게 있으세요?",
+  "slides": {
+   "topics": {
+    "title": "무엇이 궁금하세요?",
+    "items": [
+     "이번 달 행사·소비자 혜택",
+     "회사 소개",
+     "우대회원 혜택",
+     "보상플랜·수익 구조",
+     "글로벌 팀·시작"
+    ],
+    "img": "hero.jpg"
+   },
+   "company": {
+    "title": "1985년, 아이다호 폴스",
+    "items": [
+     "광고가 아니라 소개로 자란 회사",
+     "6가지 토탈 웰니스",
+     "소비자 직판 구조"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "company2": {
+    "title": "20개국 · 450가지 제품",
+    "items": [
+     "연 매출 20억 달러 이상",
+     "20개 공식 마켓",
+     "450+ 웰니스 제품"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "company3": {
+    "title": "다단계가 아닌 소비자 회사",
+    "items": [
+     "재고 사재기 없음",
+     "판매 할당·강매 없음",
+     "회사가 직접 만들어 직접 판매"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "member": {
+    "title": "35포인트 · 회원가 30~50%",
+    "items": [
+     "매달 35포인트가 회원가 기준",
+     "정상가 대비 30~50% 할인",
+     "국가별 조건 상이"
+    ],
+    "img": "product-melapower.png"
+   },
+   "member2": {
+    "title": "적립금과 백업오더",
+    "items": [
+     "LSD 적립 → 무료 제품",
+     "한 달을 거르면 백업오더",
+     "백업오더는 변경·해지 가능"
+    ],
+    "img": "product-renew.png"
+   },
+   "member3": {
+    "title": "매달 바뀌는 혜택",
+    "items": [
+     "2~6개월 환영 프로모션",
+     "매달 새 카탈로그",
+     "멜라라이프 할인·선물"
+    ],
+    "img": "product-oils.png"
+   },
+   "plan": {
+    "title": "왜 디렉터인가",
+    "items": [
+     "소비자 → 우대회원 → 디렉터",
+     "반복 구매에 기반한 구조",
+     "팀의 지원과 글로벌 확장"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "plan2": {
+    "title": "한국 디렉터 사다리",
+    "items": [
+     "디렉터 8명 · 41만 원",
+     "디렉터2 10명 · 누적 107만 2,500원",
+     "디렉터3 11명+ · 누적 256만 1,250원"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "plan3": {
+    "title": "2025년 평균 공시",
+    "items": [
+     "총 62억 2,667만 원",
+     "1인 평균 153만 4,418원",
+     "수입은 보장되지 않습니다"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "global": {
+    "title": "20개 마켓 · 글로벌 팀",
+    "items": [
+     "IMEA 국제 독립사업가",
+     "다국어 안내·온보딩·교육",
+     "성공의 7단계"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "global2": {
+    "title": "국가별 배송 원칙",
+    "items": [
+     "제품은 각국 시장이 배송",
+     "국가 간 교차 판매 금지",
+     "현지 규정 준수"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "start": {
+    "title": "시작 5단계",
+    "items": [
+     "사는 나라 공식 사이트",
+     "35포인트로 시작",
+     "추천인 1611466936"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events": {
+    "title": "이번 달 행사",
+    "items": [
+     "카탈로그·특가 매달 변경",
+     "국가별 공식 페이지 확인",
+     "멜라라이프 할인·선물"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events2": {
+    "title": "12월 한국 프로모션",
+    "items": [
+     "12월+1월 35P → 3종 증정",
+     "55·75·95P 사은품",
+     "공식 공지 기준"
+    ],
+    "img": "product-peak.jpg"
+   }
+  }
+ },
+ "en": {
+  "name": "Sarangbang Guide",
+  "greet": [
+   {
+    "t": "Welcome. It is a real pleasure to have you here at the Melaleuca Sarangbang.",
+    "slide": "company",
+    "gesture": "wave"
+   },
+   {
+    "t": "I am the Sarangbang Guide of this house. Ask me anything, any time. I am right here.",
+    "slide": "company",
+    "gesture": "present"
+   },
+   {
+    "t": "Where would you like to start? This month's events and consumer benefits, the company, preferred membership, the compensation plan, or our global team and how to begin.",
+    "slide": "topics",
+    "gesture": "point"
+   }
+  ],
+  "topics": [
+   {
+    "id": "events",
+    "label": "This month & benefits",
+    "say": [
+     {
+      "t": "Let me show you this month's events first. The catalogue and the MelaLife discount and gift offers change every month.",
+      "slide": "events",
+      "gesture": "present"
+     },
+     {
+      "t": "In Korea this December, a new or returning member who buys thirty-five points in both December and January receives three wellness products worth about forty-nine thousand six hundred won with the January order.",
+      "slide": "events2",
+      "gesture": "point"
+     },
+     {
+      "t": "There are also gifts at fifty-five, seventy-five and ninety-five points, eleven product specials and three business incentives. Terms follow each country's official notice.",
+      "slide": "events2",
+      "gesture": "present"
+     }
+    ]
+   },
+   {
+    "id": "company",
+    "label": "The company",
+    "say": [
+     {
+      "t": "Melaleuca began in 1985 in Idaho Falls, in the United States. It grew by recommendation, not by advertising.",
+      "slide": "company",
+      "gesture": "present"
+     },
+     {
+      "t": "Today it makes more than four hundred and fifty products in twenty countries, with annual revenue above two billion dollars.",
+      "slide": "company2",
+      "gesture": "point"
+     },
+     {
+      "t": "Nobody is asked to stock inventory or to pressure anyone to sell. The company makes the products and sells them directly, so there is no middle layer.",
+      "slide": "company3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "member",
+    "label": "Membership",
+    "say": [
+     {
+      "t": "A Preferred Member orders thirty-five points a month and buys at member prices, which run thirty to fifty per cent below regular price.",
+      "slide": "member",
+      "gesture": "present"
+     },
+     {
+      "t": "Purchases build loyalty dollars that come back as free product, and if a month is missed a pre-set backup order ships so the benefits stay intact.",
+      "slide": "member2",
+      "gesture": "point"
+     },
+     {
+      "t": "The first six months carry welcome promotions, and the catalogue and MelaLife specials are new every month.",
+      "slide": "member3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "plan",
+    "label": "Plan & income",
+    "say": [
+     {
+      "t": "The plan pays while referred customers keep buying, so let me start with why a Director step matters at all.",
+      "slide": "plan",
+      "gesture": "present"
+     },
+     {
+      "t": "In Korea, eight personal referrals make a Director, ten make Director 2, and eleven plus one Director make Director 3. The bonuses are four hundred and ten thousand won, one million seventy-two thousand five hundred cumulative, and two million five hundred sixty-one thousand two hundred fifty cumulative.",
+      "slide": "plan2",
+      "gesture": "point"
+     },
+     {
+      "t": "The 2025 disclosure shows total sponsorship payments in Korea of about six point two billion won, an average of one million five hundred thirty-four thousand four hundred eighteen won per person. Income varies with effort and market, and is not guaranteed.",
+      "slide": "plan3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "global",
+    "label": "Global team & start",
+    "say": [
+     {
+      "t": "Our team helps build lines across twenty open markets, with guidance in ten languages, onboarding, training, and the seven activities.",
+      "slide": "global",
+      "gesture": "present"
+     },
+     {
+      "t": "Starting is simple. Join on your own country's official site, use referrer number 1611466936, and begin with thirty-five points.",
+      "slide": "start",
+      "gesture": "point"
+     },
+     {
+      "t": "To work beyond your country you need IMEA approval and a separate consent for each market. Products are delivered by each local market.",
+      "slide": "global2",
+      "gesture": "clasp"
+     }
+    ]
+   }
+  ],
+  "askInvite": "If something is on your mind, just ask out loud. I will answer what I know, and check official material for what I do not.",
+  "resume": "Shall I walk you through another topic, or would you like to ask something else?",
+  "slides": {
+   "topics": {
+    "title": "What would you like to know?",
+    "items": [
+     "This month & benefits",
+     "The company",
+     "Membership",
+     "Plan & income",
+     "Global team & start"
+    ],
+    "img": "hero.jpg"
+   },
+   "company": {
+    "title": "Idaho Falls, 1985",
+    "items": [
+     "Grown by recommendation, not ads",
+     "Six kinds of total wellness",
+     "Direct to the consumer"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "company2": {
+    "title": "20 markets · 450+ products",
+    "items": [
+     "Annual revenue above USD 2B",
+     "20 official markets",
+     "450+ wellness products"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "company3": {
+    "title": "A consumer company, not a pyramid",
+    "items": [
+     "No inventory to buy",
+     "No quotas or pressure",
+     "Made and sold direct"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "member": {
+    "title": "35 points · 30-50% member price",
+    "items": [
+     "35 points a month",
+     "30-50% below regular price",
+     "Terms differ by market"
+    ],
+    "img": "product-melapower.png"
+   },
+   "member2": {
+    "title": "Loyalty dollars and Backup Order",
+    "items": [
+     "Loyalty dollars become product",
+     "Backup Order protects benefits",
+     "Can be changed or cancelled"
+    ],
+    "img": "product-renew.png"
+   },
+   "member3": {
+    "title": "New benefits each month",
+    "items": [
+     "Welcome promotions months 2-6",
+     "New catalogue monthly",
+     "MelaLife discounts and gifts"
+    ],
+    "img": "product-oils.png"
+   },
+   "plan": {
+    "title": "Why the Director step",
+    "items": [
+     "Customer to member to Director",
+     "Built on repeat purchase",
+     "Team support and global reach"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "plan2": {
+    "title": "Korea Director ladder",
+    "items": [
+     "Director: 8 referrals, KRW 410,000",
+     "Director 2: 10, KRW 1,072,500 cumulative",
+     "Director 3: 11+, KRW 2,561,250 cumulative"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "plan3": {
+    "title": "2025 average disclosure",
+    "items": [
+     "Total KRW 6,226,670,157",
+     "Average KRW 1,534,418 per person",
+     "Income is not guaranteed"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "global": {
+    "title": "20 markets, one team",
+    "items": [
+     "IMEA international status",
+     "Guidance, onboarding, training",
+     "The seven activities"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "global2": {
+    "title": "How delivery works",
+    "items": [
+     "Each market delivers its own",
+     "No cross-border selling",
+     "Local rules apply"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "start": {
+    "title": "Five steps to begin",
+    "items": [
+     "Your country's official site",
+     "Start with 35 points",
+     "Referrer 1611466936"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events": {
+    "title": "This month's events",
+    "items": [
+     "New catalogue and specials",
+     "Check your official page",
+     "MelaLife discounts and gifts"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events2": {
+    "title": "December in Korea",
+    "items": [
+     "35 points in Dec + Jan: 3 products",
+     "Gifts at 55, 75, 95 points",
+     "Official notice governs"
+    ],
+    "img": "product-peak.jpg"
+   }
+  }
+ },
+ "nl": {
+  "name": "Sarangbang-gids",
+  "greet": [
+   {
+    "t": "Welcome. It is a real pleasure to have you here at the Melaleuca Sarangbang.",
+    "slide": "company",
+    "gesture": "wave"
+   },
+   {
+    "t": "Ik ben de Sarangbang-gids van dit huis. Vraag me alles, wanneer je maar wilt. Ik ben hier.",
+    "slide": "company",
+    "gesture": "present"
+   },
+   {
+    "t": "Where would you like to start? This month's events and consumer benefits, the company, preferred membership, the compensation plan, or our global team and how to begin.",
+    "slide": "topics",
+    "gesture": "point"
+   }
+  ],
+  "topics": [
+   {
+    "id": "events",
+    "label": "This month & benefits",
+    "say": [
+     {
+      "t": "Let me show you this month's events first. The catalogue and the MelaLife discount and gift offers change every month.",
+      "slide": "events",
+      "gesture": "present"
+     },
+     {
+      "t": "In Korea this December, a new or returning member who buys thirty-five points in both December and January receives three wellness products worth about forty-nine thousand six hundred won with the January order.",
+      "slide": "events2",
+      "gesture": "point"
+     },
+     {
+      "t": "There are also gifts at fifty-five, seventy-five and ninety-five points, eleven product specials and three business incentives. Terms follow each country's official notice.",
+      "slide": "events2",
+      "gesture": "present"
+     }
+    ]
+   },
+   {
+    "id": "company",
+    "label": "The company",
+    "say": [
+     {
+      "t": "Melaleuca began in 1985 in Idaho Falls, in the United States. It grew by recommendation, not by advertising.",
+      "slide": "company",
+      "gesture": "present"
+     },
+     {
+      "t": "Today it makes more than four hundred and fifty products in twenty countries, with annual revenue above two billion dollars.",
+      "slide": "company2",
+      "gesture": "point"
+     },
+     {
+      "t": "Nobody is asked to stock inventory or to pressure anyone to sell. The company makes the products and sells them directly, so there is no middle layer.",
+      "slide": "company3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "member",
+    "label": "Membership",
+    "say": [
+     {
+      "t": "A Preferred Member orders thirty-five points a month and buys at member prices, which run thirty to fifty per cent below regular price.",
+      "slide": "member",
+      "gesture": "present"
+     },
+     {
+      "t": "Purchases build loyalty dollars that come back as free product, and if a month is missed a pre-set backup order ships so the benefits stay intact.",
+      "slide": "member2",
+      "gesture": "point"
+     },
+     {
+      "t": "The first six months carry welcome promotions, and the catalogue and MelaLife specials are new every month.",
+      "slide": "member3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "plan",
+    "label": "Plan & income",
+    "say": [
+     {
+      "t": "The plan pays while referred customers keep buying, so let me start with why a Director step matters at all.",
+      "slide": "plan",
+      "gesture": "present"
+     },
+     {
+      "t": "In Korea, eight personal referrals make a Director, ten make Director 2, and eleven plus one Director make Director 3. The bonuses are four hundred and ten thousand won, one million seventy-two thousand five hundred cumulative, and two million five hundred sixty-one thousand two hundred fifty cumulative.",
+      "slide": "plan2",
+      "gesture": "point"
+     },
+     {
+      "t": "The 2025 disclosure shows total sponsorship payments in Korea of about six point two billion won, an average of one million five hundred thirty-four thousand four hundred eighteen won per person. Income varies with effort and market, and is not guaranteed.",
+      "slide": "plan3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "global",
+    "label": "Global team & start",
+    "say": [
+     {
+      "t": "Our team helps build lines across twenty open markets, with guidance in ten languages, onboarding, training, and the seven activities.",
+      "slide": "global",
+      "gesture": "present"
+     },
+     {
+      "t": "Starting is simple. Join on your own country's official site, use referrer number 1611466936, and begin with thirty-five points.",
+      "slide": "start",
+      "gesture": "point"
+     },
+     {
+      "t": "To work beyond your country you need IMEA approval and a separate consent for each market. Products are delivered by each local market.",
+      "slide": "global2",
+      "gesture": "clasp"
+     }
+    ]
+   }
+  ],
+  "askInvite": "If something is on your mind, just ask out loud. I will answer what I know, and check official material for what I do not.",
+  "resume": "Shall I walk you through another topic, or would you like to ask something else?",
+  "slides": {
+   "topics": {
+    "title": "What would you like to know?",
+    "items": [
+     "This month & benefits",
+     "The company",
+     "Membership",
+     "Plan & income",
+     "Global team & start"
+    ],
+    "img": "hero.jpg"
+   },
+   "company": {
+    "title": "Idaho Falls, 1985",
+    "items": [
+     "Grown by recommendation, not ads",
+     "Six kinds of total wellness",
+     "Direct to the consumer"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "company2": {
+    "title": "20 markets · 450+ products",
+    "items": [
+     "Annual revenue above USD 2B",
+     "20 official markets",
+     "450+ wellness products"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "company3": {
+    "title": "A consumer company, not a pyramid",
+    "items": [
+     "No inventory to buy",
+     "No quotas or pressure",
+     "Made and sold direct"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "member": {
+    "title": "35 points · 30-50% member price",
+    "items": [
+     "35 points a month",
+     "30-50% below regular price",
+     "Terms differ by market"
+    ],
+    "img": "product-melapower.png"
+   },
+   "member2": {
+    "title": "Loyalty dollars and Backup Order",
+    "items": [
+     "Loyalty dollars become product",
+     "Backup Order protects benefits",
+     "Can be changed or cancelled"
+    ],
+    "img": "product-renew.png"
+   },
+   "member3": {
+    "title": "New benefits each month",
+    "items": [
+     "Welcome promotions months 2-6",
+     "New catalogue monthly",
+     "MelaLife discounts and gifts"
+    ],
+    "img": "product-oils.png"
+   },
+   "plan": {
+    "title": "Why the Director step",
+    "items": [
+     "Customer to member to Director",
+     "Built on repeat purchase",
+     "Team support and global reach"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "plan2": {
+    "title": "Korea Director ladder",
+    "items": [
+     "Director: 8 referrals, KRW 410,000",
+     "Director 2: 10, KRW 1,072,500 cumulative",
+     "Director 3: 11+, KRW 2,561,250 cumulative"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "plan3": {
+    "title": "2025 average disclosure",
+    "items": [
+     "Total KRW 6,226,670,157",
+     "Average KRW 1,534,418 per person",
+     "Income is not guaranteed"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "global": {
+    "title": "20 markets, one team",
+    "items": [
+     "IMEA international status",
+     "Guidance, onboarding, training",
+     "The seven activities"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "global2": {
+    "title": "How delivery works",
+    "items": [
+     "Each market delivers its own",
+     "No cross-border selling",
+     "Local rules apply"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "start": {
+    "title": "Five steps to begin",
+    "items": [
+     "Your country's official site",
+     "Start with 35 points",
+     "Referrer 1611466936"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events": {
+    "title": "This month's events",
+    "items": [
+     "New catalogue and specials",
+     "Check your official page",
+     "MelaLife discounts and gifts"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events2": {
+    "title": "December in Korea",
+    "items": [
+     "35 points in Dec + Jan: 3 products",
+     "Gifts at 55, 75, 95 points",
+     "Official notice governs"
+    ],
+    "img": "product-peak.jpg"
+   }
+  }
+ },
+ "pl": {
+  "name": "Przewodnik Sarangbangu",
+  "greet": [
+   {
+    "t": "Welcome. It is a real pleasure to have you here at the Melaleuca Sarangbang.",
+    "slide": "company",
+    "gesture": "wave"
+   },
+   {
+    "t": "Jestem Przewodnikiem Sarangbangu. Pytaj o wszystko, kiedy chcesz. Jestem tutaj.",
+    "slide": "company",
+    "gesture": "present"
+   },
+   {
+    "t": "Where would you like to start? This month's events and consumer benefits, the company, preferred membership, the compensation plan, or our global team and how to begin.",
+    "slide": "topics",
+    "gesture": "point"
+   }
+  ],
+  "topics": [
+   {
+    "id": "events",
+    "label": "This month & benefits",
+    "say": [
+     {
+      "t": "Let me show you this month's events first. The catalogue and the MelaLife discount and gift offers change every month.",
+      "slide": "events",
+      "gesture": "present"
+     },
+     {
+      "t": "In Korea this December, a new or returning member who buys thirty-five points in both December and January receives three wellness products worth about forty-nine thousand six hundred won with the January order.",
+      "slide": "events2",
+      "gesture": "point"
+     },
+     {
+      "t": "There are also gifts at fifty-five, seventy-five and ninety-five points, eleven product specials and three business incentives. Terms follow each country's official notice.",
+      "slide": "events2",
+      "gesture": "present"
+     }
+    ]
+   },
+   {
+    "id": "company",
+    "label": "The company",
+    "say": [
+     {
+      "t": "Melaleuca began in 1985 in Idaho Falls, in the United States. It grew by recommendation, not by advertising.",
+      "slide": "company",
+      "gesture": "present"
+     },
+     {
+      "t": "Today it makes more than four hundred and fifty products in twenty countries, with annual revenue above two billion dollars.",
+      "slide": "company2",
+      "gesture": "point"
+     },
+     {
+      "t": "Nobody is asked to stock inventory or to pressure anyone to sell. The company makes the products and sells them directly, so there is no middle layer.",
+      "slide": "company3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "member",
+    "label": "Membership",
+    "say": [
+     {
+      "t": "A Preferred Member orders thirty-five points a month and buys at member prices, which run thirty to fifty per cent below regular price.",
+      "slide": "member",
+      "gesture": "present"
+     },
+     {
+      "t": "Purchases build loyalty dollars that come back as free product, and if a month is missed a pre-set backup order ships so the benefits stay intact.",
+      "slide": "member2",
+      "gesture": "point"
+     },
+     {
+      "t": "The first six months carry welcome promotions, and the catalogue and MelaLife specials are new every month.",
+      "slide": "member3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "plan",
+    "label": "Plan & income",
+    "say": [
+     {
+      "t": "The plan pays while referred customers keep buying, so let me start with why a Director step matters at all.",
+      "slide": "plan",
+      "gesture": "present"
+     },
+     {
+      "t": "In Korea, eight personal referrals make a Director, ten make Director 2, and eleven plus one Director make Director 3. The bonuses are four hundred and ten thousand won, one million seventy-two thousand five hundred cumulative, and two million five hundred sixty-one thousand two hundred fifty cumulative.",
+      "slide": "plan2",
+      "gesture": "point"
+     },
+     {
+      "t": "The 2025 disclosure shows total sponsorship payments in Korea of about six point two billion won, an average of one million five hundred thirty-four thousand four hundred eighteen won per person. Income varies with effort and market, and is not guaranteed.",
+      "slide": "plan3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "global",
+    "label": "Global team & start",
+    "say": [
+     {
+      "t": "Our team helps build lines across twenty open markets, with guidance in ten languages, onboarding, training, and the seven activities.",
+      "slide": "global",
+      "gesture": "present"
+     },
+     {
+      "t": "Starting is simple. Join on your own country's official site, use referrer number 1611466936, and begin with thirty-five points.",
+      "slide": "start",
+      "gesture": "point"
+     },
+     {
+      "t": "To work beyond your country you need IMEA approval and a separate consent for each market. Products are delivered by each local market.",
+      "slide": "global2",
+      "gesture": "clasp"
+     }
+    ]
+   }
+  ],
+  "askInvite": "If something is on your mind, just ask out loud. I will answer what I know, and check official material for what I do not.",
+  "resume": "Shall I walk you through another topic, or would you like to ask something else?",
+  "slides": {
+   "topics": {
+    "title": "What would you like to know?",
+    "items": [
+     "This month & benefits",
+     "The company",
+     "Membership",
+     "Plan & income",
+     "Global team & start"
+    ],
+    "img": "hero.jpg"
+   },
+   "company": {
+    "title": "Idaho Falls, 1985",
+    "items": [
+     "Grown by recommendation, not ads",
+     "Six kinds of total wellness",
+     "Direct to the consumer"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "company2": {
+    "title": "20 markets · 450+ products",
+    "items": [
+     "Annual revenue above USD 2B",
+     "20 official markets",
+     "450+ wellness products"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "company3": {
+    "title": "A consumer company, not a pyramid",
+    "items": [
+     "No inventory to buy",
+     "No quotas or pressure",
+     "Made and sold direct"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "member": {
+    "title": "35 points · 30-50% member price",
+    "items": [
+     "35 points a month",
+     "30-50% below regular price",
+     "Terms differ by market"
+    ],
+    "img": "product-melapower.png"
+   },
+   "member2": {
+    "title": "Loyalty dollars and Backup Order",
+    "items": [
+     "Loyalty dollars become product",
+     "Backup Order protects benefits",
+     "Can be changed or cancelled"
+    ],
+    "img": "product-renew.png"
+   },
+   "member3": {
+    "title": "New benefits each month",
+    "items": [
+     "Welcome promotions months 2-6",
+     "New catalogue monthly",
+     "MelaLife discounts and gifts"
+    ],
+    "img": "product-oils.png"
+   },
+   "plan": {
+    "title": "Why the Director step",
+    "items": [
+     "Customer to member to Director",
+     "Built on repeat purchase",
+     "Team support and global reach"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "plan2": {
+    "title": "Korea Director ladder",
+    "items": [
+     "Director: 8 referrals, KRW 410,000",
+     "Director 2: 10, KRW 1,072,500 cumulative",
+     "Director 3: 11+, KRW 2,561,250 cumulative"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "plan3": {
+    "title": "2025 average disclosure",
+    "items": [
+     "Total KRW 6,226,670,157",
+     "Average KRW 1,534,418 per person",
+     "Income is not guaranteed"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "global": {
+    "title": "20 markets, one team",
+    "items": [
+     "IMEA international status",
+     "Guidance, onboarding, training",
+     "The seven activities"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "global2": {
+    "title": "How delivery works",
+    "items": [
+     "Each market delivers its own",
+     "No cross-border selling",
+     "Local rules apply"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "start": {
+    "title": "Five steps to begin",
+    "items": [
+     "Your country's official site",
+     "Start with 35 points",
+     "Referrer 1611466936"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events": {
+    "title": "This month's events",
+    "items": [
+     "New catalogue and specials",
+     "Check your official page",
+     "MelaLife discounts and gifts"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events2": {
+    "title": "December in Korea",
+    "items": [
+     "35 points in Dec + Jan: 3 products",
+     "Gifts at 55, 75, 95 points",
+     "Official notice governs"
+    ],
+    "img": "product-peak.jpg"
+   }
+  }
+ },
+ "ms": {
+  "name": "Pemandu Sarangbang",
+  "greet": [
+   {
+    "t": "Welcome. It is a real pleasure to have you here at the Melaleuca Sarangbang.",
+    "slide": "company",
+    "gesture": "wave"
+   },
+   {
+    "t": "Saya Pemandu Sarangbang rumah ini. Tanyakan apa sahaja, bila-bila masa. Saya di sini.",
+    "slide": "company",
+    "gesture": "present"
+   },
+   {
+    "t": "Where would you like to start? This month's events and consumer benefits, the company, preferred membership, the compensation plan, or our global team and how to begin.",
+    "slide": "topics",
+    "gesture": "point"
+   }
+  ],
+  "topics": [
+   {
+    "id": "events",
+    "label": "This month & benefits",
+    "say": [
+     {
+      "t": "Let me show you this month's events first. The catalogue and the MelaLife discount and gift offers change every month.",
+      "slide": "events",
+      "gesture": "present"
+     },
+     {
+      "t": "In Korea this December, a new or returning member who buys thirty-five points in both December and January receives three wellness products worth about forty-nine thousand six hundred won with the January order.",
+      "slide": "events2",
+      "gesture": "point"
+     },
+     {
+      "t": "There are also gifts at fifty-five, seventy-five and ninety-five points, eleven product specials and three business incentives. Terms follow each country's official notice.",
+      "slide": "events2",
+      "gesture": "present"
+     }
+    ]
+   },
+   {
+    "id": "company",
+    "label": "The company",
+    "say": [
+     {
+      "t": "Melaleuca began in 1985 in Idaho Falls, in the United States. It grew by recommendation, not by advertising.",
+      "slide": "company",
+      "gesture": "present"
+     },
+     {
+      "t": "Today it makes more than four hundred and fifty products in twenty countries, with annual revenue above two billion dollars.",
+      "slide": "company2",
+      "gesture": "point"
+     },
+     {
+      "t": "Nobody is asked to stock inventory or to pressure anyone to sell. The company makes the products and sells them directly, so there is no middle layer.",
+      "slide": "company3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "member",
+    "label": "Membership",
+    "say": [
+     {
+      "t": "A Preferred Member orders thirty-five points a month and buys at member prices, which run thirty to fifty per cent below regular price.",
+      "slide": "member",
+      "gesture": "present"
+     },
+     {
+      "t": "Purchases build loyalty dollars that come back as free product, and if a month is missed a pre-set backup order ships so the benefits stay intact.",
+      "slide": "member2",
+      "gesture": "point"
+     },
+     {
+      "t": "The first six months carry welcome promotions, and the catalogue and MelaLife specials are new every month.",
+      "slide": "member3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "plan",
+    "label": "Plan & income",
+    "say": [
+     {
+      "t": "The plan pays while referred customers keep buying, so let me start with why a Director step matters at all.",
+      "slide": "plan",
+      "gesture": "present"
+     },
+     {
+      "t": "In Korea, eight personal referrals make a Director, ten make Director 2, and eleven plus one Director make Director 3. The bonuses are four hundred and ten thousand won, one million seventy-two thousand five hundred cumulative, and two million five hundred sixty-one thousand two hundred fifty cumulative.",
+      "slide": "plan2",
+      "gesture": "point"
+     },
+     {
+      "t": "The 2025 disclosure shows total sponsorship payments in Korea of about six point two billion won, an average of one million five hundred thirty-four thousand four hundred eighteen won per person. Income varies with effort and market, and is not guaranteed.",
+      "slide": "plan3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "global",
+    "label": "Global team & start",
+    "say": [
+     {
+      "t": "Our team helps build lines across twenty open markets, with guidance in ten languages, onboarding, training, and the seven activities.",
+      "slide": "global",
+      "gesture": "present"
+     },
+     {
+      "t": "Starting is simple. Join on your own country's official site, use referrer number 1611466936, and begin with thirty-five points.",
+      "slide": "start",
+      "gesture": "point"
+     },
+     {
+      "t": "To work beyond your country you need IMEA approval and a separate consent for each market. Products are delivered by each local market.",
+      "slide": "global2",
+      "gesture": "clasp"
+     }
+    ]
+   }
+  ],
+  "askInvite": "If something is on your mind, just ask out loud. I will answer what I know, and check official material for what I do not.",
+  "resume": "Shall I walk you through another topic, or would you like to ask something else?",
+  "slides": {
+   "topics": {
+    "title": "What would you like to know?",
+    "items": [
+     "This month & benefits",
+     "The company",
+     "Membership",
+     "Plan & income",
+     "Global team & start"
+    ],
+    "img": "hero.jpg"
+   },
+   "company": {
+    "title": "Idaho Falls, 1985",
+    "items": [
+     "Grown by recommendation, not ads",
+     "Six kinds of total wellness",
+     "Direct to the consumer"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "company2": {
+    "title": "20 markets · 450+ products",
+    "items": [
+     "Annual revenue above USD 2B",
+     "20 official markets",
+     "450+ wellness products"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "company3": {
+    "title": "A consumer company, not a pyramid",
+    "items": [
+     "No inventory to buy",
+     "No quotas or pressure",
+     "Made and sold direct"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "member": {
+    "title": "35 points · 30-50% member price",
+    "items": [
+     "35 points a month",
+     "30-50% below regular price",
+     "Terms differ by market"
+    ],
+    "img": "product-melapower.png"
+   },
+   "member2": {
+    "title": "Loyalty dollars and Backup Order",
+    "items": [
+     "Loyalty dollars become product",
+     "Backup Order protects benefits",
+     "Can be changed or cancelled"
+    ],
+    "img": "product-renew.png"
+   },
+   "member3": {
+    "title": "New benefits each month",
+    "items": [
+     "Welcome promotions months 2-6",
+     "New catalogue monthly",
+     "MelaLife discounts and gifts"
+    ],
+    "img": "product-oils.png"
+   },
+   "plan": {
+    "title": "Why the Director step",
+    "items": [
+     "Customer to member to Director",
+     "Built on repeat purchase",
+     "Team support and global reach"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "plan2": {
+    "title": "Korea Director ladder",
+    "items": [
+     "Director: 8 referrals, KRW 410,000",
+     "Director 2: 10, KRW 1,072,500 cumulative",
+     "Director 3: 11+, KRW 2,561,250 cumulative"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "plan3": {
+    "title": "2025 average disclosure",
+    "items": [
+     "Total KRW 6,226,670,157",
+     "Average KRW 1,534,418 per person",
+     "Income is not guaranteed"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "global": {
+    "title": "20 markets, one team",
+    "items": [
+     "IMEA international status",
+     "Guidance, onboarding, training",
+     "The seven activities"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "global2": {
+    "title": "How delivery works",
+    "items": [
+     "Each market delivers its own",
+     "No cross-border selling",
+     "Local rules apply"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "start": {
+    "title": "Five steps to begin",
+    "items": [
+     "Your country's official site",
+     "Start with 35 points",
+     "Referrer 1611466936"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events": {
+    "title": "This month's events",
+    "items": [
+     "New catalogue and specials",
+     "Check your official page",
+     "MelaLife discounts and gifts"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events2": {
+    "title": "December in Korea",
+    "items": [
+     "35 points in Dec + Jan: 3 products",
+     "Gifts at 55, 75, 95 points",
+     "Official notice governs"
+    ],
+    "img": "product-peak.jpg"
+   }
+  }
+ },
+ "ja": {
+  "name": "サランバンの案内役",
+  "greet": [
+   {
+    "t": "ようこそ。メラルーカサランバンにお越しいただき、嬉しく思います。",
+    "slide": "company",
+    "gesture": "wave"
+   },
+   {
+    "t": "この家のサランバンの案内役です。気になることはいつでも気軽に聞いてください。ここにいます。",
+    "slide": "company",
+    "gesture": "present"
+   },
+   {
+    "t": "どこから始めたいですか？今月のイベントや消費者の特典、会社、優先会員、報酬プラン、または私たちのグローバルチームと始め方について。",
+    "slide": "topics",
+    "gesture": "point"
+   }
+  ],
+  "topics": [
+   {
+    "id": "events",
+    "label": "今月と特典",
+    "say": [
+     {
+      "t": "まず、今月のイベントをお見せします。カタログとMelaLifeの割引やギフトオファーは毎月変わります。",
+      "slide": "events",
+      "gesture": "present"
+     },
+     {
+      "t": "韓国ではこの12月、新規または復帰会員が12月と1月に35ポイントを購入すると、1月の注文で約49,600ウォン相当のウェルネス製品3点を受け取ります。",
+      "slide": "events2",
+      "gesture": "point"
+     },
+     {
+      "t": "また、55、75、95ポイントでのギフト、11種類の製品特別、3つのビジネスインセンティブもあります。条件は各国の公式通知に従います。",
+      "slide": "events2",
+      "gesture": "present"
+     }
+    ]
+   },
+   {
+    "id": "company",
+    "label": "会社",
+    "say": [
+     {
+      "t": "メラルーカは1985年にアメリカのアイダホフォールズで始まりました。広告ではなく、推薦によって成長しました。",
+      "slide": "company",
+      "gesture": "present"
+     },
+     {
+      "t": "現在、20カ国で450以上の製品を製造し、年間収益は20億ドルを超えています。",
+      "slide": "company2",
+      "gesture": "point"
+     },
+     {
+      "t": "誰も在庫を持つことや、誰かに販売を強要されることはありません。会社が製品を製造し、直接販売するので、中間層はありません。",
+      "slide": "company3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "member",
+    "label": "会員",
+    "say": [
+     {
+      "t": "優先会員は毎月35ポイントを注文し、会員価格で購入します。これは通常価格の30〜50％引きです。",
+      "slide": "member",
+      "gesture": "present"
+     },
+     {
+      "t": "購入はロイヤリティドルを積み上げ、無料製品として戻ってきます。また、月を逃すと事前設定されたバックアップオーダーが発送され、特典が維持されます。",
+      "slide": "member2",
+      "gesture": "point"
+     },
+     {
+      "t": "最初の6ヶ月はウェルカムプロモーションがあり、カタログとMelaLifeの特別は毎月新しくなります。",
+      "slide": "member3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "plan",
+    "label": "プランと収入",
+    "say": [
+     {
+      "t": "プランは紹介した顧客が購入を続ける限り支払われます。だから、なぜディレクターステップが重要なのかを説明します。",
+      "slide": "plan",
+      "gesture": "present"
+     },
+     {
+      "t": "韓国では、8人の個人紹介がディレクター、10人がディレクター2、11人プラス1人のディレクターがディレクター3になります。ボーナスは410,000ウォン、1,072,500ウォンの累計、2,561,250ウォンの累計です。",
+      "slide": "plan2",
+      "gesture": "point"
+     },
+     {
+      "t": "2025年の開示では、韓国の総スポンサーシップ支払いは約62億ウォンで、1人当たりの平均は1,534,418ウォンです。収入は努力と市場によって異なり、保証されていません。",
+      "slide": "plan3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "global",
+    "label": "グローバルチームと始め方",
+    "say": [
+     {
+      "t": "私たちのチームは、20のオープン市場でラインを構築する手助けをし、10の言語でのガイダンス、オンボーディング、トレーニング、7つの活動を提供します。",
+      "slide": "global",
+      "gesture": "present"
+     },
+     {
+      "t": "始めるのは簡単です。自国の公式サイトに参加し、紹介者番号1611466936を使用し、35ポイントから始めてください。",
+      "slide": "start",
+      "gesture": "point"
+     },
+     {
+      "t": "自国を超えて働くにはIMEAの承認が必要で、各市場ごとに別途同意が必要です。製品は各地元市場によって配達されます。",
+      "slide": "global2",
+      "gesture": "clasp"
+     }
+    ]
+   }
+  ],
+  "askInvite": "何か気になることがあれば、声に出して聞いてください。私が知っていることに答え、知らないことは公式資料を確認します。",
+  "resume": "別のトピックを案内しましょうか、それとも何か他に聞きたいことがありますか？",
+  "slides": {
+   "topics": {
+    "title": "何を知りたいですか？",
+    "items": [
+     "今月と特典",
+     "会社",
+     "会員",
+     "プランと収入",
+     "グローバルチームと始め方"
+    ],
+    "img": "hero.jpg"
+   },
+   "company": {
+    "title": "アイダホフォールズ、1985年",
+    "items": [
+     "広告ではなく推薦で成長",
+     "6種類のトータルウェルネス",
+     "消費者に直接販売"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "company2": {
+    "title": "20市場 · 450以上の製品",
+    "items": [
+     "年間収益は20億ドル以上",
+     "20の公式市場",
+     "450以上のウェルネス製品"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "company3": {
+    "title": "消費者会社、ピラミッドではない",
+    "items": [
+     "購入する在庫なし",
+     "ノルマや圧力なし",
+     "直接製造・販売"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "member": {
+    "title": "35ポイント · 会員価格30-50%引き",
+    "items": [
+     "毎月35ポイント",
+     "通常価格の30-50%引き",
+     "条件は市場によって異なる"
+    ],
+    "img": "product-melapower.png"
+   },
+   "member2": {
+    "title": "ロイヤリティドルとバックアップオーダー",
+    "items": [
+     "ロイヤリティドルは製品になる",
+     "バックアップオーダーは特典を保護",
+     "変更またはキャンセル可能"
+    ],
+    "img": "product-renew.png"
+   },
+   "member3": {
+    "title": "毎月新しい特典",
+    "items": [
+     "ウェルカムプロモーション2-6ヶ月",
+     "毎月新しいカタログ",
+     "MelaLifeの割引とギフト"
+    ],
+    "img": "product-oils.png"
+   },
+   "plan": {
+    "title": "なぜディレクターステップが重要か",
+    "items": [
+     "顧客から会員、ディレクターへ",
+     "リピート購入に基づく",
+     "チームサポートとグローバルなリーチ"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "plan2": {
+    "title": "韓国のディレクター階層",
+    "items": [
+     "ディレクター: 8人の紹介、410,000ウォン",
+     "ディレクター2: 10人、累計1,072,500ウォン",
+     "ディレクター3: 11人以上、累計2,561,250ウォン"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "plan3": {
+    "title": "2025年の平均開示",
+    "items": [
+     "総額6,226,670,157ウォン",
+     "1人当たり平均1,534,418ウォン",
+     "収入は保証されていない"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "global": {
+    "title": "20市場、1つのチーム",
+    "items": [
+     "IMEA国際ステータス",
+     "ガイダンス、オンボーディング、トレーニング",
+     "7つの活動"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "global2": {
+    "title": "配達の仕組み",
+    "items": [
+     "各市場が自分の製品を配達",
+     "国境を越えた販売なし",
+     "地元のルールが適用される"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "start": {
+    "title": "始めるための5つのステップ",
+    "items": [
+     "自国の公式サイト",
+     "35ポイントから始める",
+     "紹介者1611466936"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events": {
+    "title": "今月のイベント",
+    "items": [
+     "新しいカタログと特別",
+     "公式ページを確認",
+     "MelaLifeの割引とギフト"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events2": {
+    "title": "韓国の12月",
+    "items": [
+     "12月と1月に35ポイント: 3製品",
+     "55、75、95ポイントでのギフト",
+     "公式通知に従う"
+    ],
+    "img": "product-peak.jpg"
+   }
+  }
+ },
+ "zhHant": {
+  "name": "愛心之家引導員",
+  "greet": [
+   {
+    "t": "歡迎。很高興您來到 Melaleuca 愛心之家。",
+    "slide": "company",
+    "gesture": "wave"
+   },
+   {
+    "t": "我是這個家的愛心之家引導員。有任何問題隨時問我，我就在這裡。",
+    "slide": "company",
+    "gesture": "present"
+   },
+   {
+    "t": "您想從哪裡開始？這個月的活動和消費者福利、公司、優先會員、補償計畫，還是我們的全球團隊和如何開始。",
+    "slide": "topics",
+    "gesture": "point"
+   }
+  ],
+  "topics": [
+   {
+    "id": "events",
+    "label": "這個月與福利",
+    "say": [
+     {
+      "t": "讓我先給您展示這個月的活動。目錄和 MelaLife 折扣及贈品每個月都會變更。",
+      "slide": "events",
+      "gesture": "present"
+     },
+     {
+      "t": "在韓國，這個十二月，新的或回歸的會員在十二月和一月購買三十五點，將在一月的訂單中獲得價值約四萬九千六百韓元的三種健康產品。",
+      "slide": "events2",
+      "gesture": "point"
+     },
+     {
+      "t": "還有在五十五、七十五和九十五點的贈品，十一個產品特價和三個商業獎勵。條款依各國官方通知為準。",
+      "slide": "events2",
+      "gesture": "present"
+     }
+    ]
+   },
+   {
+    "id": "company",
+    "label": "公司",
+    "say": [
+     {
+      "t": "Melaleuca 於1985年在美國愛達荷福爾斯成立。它是通過推薦而非廣告成長的。",
+      "slide": "company",
+      "gesture": "present"
+     },
+     {
+      "t": "今天它在二十個國家生產超過四百五十種產品，年收入超過二十億美元。",
+      "slide": "company2",
+      "gesture": "point"
+     },
+     {
+      "t": "沒有人被要求儲存庫存或施加壓力去銷售。公司直接生產產品並直接銷售，因此沒有中介層。",
+      "slide": "company3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "member",
+    "label": "會員",
+    "say": [
+     {
+      "t": "優先會員每月訂購三十五點，並以會員價格購買，這些價格比正常價格低三十到五十個百分比。",
+      "slide": "member",
+      "gesture": "present"
+     },
+     {
+      "t": "購買會累積忠誠購物美元，這些會以免費產品的形式回饋，如果某個月未購買，預設的備用訂單會發送，以保持福利不變。",
+      "slide": "member2",
+      "gesture": "point"
+     },
+     {
+      "t": "前六個月有歡迎促銷，目錄和 MelaLife 特價每個月都會更新。",
+      "slide": "member3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "plan",
+    "label": "計畫與收入",
+    "say": [
+     {
+      "t": "這個計畫在推薦的客戶持續購買時會支付，所以讓我先說明為什麼主任步驟很重要。",
+      "slide": "plan",
+      "gesture": "present"
+     },
+     {
+      "t": "在韓國，八個個人推薦成為主任，十個成為主任2，十一個加一個主任成為主任3。獎金分別為四十萬一千韓元、一百零七十二萬五千韓元的累計和兩百五十六萬一千兩百五十韓元的累計。",
+      "slide": "plan2",
+      "gesture": "point"
+     },
+     {
+      "t": "2025年的披露顯示，韓國的總贊助支付約為六十二億兩千六百七十萬韓元，平均每人一百五十三萬四千四百十八韓元。收入因努力和市場而異，並不保證。",
+      "slide": "plan3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "global",
+    "label": "全球團隊與開始",
+    "say": [
+     {
+      "t": "我們的團隊幫助在二十個開放市場中建立聯繫，提供十種語言的指導、入職、培訓和七項活動。",
+      "slide": "global",
+      "gesture": "present"
+     },
+     {
+      "t": "開始很簡單。請在您所在國家的官方網站上加入，使用推薦人號碼1611466936，並以三十五點開始。",
+      "slide": "start",
+      "gesture": "point"
+     },
+     {
+      "t": "要在您的國家之外工作，您需要 IMEA 批准和每個市場的單獨同意。產品由每個當地市場交付。",
+      "slide": "global2",
+      "gesture": "clasp"
+     }
+    ]
+   }
+  ],
+  "askInvite": "如果您有任何疑問，請隨時大聲詢問。我會回答我知道的問題，並查詢官方資料以解答我不知道的問題。",
+  "resume": "我可以帶您了解另一個主題，還是您想問其他問題？",
+  "slides": {
+   "topics": {
+    "title": "您想知道什麼？",
+    "items": [
+     "這個月與福利",
+     "公司",
+     "會員",
+     "計畫與收入",
+     "全球團隊與開始"
+    ],
+    "img": "hero.jpg"
+   },
+   "company": {
+    "title": "愛達荷福爾斯，1985",
+    "items": [
+     "通過推薦成長，而非廣告",
+     "六種全面健康",
+     "直接面對消費者"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "company2": {
+    "title": "20個市場 · 超過450種產品",
+    "items": [
+     "年收入超過20億美元",
+     "20個官方市場",
+     "超過450種健康產品"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "company3": {
+    "title": "一個消費者公司，而非金字塔",
+    "items": [
+     "不需要購買庫存",
+     "沒有配額或壓力",
+     "直接製造和銷售"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "member": {
+    "title": "35點 · 30-50% 會員價格",
+    "items": [
+     "每月35點",
+     "比正常價格低30-50%",
+     "條款因市場而異"
+    ],
+    "img": "product-melapower.png"
+   },
+   "member2": {
+    "title": "忠誠購物美元與備用訂單",
+    "items": [
+     "忠誠購物美元轉換為產品",
+     "備用訂單保護福利",
+     "可以更改或取消"
+    ],
+    "img": "product-renew.png"
+   },
+   "member3": {
+    "title": "每月新福利",
+    "items": [
+     "歡迎促銷2-6個月",
+     "每月新目錄",
+     "MelaLife 折扣和贈品"
+    ],
+    "img": "product-oils.png"
+   },
+   "plan": {
+    "title": "為什麼主任步驟重要",
+    "items": [
+     "從客戶到會員再到主任",
+     "建立在重複購買的基礎上",
+     "團隊支持和全球覆蓋"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "plan2": {
+    "title": "韓國主任階梯",
+    "items": [
+     "主任：8個推薦，410,000韓元",
+     "主任2：10個，累計1,072,500韓元",
+     "主任3：11個以上，累計2,561,250韓元"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "plan3": {
+    "title": "2025年平均披露",
+    "items": [
+     "總計6,226,670,157韓元",
+     "平均每人1,534,418韓元",
+     "收入不保證"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "global": {
+    "title": "20個市場，一個團隊",
+    "items": [
+     "IMEA國際地位",
+     "指導、入職、培訓",
+     "七項活動"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "global2": {
+    "title": "交付如何運作",
+    "items": [
+     "每個市場自行交付",
+     "不進行跨境銷售",
+     "適用當地規則"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "start": {
+    "title": "開始的五個步驟",
+    "items": [
+     "您所在國家的官方網站",
+     "以35點開始",
+     "推薦人1611466936"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events": {
+    "title": "這個月的活動",
+    "items": [
+     "新目錄和特價",
+     "查看您的官方頁面",
+     "MelaLife 折扣和贈品"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events2": {
+    "title": "十二月在韓國",
+    "items": [
+     "十二月和一月各35點：3種產品",
+     "在55、75、95點的贈品",
+     "官方通知為準"
+    ],
+    "img": "product-peak.jpg"
+   }
+  }
+ },
+ "zhHans": {
+  "name": "爱心之家引导员",
+  "greet": [
+   {
+    "t": "欢迎。很高兴您来到Melaleuca爱心之家。",
+    "slide": "company",
+    "gesture": "wave"
+   },
+   {
+    "t": "我是这个家的爱心之家引导员。有任何问题随时问我，我就在这里。",
+    "slide": "company",
+    "gesture": "present"
+   },
+   {
+    "t": "您想从哪里开始？本月的活动和消费者福利、公司、优先会员、补偿计划，还是我们的全球团队和如何开始。",
+    "slide": "topics",
+    "gesture": "point"
+   }
+  ],
+  "topics": [
+   {
+    "id": "events",
+    "label": "本月及福利",
+    "say": [
+     {
+      "t": "让我先给您展示本月的活动。目录和MelaLife的折扣及赠品每月都会变化。",
+      "slide": "events",
+      "gesture": "present"
+     },
+     {
+      "t": "在韩国，今年十二月，新的或回归的会员在十二月和一月购买三十五积分，将在一月订单中获得价值约四万九千六百韩元的三种健康产品。",
+      "slide": "events2",
+      "gesture": "point"
+     },
+     {
+      "t": "还有在五十五、七十五和九十五积分时的赠品，十一种产品特价和三项商业激励。条款遵循各国的官方通知。",
+      "slide": "events2",
+      "gesture": "present"
+     }
+    ]
+   },
+   {
+    "id": "company",
+    "label": "公司",
+    "say": [
+     {
+      "t": "Melaleuca于1985年在美国爱达荷福尔斯成立。它是通过推荐而非广告发展起来的。",
+      "slide": "company",
+      "gesture": "present"
+     },
+     {
+      "t": "今天，它在二十个国家生产超过四百五十种产品，年收入超过二十亿美元。",
+      "slide": "company2",
+      "gesture": "point"
+     },
+     {
+      "t": "没有人被要求囤积库存或施加压力去销售。公司直接生产产品并销售，因此没有中间层。",
+      "slide": "company3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "member",
+    "label": "会员",
+    "say": [
+     {
+      "t": "优先会员每月订购三十五积分，并以会员价格购买，价格比正常价格低三十到五十个百分点。",
+      "slide": "member",
+      "gesture": "present"
+     },
+     {
+      "t": "购买会积累忠诚购物美元，作为免费产品返还，如果错过一个月，会发出预设的补充订单，以保持福利不变。",
+      "slide": "member2",
+      "gesture": "point"
+     },
+     {
+      "t": "前六个月有欢迎促销，目录和MelaLife特价每月都有新内容。",
+      "slide": "member3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "plan",
+    "label": "计划与收入",
+    "say": [
+     {
+      "t": "该计划在推荐客户持续购买时支付，因此让我先说说为什么董事级别很重要。",
+      "slide": "plan",
+      "gesture": "present"
+     },
+     {
+      "t": "在韩国，八个个人推荐成为董事，十个成为董事2，十一加一个董事成为董事3。奖金分别为四十万一千韩元、一百零七十二万五千韩元的累计和两百五十六万一千两百五十韩元的累计。",
+      "slide": "plan2",
+      "gesture": "point"
+     },
+     {
+      "t": "2025年的披露显示，韩国的总赞助支付约为六十二亿两千六百七十万韩元，平均每人一百五十三万四千四百十八韩元。收入因努力和市场而异，并不保证。",
+      "slide": "plan3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "global",
+    "label": "全球团队与开始",
+    "say": [
+     {
+      "t": "我们的团队帮助在二十个开放市场中建立网络，提供十种语言的指导、入职培训和七项活动。",
+      "slide": "global",
+      "gesture": "present"
+     },
+     {
+      "t": "开始很简单。请在您所在国家的官方网站上注册，使用推荐人编号1611466936，并从三十五积分开始。",
+      "slide": "start",
+      "gesture": "point"
+     },
+     {
+      "t": "要在您所在国家之外工作，您需要IMEA批准，并为每个市场获得单独的同意。产品由各个当地市场交付。",
+      "slide": "global2",
+      "gesture": "clasp"
+     }
+    ]
+   }
+  ],
+  "askInvite": "如果您有任何想法，请大声问我。我会回答我知道的内容，并检查我不知道的官方材料。",
+  "resume": "我可以带您了解另一个主题，还是您想问其他问题？",
+  "slides": {
+   "topics": {
+    "title": "您想了解什么？",
+    "items": [
+     "本月及福利",
+     "公司",
+     "会员",
+     "计划与收入",
+     "全球团队与开始"
+    ],
+    "img": "hero.jpg"
+   },
+   "company": {
+    "title": "爱达荷福尔斯，1985",
+    "items": [
+     "通过推荐而非广告增长",
+     "六种全面健康",
+     "直接面向消费者"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "company2": {
+    "title": "20个市场 · 450+种产品",
+    "items": [
+     "年收入超过20亿美元",
+     "20个官方市场",
+     "450+种健康产品"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "company3": {
+    "title": "一家消费者公司，而非金字塔",
+    "items": [
+     "无需购买库存",
+     "没有配额或压力",
+     "直接生产和销售"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "member": {
+    "title": "35积分 · 30-50%会员价格",
+    "items": [
+     "每月35积分",
+     "比正常价格低30-50%",
+     "条款因市场而异"
+    ],
+    "img": "product-melapower.png"
+   },
+   "member2": {
+    "title": "忠诚购物美元和补充订单",
+    "items": [
+     "忠诚购物美元变为产品",
+     "补充订单保护福利",
+     "可以更改或取消"
+    ],
+    "img": "product-renew.png"
+   },
+   "member3": {
+    "title": "每月新福利",
+    "items": [
+     "欢迎促销2-6个月",
+     "每月新目录",
+     "MelaLife折扣和赠品"
+    ],
+    "img": "product-oils.png"
+   },
+   "plan": {
+    "title": "为什么董事级别重要",
+    "items": [
+     "客户到会员再到董事",
+     "建立在重复购买基础上",
+     "团队支持和全球覆盖"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "plan2": {
+    "title": "韩国董事级别",
+    "items": [
+     "董事：8个推荐，410,000韩元",
+     "董事2：10个，累计1,072,500韩元",
+     "董事3：11个以上，累计2,561,250韩元"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "plan3": {
+    "title": "2025年平均披露",
+    "items": [
+     "总计6,226,670,157韩元",
+     "平均每人1,534,418韩元",
+     "收入不保证"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "global": {
+    "title": "20个市场，一个团队",
+    "items": [
+     "IMEA国际地位",
+     "指导、入职、培训",
+     "七项活动"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "global2": {
+    "title": "交付如何运作",
+    "items": [
+     "每个市场自行交付",
+     "不允许跨境销售",
+     "适用当地规则"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "start": {
+    "title": "开始的五个步骤",
+    "items": [
+     "您所在国家的官方网站",
+     "从35积分开始",
+     "推荐人1611466936"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events": {
+    "title": "本月的活动",
+    "items": [
+     "新目录和特价",
+     "查看您的官方页面",
+     "MelaLife折扣和赠品"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events2": {
+    "title": "十二月在韩国",
+    "items": [
+     "12月和1月各35积分：3种产品",
+     "在55、75、95积分时的赠品",
+     "官方通知为准"
+    ],
+    "img": "product-peak.jpg"
+   }
+  }
+ },
+ "es": {
+  "name": "Guía de la Casa Sarangbang",
+  "greet": [
+   {
+    "t": "Bienvenido. Es un verdadero placer tenerte aquí en la Casa Sarangbang de Melaleuca.",
+    "slide": "company",
+    "gesture": "wave"
+   },
+   {
+    "t": "Soy el Guía de la Casa Sarangbang. Pregúntame lo que quieras, cuando quieras. Estoy aquí.",
+    "slide": "company",
+    "gesture": "present"
+   },
+   {
+    "t": "¿Por dónde te gustaría empezar? Los eventos y beneficios de este mes, la empresa, la membresía preferida, el plan de compensación, o nuestro equipo global y cómo comenzar.",
+    "slide": "topics",
+    "gesture": "point"
+   }
+  ],
+  "topics": [
+   {
+    "id": "events",
+    "label": "Este mes y beneficios",
+    "say": [
+     {
+      "t": "Déjame mostrarte primero los eventos de este mes. El catálogo y las ofertas de descuento y regalo de MelaLife cambian cada mes.",
+      "slide": "events",
+      "gesture": "present"
+     },
+     {
+      "t": "En Corea, este diciembre, un nuevo miembro o un miembro que regresa que compre treinta y cinco puntos tanto en diciembre como en enero recibe tres productos de bienestar por un valor de aproximadamente cuarenta y nueve mil seiscientos won con el pedido de enero.",
+      "slide": "events2",
+      "gesture": "point"
+     },
+     {
+      "t": "También hay regalos a cincuenta y cinco, setenta y cinco y noventa y cinco puntos, once ofertas de productos y tres incentivos de negocio. Los términos siguen el aviso oficial de cada país.",
+      "slide": "events2",
+      "gesture": "present"
+     }
+    ]
+   },
+   {
+    "id": "company",
+    "label": "La empresa",
+    "say": [
+     {
+      "t": "Melaleuca comenzó en 1985 en Idaho Falls, en los Estados Unidos. Creció por recomendación, no por publicidad.",
+      "slide": "company",
+      "gesture": "present"
+     },
+     {
+      "t": "Hoy produce más de cuatrocientos cincuenta productos en veinte países, con ingresos anuales superiores a dos mil millones de dólares.",
+      "slide": "company2",
+      "gesture": "point"
+     },
+     {
+      "t": "Nadie es obligado a tener inventario o a presionar a nadie para vender. La empresa fabrica los productos y los vende directamente, por lo que no hay un intermediario.",
+      "slide": "company3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "member",
+    "label": "Membresía",
+    "say": [
+     {
+      "t": "Un Miembro Preferido pide treinta y cinco puntos al mes y compra a precios de miembro, que son de un treinta a un cincuenta por ciento por debajo del precio regular.",
+      "slide": "member",
+      "gesture": "present"
+     },
+     {
+      "t": "Las compras generan dólares de lealtad que regresan como producto gratis, y si se pierde un mes, se envía un pedido de respaldo preestablecido para que los beneficios se mantengan intactos.",
+      "slide": "member2",
+      "gesture": "point"
+     },
+     {
+      "t": "Los primeros seis meses tienen promociones de bienvenida, y el catálogo y las ofertas de MelaLife son nuevos cada mes.",
+      "slide": "member3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "plan",
+    "label": "Plan e ingresos",
+    "say": [
+     {
+      "t": "El plan paga mientras los clientes referidos sigan comprando, así que déjame empezar con por qué el paso de Director es importante.",
+      "slide": "plan",
+      "gesture": "present"
+     },
+     {
+      "t": "En Corea, ocho referencias personales hacen un Director, diez hacen Director 2, y once más un Director hacen Director 3. Los bonos son cuatrocientos diez mil won, un millón setenta y dos mil quinientos acumulativos, y dos millones quinientos sesenta y un mil doscientos cincuenta acumulativos.",
+      "slide": "plan2",
+      "gesture": "point"
+     },
+     {
+      "t": "La divulgación de 2025 muestra pagos totales de patrocinio en Corea de aproximadamente seis mil doscientos veintiséis millones de won, un promedio de un millón quinientos treinta y cuatro mil cuatrocientos dieciocho won por persona. Los ingresos varían con el esfuerzo y el mercado, y no están garantizados.",
+      "slide": "plan3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "global",
+    "label": "Equipo global y comienzo",
+    "say": [
+     {
+      "t": "Nuestro equipo ayuda a construir líneas en veinte mercados abiertos, con orientación en diez idiomas, incorporación, capacitación y las siete actividades.",
+      "slide": "global",
+      "gesture": "present"
+     },
+     {
+      "t": "Comenzar es simple. Únete en el sitio oficial de tu país, usa el número de referencia 1611466936, y comienza con treinta y cinco puntos.",
+      "slide": "start",
+      "gesture": "point"
+     },
+     {
+      "t": "Para trabajar más allá de tu país necesitas la aprobación de IMEA y un consentimiento separado para cada mercado. Los productos son entregados por cada mercado local.",
+      "slide": "global2",
+      "gesture": "clasp"
+     }
+    ]
+   }
+  ],
+  "askInvite": "Si tienes algo en mente, solo pregúntalo en voz alta. Responderé lo que sé y revisaré el material oficial para lo que no sé.",
+  "resume": "¿Te gustaría que te guíe a través de otro tema, o prefieres preguntar algo más?",
+  "slides": {
+   "topics": {
+    "title": "¿Qué te gustaría saber?",
+    "items": [
+     "Este mes y beneficios",
+     "La empresa",
+     "Membresía",
+     "Plan e ingresos",
+     "Equipo global y comienzo"
+    ],
+    "img": "hero.jpg"
+   },
+   "company": {
+    "title": "Idaho Falls, 1985",
+    "items": [
+     "Crecido por recomendación, no por anuncios",
+     "Seis tipos de bienestar total",
+     "Directo al consumidor"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "company2": {
+    "title": "20 mercados · 450+ productos",
+    "items": [
+     "Ingresos anuales superiores a USD 2B",
+     "20 mercados oficiales",
+     "450+ productos de bienestar"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "company3": {
+    "title": "Una empresa consumidora, no una pirámide",
+    "items": [
+     "Sin inventario que comprar",
+     "Sin cuotas ni presión",
+     "Fabricado y vendido directamente"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "member": {
+    "title": "35 puntos · 30-50% precio de miembro",
+    "items": [
+     "35 puntos al mes",
+     "30-50% por debajo del precio regular",
+     "Los términos difieren por mercado"
+    ],
+    "img": "product-melapower.png"
+   },
+   "member2": {
+    "title": "Dólares de lealtad y Pedido de Respaldo",
+    "items": [
+     "Los dólares de lealtad se convierten en producto",
+     "El Pedido de Respaldo protege beneficios",
+     "Puede ser cambiado o cancelado"
+    ],
+    "img": "product-renew.png"
+   },
+   "member3": {
+    "title": "Nuevos beneficios cada mes",
+    "items": [
+     "Promociones de bienvenida meses 2-6",
+     "Nuevo catálogo mensual",
+     "Descuentos y regalos de MelaLife"
+    ],
+    "img": "product-oils.png"
+   },
+   "plan": {
+    "title": "Por qué el paso de Director",
+    "items": [
+     "Cliente a miembro a Director",
+     "Construido sobre compras repetidas",
+     "Apoyo del equipo y alcance global"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "plan2": {
+    "title": "Escalera de Directores en Corea",
+    "items": [
+     "Director: 8 referencias, KRW 410,000",
+     "Director 2: 10, KRW 1,072,500 acumulativos",
+     "Director 3: 11+, KRW 2,561,250 acumulativos"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "plan3": {
+    "title": "Divulgación promedio 2025",
+    "items": [
+     "Total KRW 6,226,670,157",
+     "Promedio KRW 1,534,418 por persona",
+     "Los ingresos no están garantizados"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "global": {
+    "title": "20 mercados, un equipo",
+    "items": [
+     "Estado internacional de IMEA",
+     "Orientación, incorporación, capacitación",
+     "Las siete actividades"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "global2": {
+    "title": "Cómo funciona la entrega",
+    "items": [
+     "Cada mercado entrega lo suyo",
+     "Sin ventas transfronterizas",
+     "Se aplican reglas locales"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "start": {
+    "title": "Cinco pasos para comenzar",
+    "items": [
+     "El sitio oficial de tu país",
+     "Comienza con 35 puntos",
+     "Referente 1611466936"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events": {
+    "title": "Eventos de este mes",
+    "items": [
+     "Nuevo catálogo y ofertas",
+     "Revisa tu página oficial",
+     "Descuentos y regalos de MelaLife"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events2": {
+    "title": "Diciembre en Corea",
+    "items": [
+     "35 puntos en Dic + Ene: 3 productos",
+     "Regalos a 55, 75, 95 puntos",
+     "El aviso oficial rige"
+    ],
+    "img": "product-peak.jpg"
+   }
+  }
+ },
+ "de": {
+  "name": "Sarangbang-Begleiter",
+  "greet": [
+   {
+    "t": "Willkommen. Es ist mir eine große Freude, Sie hier im Melaleuca Sarangbang zu haben.",
+    "slide": "company",
+    "gesture": "wave"
+   },
+   {
+    "t": "Ich bin der Sarangbang-Begleiter dieses Hauses. Fragen Sie mich jederzeit. Ich bin hier.",
+    "slide": "company",
+    "gesture": "present"
+   },
+   {
+    "t": "Wo möchten Sie anfangen? Die Veranstaltungen und Verbraucherangebote in diesem Monat, das Unternehmen, die bevorzugte Mitgliedschaft, den Vergütungsplan oder unser globales Team und wie man beginnt.",
+    "slide": "topics",
+    "gesture": "point"
+   }
+  ],
+  "topics": [
+   {
+    "id": "events",
+    "label": "Dieser Monat & Vorteile",
+    "say": [
+     {
+      "t": "Lassen Sie mich Ihnen zuerst die Veranstaltungen dieses Monats zeigen. Der Katalog und die MelaLife-Rabatte und Geschenkangebote ändern sich jeden Monat.",
+      "slide": "events",
+      "gesture": "present"
+     },
+     {
+      "t": "In Korea erhält ein neuer oder zurückkehrender Mitglied, der im Dezember und Januar fünfunddreißig Punkte kauft, drei Wellnessprodukte im Wert von etwa neunundvierzigtausend sechshundert Won mit der Bestellung im Januar.",
+      "slide": "events2",
+      "gesture": "point"
+     },
+     {
+      "t": "Es gibt auch Geschenke bei fünfundfünfzig, fünfundsiebzig und fünfundneunzig Punkten, elf Produktangebote und drei Geschäftsanreize. Die Bedingungen folgen der offiziellen Mitteilung jedes Landes.",
+      "slide": "events2",
+      "gesture": "present"
+     }
+    ]
+   },
+   {
+    "id": "company",
+    "label": "Das Unternehmen",
+    "say": [
+     {
+      "t": "Melaleuca wurde 1985 in Idaho Falls, USA, gegründet. Es wuchs durch Empfehlungen, nicht durch Werbung.",
+      "slide": "company",
+      "gesture": "present"
+     },
+     {
+      "t": "Heute stellt es mehr als vierhundertfünfzig Produkte in zwanzig Ländern her, mit einem Jahresumsatz von über zwei Milliarden Dollar.",
+      "slide": "company2",
+      "gesture": "point"
+     },
+     {
+      "t": "Niemand wird gebeten, Lagerbestände zu kaufen oder Druck auf jemanden auszuüben, um zu verkaufen. Das Unternehmen stellt die Produkte her und verkauft sie direkt, sodass es keine Zwischenebene gibt.",
+      "slide": "company3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "member",
+    "label": "Mitgliedschaft",
+    "say": [
+     {
+      "t": "Ein bevorzugtes Mitglied bestellt fünfunddreißig Punkte pro Monat und kauft zu Mitgliedspreisen, die dreißig bis fünfzig Prozent unter dem regulären Preis liegen.",
+      "slide": "member",
+      "gesture": "present"
+     },
+     {
+      "t": "Einkäufe bauen Loyalitätsdollars auf, die als kostenlose Produkte zurückkommen, und wenn ein Monat verpasst wird, wird eine voreingestellte Backup-Bestellung versendet, damit die Vorteile erhalten bleiben.",
+      "slide": "member2",
+      "gesture": "point"
+     },
+     {
+      "t": "Die ersten sechs Monate bieten Willkommensaktionen, und der Katalog sowie die MelaLife-Specials sind jeden Monat neu.",
+      "slide": "member3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "plan",
+    "label": "Plan & Einkommen",
+    "say": [
+     {
+      "t": "Der Plan zahlt, solange empfohlene Kunden weiterhin kaufen, also lassen Sie mich erklären, warum der Schritt zum Direktor überhaupt wichtig ist.",
+      "slide": "plan",
+      "gesture": "present"
+     },
+     {
+      "t": "In Korea machen acht persönliche Empfehlungen einen Direktor, zehn machen Direktor 2, und elf plus ein Direktor machen Direktor 3. Die Boni betragen viertaundzehntausend Won, eine Million zweiundsiebzigtausend fünfhundert kumulativ und zwei Millionen fünfhunderteinundsechzigtausend zweihundertfünfzig kumulativ.",
+      "slide": "plan2",
+      "gesture": "point"
+     },
+     {
+      "t": "Die Offenlegung von 2025 zeigt Gesamtsponsoringzahlungen in Korea von etwa sechs Komma zwei Milliarden Won, im Durchschnitt eine Million fünfhundertvierunddreißigtausend vierhundertachtzehn Won pro Person. Das Einkommen variiert mit dem Aufwand und dem Markt und ist nicht garantiert.",
+      "slide": "plan3",
+      "gesture": "clasp"
+     }
+    ]
+   },
+   {
+    "id": "global",
+    "label": "Globales Team & Start",
+    "say": [
+     {
+      "t": "Unser Team hilft, Linien in zwanzig offenen Märkten aufzubauen, mit Anleitung in zehn Sprachen, Einarbeitung, Schulung und den sieben Aktivitäten.",
+      "slide": "global",
+      "gesture": "present"
+     },
+     {
+      "t": "Der Start ist einfach. Treten Sie über die offizielle Seite Ihres Landes bei, verwenden Sie die Empfehlungsnummer 1611466936 und beginnen Sie mit fünfunddreißig Punkten.",
+      "slide": "start",
+      "gesture": "point"
+     },
+     {
+      "t": "Um über Ihr Land hinaus zu arbeiten, benötigen Sie die Genehmigung von IMEA und eine separate Zustimmung für jeden Markt. Die Produkte werden von jedem lokalen Markt geliefert.",
+      "slide": "global2",
+      "gesture": "clasp"
+     }
+    ]
+   }
+  ],
+  "askInvite": "Wenn Ihnen etwas auf dem Herzen liegt, fragen Sie einfach laut. Ich werde beantworten, was ich weiß, und offizielle Materialien überprüfen, für das, was ich nicht weiß.",
+  "resume": "Soll ich Sie durch ein weiteres Thema führen, oder möchten Sie etwas anderes fragen?",
+  "slides": {
+   "topics": {
+    "title": "Was möchten Sie wissen?",
+    "items": [
+     "Dieser Monat & Vorteile",
+     "Das Unternehmen",
+     "Mitgliedschaft",
+     "Plan & Einkommen",
+     "Globales Team & Start"
+    ],
+    "img": "hero.jpg"
+   },
+   "company": {
+    "title": "Idaho Falls, 1985",
+    "items": [
+     "Wuchs durch Empfehlungen, nicht durch Werbung",
+     "Sechs Arten des Wohlbefindens",
+     "Direkt an den Verbraucher"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "company2": {
+    "title": "20 Märkte · 450+ Produkte",
+    "items": [
+     "Jahresumsatz über 2 Milliarden USD",
+     "20 offizielle Märkte",
+     "450+ Wellnessprodukte"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "company3": {
+    "title": "Ein Verbraucherunternehmen, kein Pyramidensystem",
+    "items": [
+     "Kein Lagerbestand zu kaufen",
+     "Keine Quoten oder Druck",
+     "Direkt hergestellt und verkauft"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "member": {
+    "title": "35 Punkte · 30-50% Mitgliedspreis",
+    "items": [
+     "35 Punkte pro Monat",
+     "30-50% unter dem regulären Preis",
+     "Bedingungen variieren je nach Markt"
+    ],
+    "img": "product-melapower.png"
+   },
+   "member2": {
+    "title": "Loyalitätsdollars und Backup-Bestellung",
+    "items": [
+     "Loyalitätsdollars werden zu Produkten",
+     "Backup-Bestellung schützt Vorteile",
+     "Kann geändert oder storniert werden"
+    ],
+    "img": "product-renew.png"
+   },
+   "member3": {
+    "title": "Neue Vorteile jeden Monat",
+    "items": [
+     "Willkommensaktionen Monate 2-6",
+     "Neuer Katalog monatlich",
+     "MelaLife-Rabatte und Geschenke"
+    ],
+    "img": "product-oils.png"
+   },
+   "plan": {
+    "title": "Warum der Schritt zum Direktor",
+    "items": [
+     "Kunde zu Mitglied zu Direktor",
+     "Basiert auf wiederholtem Kauf",
+     "Teamunterstützung und globale Reichweite"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "plan2": {
+    "title": "Korea Direktorleiter",
+    "items": [
+     "Direktor: 8 Empfehlungen, KRW 410.000",
+     "Direktor 2: 10, KRW 1.072.500 kumulativ",
+     "Direktor 3: 11+, KRW 2.561.250 kumulativ"
+    ],
+    "img": "nature-europe.jpg"
+   },
+   "plan3": {
+    "title": "2025 durchschnittliche Offenlegung",
+    "items": [
+     "Gesamt KRW 6.226.670.157",
+     "Durchschnitt KRW 1.534.418 pro Person",
+     "Einkommen ist nicht garantiert"
+    ],
+    "img": "nature-americas.jpg"
+   },
+   "global": {
+    "title": "20 Märkte, ein Team",
+    "items": [
+     "IMEA internationaler Status",
+     "Anleitung, Einarbeitung, Schulung",
+     "Die sieben Aktivitäten"
+    ],
+    "img": "nature-oceania.jpg"
+   },
+   "global2": {
+    "title": "Wie die Lieferung funktioniert",
+    "items": [
+     "Jeder Markt liefert seine eigenen",
+     "Kein grenzüberschreitender Verkauf",
+     "Lokale Regeln gelten"
+    ],
+    "img": "nature-asia.jpg"
+   },
+   "start": {
+    "title": "Fünf Schritte zum Beginnen",
+    "items": [
+     "Die offizielle Seite Ihres Landes",
+     "Beginnen Sie mit 35 Punkten",
+     "Empfehlung 1611466936"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events": {
+    "title": "Die Veranstaltungen dieses Monats",
+    "items": [
+     "Neuer Katalog und Sonderangebote",
+     "Überprüfen Sie Ihre offizielle Seite",
+     "MelaLife-Rabatte und Geschenke"
+    ],
+    "img": "product-ecosense.jpg"
+   },
+   "events2": {
+    "title": "Dezember in Korea",
+    "items": [
+     "35 Punkte im Dez + Jan: 3 Produkte",
+     "Geschenke bei 55, 75, 95 Punkten",
+     "Offizielle Mitteilung regelt"
+    ],
+    "img": "product-peak.jpg"
+   }
+  }
+ }
+}
