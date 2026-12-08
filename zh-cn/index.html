@@ -317,7 +317,9 @@ video::cue{background:rgba(6,24,17,.74);color:#FDFBF2;font-size:15px;line-height
 .msg .acts button{border:1px solid var(--line);background:#FBF8EE;border-radius:999px;padding:6px 10px;font-size:11.5px;color:var(--forest);font-weight:700}
 .asst-input{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:6px;padding:10px;border-top:1px solid var(--line);background:#fff}
 .asst-input input{border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px;min-width:0}
-.asst-input .mic{border:0;border-radius:10px;background:var(--forest);color:var(--gold2)}
+.asst-input .mic{border:0;border-radius:10px;background:var(--forest);color:var(--gold2);transition:background .2s}
+.asst-input .mic.live{background:#B2342C;color:#fff;animation:micPulse 1.7s ease-in-out infinite}
+@keyframes micPulse{0%,100%{box-shadow:0 0 0 2px rgba(178,52,44,.35)}50%{box-shadow:0 0 0 8px rgba(178,52,44,.06)}}
 .asst-input .go{border:0;border-radius:10px;background:var(--gold);color:#20180A;font-weight:800;padding:0 13px;font-size:12px}
 .asst-state{font-size:10.5px;color:var(--muted);padding:0 14px 8px;background:linear-gradient(180deg,#F4F0E3,#FDFBF4)}
 
@@ -1381,7 +1383,7 @@ window.SB = {
   base: "../",
   referrer: "1611466936",
   inviteLink: "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
-  data: {"greeting": "在此房间即时解答国家·产品·加入条件。如有需要，我们还能帮您梳理加入流程。", "topics": [{"id": "c1", "label": "优待会员条件"}, {"id": "c2", "label": "成为Director的条件"}, {"id": "c3", "label": "产品推荐"}, {"id": "c4", "label": "我国家的步骤"}, {"id": "c5", "label": "收入是否有保障"}, {"id": "c6", "label": "合作伙伴与会员"}, {"id": "c7", "label": "取消或更改"}], "faq": [{"id": "c1", "q": "我如何成为美悦会员？", "a": "美乐家的注册始于现有客户的推荐。在您所在市场的官方网站上，您完成会员协议并承诺每月购买35个产品积分，这将解锁会员价格和奖励。费用和折扣因市场而异（例如，美国每年19美元，澳大利亚25澳元）。请填写下面的表格，您将获得该市场的步骤和推荐人。", "kw": ["我如何成为美悦会员", "member", "preferred", "우대", "회원", "入会", "会員", "会员", "membre", "miembro", "mitglied", "lid"]}, {"id": "c2", "q": "如何成为董事？", "a": "董事是第一个领导地位。在美国的资料中，第一个目标是八个个人推荐的客户，然后是董事2和3，高级董事和执行董事。根据每个市场的计划，您客户和您组织的购买将支付佣金。金额和资格因国家而异 — 请查看该市场的官方补偿计划。", "kw": ["如何成为董事", "director", "디렉터", "ディレクター", "董事", "总监"]}, {"id": "c3", "q": "我应该从哪个产品开始？", "a": "大多数人从EcoSense的洗衣和厨房产品开始，洗澡后使用Renew，然后根据需要使用纯茶树油或巅峰表现包。产品种类因市场而异，因此请查看您所在国家的官方网站商店。", "kw": ["我应该从哪个产品开始", "product", "제품", "製品", "产品", "producto", "produkt"]}, {"id": "c4", "q": "我可以从我的国家加入吗？", "a": "美乐家在美国、加拿大、墨西哥、英国、爱尔兰、荷兰、德国、奥地利、波兰、立陶宛、澳大利亚、新西兰、新加坡、马来西亚、日本、韩国、中国大陆、台湾、香港和菲律宾运营。中国通过一家独立公司和域名运营，步骤不同。请在市场部分打开您的国家卡，以获取官方网站和联系方式。", "kw": ["我可以从我的国家加入吗", "country", "국가", "나라", "国", "país", "land"]}, {"id": "c5", "q": "收入是否有保障？", "a": "No. Earnings from the Melaleuca business depend on your activity and market, and no specific amount is guaranteed. Company data shows that most buyers (about 81%) are customers who simply purchase products. We suggest launching the business in your spare time while keeping your primary job.", "kw": ["收入是否有保障", "income", "수익", "수입", "収入", "收入", "ingreso", "einkommen"]}, {"id": "c6", "q": "What’s the difference between a Preferred Member and a Business Partner?", "a": "A Preferred Member is a customer who purchases products at member price. A Business Partner (Marketing Executive) has the same membership privileges plus earns commissions on purchases made by referred customers. Since Melaleuca handles inventory, sales, shipping, and collections directly, partners do not have to hold inventory or sell it themselves.", "kw": ["Member", "Preferred", "What", "the", "Partner", "and", "Business", "between", "difference", "partner", "파트너", "ビジネス", "partner", "socio"]}, {"id": "c7", "q": "How do I use an invitation link?", "a": "In the Partner section, select a language in the invitation, copy the wording, and send it to your acquaintances. When someone opens the link, they see the site in their own language, and the invitation code is automatically captured when they submit the application.", "kw": ["use", "link", "How", "invitation", "an", "do", "invite", "초대", "招待", "邀请", "invitación", "einladung"]}, {"id": "c8", "q": "我如何取消或更改我的会员资格？", "a": "取消或暂停会员资格，从我的账户更改备份订单、卡片或地址，或拨打1544-3600咨询美乐家韩国。已支付的订单仍会发货，重新加入将从推荐开始。此网站不处理取消请求。", "kw": ["我如何取消或更改我的会员资格", "cancel", "해지", "변경", "解約", "取消", "cancelar", "kündigen"]}, {"id": "c9", "q": "运输和退货是如何运作的？", "a": "运输和退货遵循每个市场的官方政策。在韩国，35积分以上的订单免运费，产品问题请拨打1544-3600联系客服。各市场的期限和条件不同，请查看您所在国家的官方指南。", "kw": ["运输和退货是如何运作的", "shipping", "배송", "반품", "配送", "退货", "envío", "versand"]}, {"id": "c10", "q": "我可以建立国际业务（IMEA）吗？", "a": "美乐家为每位市场执行官提供国际机会。IMEA需年满18岁，居住在韩国，与美乐家韩国签订合同，并与其运营的每个市场签署单独的协议和同意书。仅可使用每个国家批准的产品和材料，禁止直接跨境进口或销售未获批准的产品。奖金要求每个市场的资格，收入不保证。", "kw": ["我可以建立国际业务", "IMEA", "imea", "international", "국제", "国際", "国际", "internacional"]}], "markets": [{"iso": "US", "name": "United States", "en": "United States", "region": "americas", "langs": ["EN", "ES"], "url": "https://www.melaleuca.com/", "phone": "+1 208-522-0870", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "CA", "name": "Canada", "en": "Canada", "region": "americas", "langs": ["EN", "FR"], "url": "https://ca.melaleuca.com/", "phone": "+1 800-282-3000", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "MX", "name": "México", "en": "Mexico", "region": "americas", "langs": ["ES"], "url": "https://mx.melaleuca.com/", "phone": "+52 55-8869-4480", "email": "soporte@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "KR", "name": "대한민국", "en": "Korea", "region": "asia", "langs": ["KO"], "url": "https://kr.melaleuca.com/", "phone": "+82 1544-3600", "email": "wellness@melaleuca.com", "note": "", "hash": "멜라루카", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "JP", "name": "日本", "en": "Japan", "region": "asia", "langs": ["JA"], "url": "https://jp.melaleuca.com/", "phone": "0120-515-055", "email": "japan@melaleuca.com", "note": "", "hash": "メラルーカ", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "CN", "name": "中国", "en": "China", "region": "asia", "langs": ["ZH"], "url": "https://www.melaleuca.com.cn/", "phone": "+86 21-2607-4000", "email": "melaservice9@melaleuca.com.cn", "note": "中国由独立法人及域名(melaleuca.com.cn)运营，其制度与加入流程与其他国家不同。", "hash": "美乐家", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "TW", "name": "台灣", "en": "Taiwan", "region": "asia", "langs": ["ZH-TW"], "url": "https://tw.melaleuca.com/home", "phone": "+886 2-8787-5442", "email": "melaservice@melaleuca.com", "note": "", "hash": "美樂家", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "HK", "name": "香港", "en": "Hong Kong", "region": "asia", "langs": ["ZH-HK"], "url": "https://hk.melaleuca.com/home", "phone": "+852 2577-5266", "email": "hkinfo@melaleuca.com", "note": "", "hash": "美樂家", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "SG", "name": "Singapore", "en": "Singapore", "region": "asia", "langs": ["EN", "ZH"], "url": "https://sg.melaleuca.com/", "phone": "+65 6737-0020", "email": "singapore@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "MY", "name": "Malaysia", "en": "Malaysia", "region": "asia", "langs": ["EN", "ZH", "MS"], "url": "https://malaysia.melaleuca.com/", "phone": "1-800-182-182", "email": "csmalaysia@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "PH", "name": "Philippines", "en": "Philippines", "region": "asia", "langs": ["EN"], "url": "https://ph.melaleuca.com/", "phone": "+63 2-8537-9070", "email": "customerserviceph@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "AU", "name": "Australia", "en": "Australia", "region": "oceania", "langs": ["EN"], "url": "https://australia.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "NZ", "name": "New Zealand", "en": "New Zealand", "region": "oceania", "langs": ["EN"], "url": "https://newzealand.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "GB", "name": "United Kingdom", "en": "United Kingdom", "region": "europe", "langs": ["EN"], "url": "https://uk.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutuk@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "IE", "name": "Ireland", "en": "Ireland", "region": "europe", "langs": ["EN"], "url": "https://ie.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutie@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "DE", "name": "Deutschland", "en": "Germany", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "+49 6105 9802401", "email": "germany@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "AT", "name": "Österreich", "en": "Austria", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "0800 123-44-22", "email": "austria@melaleuca.com", "note": "奥地利将跳转至德国站点(de.melaleuca.com)。", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "NL", "name": "Nederland", "en": "Netherlands", "region": "europe", "langs": ["NL"], "url": "https://nl.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutnl@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "PL", "name": "Polska", "en": "Poland", "region": "europe", "langs": ["PL"], "url": "https://pl.melaleuca.com/", "phone": "800-007-120", "email": "poland@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "LT", "name": "Lietuva", "en": "Lithuania", "region": "europe", "langs": ["LT"], "url": "https://lt.melaleuca.com/", "phone": "+49 6105 9802800", "email": "customerservice@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}], "marketIsos": ["US", "CA", "MX", "KR", "JP", "CN", "TW", "HK", "SG", "MY", "PH", "AU", "NZ", "GB", "IE", "DE", "AT", "NL", "PL", "LT"], "products": [{"id": "p1", "name": "EcoSense · MelaPower 9X", "title": "9倍浓缩洗衣液", "usage": "一盖液体代替粉末。三种分别针对蛋白质、淀粉、褪色的酶分解污渍。", "img": "../assets/global/product-melapower.png", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent", "tags": ["#EcoSense", "#MelaPower", "#laundry"]}, {"id": "p2", "name": "EcoSense", "title": "浓缩家居清洁", "usage": "一瓶浓缩清洁剂相当于12瓶喷雾用量。采用植物源、可生物降解成分，轻松清洁厨房和浴室。", "img": "../assets/global/product-ecosense.jpg", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning", "tags": ["#EcoSense", "#homecare"]}, {"id": "p3", "name": "Renew®", "title": "强效肌肤疗法", "usage": "淋浴后3分钟内薄涂全身。两次临床测试显示，其修复皮肤保湿屏障的效果是代表品牌的17倍。", "img": "../assets/global/product-renew.png", "link": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy", "tags": ["#Renew", "#skincare"]}, {"id": "p4", "name": "Pure™ Essential Oils", "title": "源自Melaleuca油的香气", "usage": "自1985年首款产品以来延续的茶树(Melaleuca)油。手心一滴，或晚间香薰机两三滴。", "img": "../assets/global/product-oils.png", "link": "https://australia.melaleuca.com/productstore/essential-oils", "tags": ["#MelaleucaOil", "#EssentialOils", "#teatree"]}, {"id": "p5", "name": "Peak Performance Pack", "title": "6种每日营养补充剂", "usage": "早餐时一包。针对自由基与均衡营养的每日常规。", "img": "../assets/global/nature-europe.jpg", "link": "https://www.melaleuca.com/productstore/supplements/peak-performance", "tags": ["#Vitality", "#supplements"]}, {"id": "p6", "name": "GC Control", "title": "低糖蛋白奶昔", "usage": "用一杯代替下午3点的加餐。56天临床试验报告显示精力、疲劳感、食欲等指标均有改善。", "img": "../assets/global/nature-oceania.jpg", "link": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake", "tags": ["#GCControl", "#shake"]}], "portals": {"KR": ["kakao", "naverblog"], "JP": ["line", "x"], "CN": ["wechat", "xiaohongshu"], "TW": ["line", "facebook"], "HK": ["whatsapp", "facebook"], "SG": ["whatsapp", "facebook"], "MY": ["whatsapp", "facebook", "tiktok"], "US": ["facebook", "youtube", "reddit"], "CA": ["facebook", "youtube", "reddit"], "MX": ["facebook", "whatsapp"], "GB": ["facebook", "whatsapp", "youtube"], "IE": ["facebook", "whatsapp"], "DE": ["facebook", "whatsapp", "google"], "AT": ["facebook", "whatsapp"], "NL": ["facebook", "whatsapp"], "PL": ["facebook", "youtube"], "LT": ["facebook", "instagram"], "AU": ["facebook", "youtube"], "NZ": ["facebook", "youtube"], "PH": ["facebook", "tiktok"]}, "portalNames": {"instagram": "Instagram", "blog": "Blog / 네이버", "x": "X", "reddit": "Reddit", "xiaohongshu": "小紅書", "whatsapp": "WhatsApp", "facebook": "Facebook", "youtube": "YouTube Shorts", "line": "LINE", "kakao": "KakaoTalk", "wechat": "微信", "tiktok": "TikTok", "google": "Google Business"}, "langCodes": ["ko", "en", "ja", "zhHant", "zhHans", "es", "de", "nl", "pl", "ms"], "labelProduct": "产品故事（日常使用）", "labelBusiness": "商业故事（公司·制度）", "bizTitle": "推荐累积即可成为Director", "bizLine": "Melaleuca的薪酬结构只要您推荐的客户及团队推荐的客户持续购买，每月就会持续产生收益。Director是该结构中的首个领导阶段。", "bizPrefix": "哲学", "businessBlocks": ["自1985年以来在爱达荷州的六种全面健康。", "会员价 30~50% · 以美国建议零售价为基准享30~50%优惠。澳大利亚为20~40%，各国有所不同。", "根据美国资料，个人推荐8人为首个目标。随后可晋升为Director 2、3。", "美乐家为每位市场执行官提供建立国际业务的机会。一旦获得国际独立市场执行官（IMEA）资格，您可以在超出您本国的市场中工作，每个市场需签署单独的协议和同意书。", "所有客户均通过他人推荐加入。人传人，而非广告。"], "slotLines": {"09": "上午 9 点 · 开启一天的产品", "12": "中午 12 点 · 家务间的瞬间", "15": "下午 3 点 · 下午的重置", "18": "晚上 6 点 · 回家的味道", "21": "晚上 9 点 · 睡前的例行"}, "cta": "请在评论或个人资料链接中查看国家和语言。", "ctaShort": "美乐家爱心之家", "blogTitlePrefix": "从日常用品开始", "copyLabel": "复制邀请文案", "tags": {"wellness": "健康生活"}, "inviteBodies": {"ko": "안녕하세요, 멜라루카 이그제큐티브 디렉터 권기일입니다.\n\n제가 오래 써 온 멜라루카 제품과 회원 제도를 정리한 사랑방을 열었습니다. 20개국 공식 사이트와 국가별 가입 절차, 85초 소개 영상이 한곳에 있습니다.\n\n궁금하시면 아래 링크에서 편하신 언어로 보시고, 원하시는 국가를 남겨 주세요. 제가 그 나라 절차로 안내드리겠습니다.\n\n{link}", "en": "Hello, this is Kiil Kwon, a Melaleuca Executive Director.\n\nI have opened Sarangbang, a small house that gathers the Melaleuca products I have used for years and the membership system behind them — official sites for 20 markets, enrollment steps by country, and an 85-second introduction.\n\nIf you are curious, open the link below in the language you prefer and leave the country you would like to start in. I will walk you through that market's steps.\n\n{link}", "ja": "こんにちは、Melaleuca Executive Directorのクォン・ギイルです。\n\n私が長年愛用してきたMelaleucaの製品と会員制度をまとめたSarangbangを開設しました。20カ国の公式サイトと国別の加入手続き、85秒の紹介動画が一緒にあります。\n\nご興味がおありでしたら、下記のリンクからお好きな言語でご覧いただき、ご希望の国をお知らせください。その国の手続きでご案内いたします。\n\n{link}", "zhHant": "您好，我是 Melaleuca Executive Director 權基一。\n\n我開啟了整理我長期使用的 Melaleuca 產品與會員制度的 Sarangbang。這裡集結了 20 個國家的官方網站、各國加入流程以及 85 秒介紹影片。\n\n若您有興趣，請從下方連結以您習慣的語言查看，並告知我您想了解的國家。我將為您引導該國的加入流程。\n\n{link}", "zhHans": "您好，我是 Melaleuca Executive Director 权기일。\n\n我开设了一个整理了我长期使用的 Melaleuca 产品和会员制度的Sarangbang。这里汇集了20个国家的官方网站、各国的注册流程以及85秒的介绍视频。\n\n如果您感兴趣，请在下面的链接中选择您方便的语言查看，并留下您想要的国家。我将按照该国的流程为您指引。\n\n{link}", "es": "Hola, soy Kwon Ki-il, Executive Director de Melaleuca.\n\nHe abierto una Sarangbang donde he recopilado los productos de Melaleuca que he usado durante mucho tiempo y el sistema de membresía. Encontrarás los sitios oficiales de 20 países, los procedimientos de registro por país y un video de presentación de 85 segundos, todo en un solo lugar.\n\nSi tienes curiosidad, visita el enlace a continuación en el idioma que prefieras y déjanos el país que deseas. Te guiaré a través del proceso de ese país.\n\n{link}", "de": "Sehr geehrte Damen und Herren, mein Name ist Kwon Ki-il, Executive Director bei Melaleuca.\n\nIch habe einen Sarangbang eingerichtet, in dem ich die von mir seit langem genutzten Melaleuca‑Produkte und das Mitgliedschaftsprogramm zusammengefasst habe. Dort finden Sie die offiziellen Websites von 20 Ländern, die jeweiligen Anmeldeverfahren sowie ein 85‑Sekunden‑Vorstellungsvideo an einem Ort.\n\nFalls Sie Interesse haben, klicken Sie bitte auf den untenstehenden Link, wählen Sie Ihre bevorzugte Sprache und geben Sie das gewünschte Land an. Ich werde Sie dann durch das jeweilige Anmeldeverfahren führen.\n\n{link}", "nl": "Hallo, ik ben Kwon Ki-il, Executive Director bij Melaleuca.\n\nIk heb een Sarangbang opgezet waarin ik de Melaleuca-producten en het lidmaatschapsprogramma die ik al lange tijd gebruik, overzichtelijk heb samengevat. De officiële sites van 20 landen, de aanmeldprocedures per land en een introductievideo van 85 seconden staan allemaal op één plek.\n\nAls u nieuwsgierig bent, bekijk dan de onderstaande link in de taal die u prettig vindt en laat de gewenste land achter. Ik zal u vervolgens door de procedure van dat land leiden.\n\n{link}", "pl": "Cześć, nazywam się Kiil Kwon, jestem Dyrektorem Wykonawczym Melaleuca.\n\nOtworzyłem Sarangbang, mały dom, który gromadzi produkty Melaleuca, których używam od lat oraz system członkostwa, który je wspiera — oficjalne strony dla 20 rynków, kroki rejestracji według kraju oraz 85-sekundowe wprowadzenie.\n\nJeśli jesteś ciekawy, otwórz poniższy link w preferowanym przez siebie języku i podaj kraj, w którym chciałbyś zacząć. Poprowadzę cię przez kroki tego rynku.\n\n{link}", "ms": "Halo, ini Kiil Kwon, Pengarah Eksekutif Melaleuca.\n\nSaya telah membuka Sarangbang, sebuah rumah kecil yang mengumpulkan produk Melaleuca yang telah saya gunakan selama bertahun-tahun dan sistem keahlian di sebaliknya — laman rasmi untuk 20 pasaran, langkah pendaftaran mengikut negara, dan pengenalan selama 85 saat.\n\nJika anda ingin tahu, buka pautan di bawah dalam bahasa yang anda pilih dan tinggalkan negara yang anda ingin mulakan. Saya akan membimbing anda melalui langkah-langkah pasaran itu.\n\n{link}"}, "kb": [{"id": "kb_price", "q": "韩国会员/常规价格示例", "a": "韩国会员/常规价格示例 · Sol-U-Mel 21,900 / 31,300 KRW · Tub & Tile 12X 10,600 / 15,200 KRW · Tough & Tender 12X 8,900 / 12,800 KRW · MelaPower 9X 39,900 / 81,600 KRW\n价格因市场和日期而异；这些示例为韩国。", "kw": ["가격", "얼마", "price", "cost", "値段", "価格", "价格", "precio", "preis", "prix"]}, {"id": "kb_dir", "q": "韩国奖励 — Director 阶梯 (2026年12月版)", "a": "在韩国，董事需要八个个人推荐，支付410,000韩元；董事2需要十个推荐，累计1,072,500韩元；董事3需要十一推荐，累计2,561,250韩元。\nMelaleuca Korea 官方概览基准金额。晋升·激励金在满足条件时发放，且因国家和时间点而异。", "kw": ["디렉터", "승급", "director", "보상", "commission", "報酬", "奖励"]}, {"id": "kb_income", "q": "2025年平均赞助佣金公示", "a": "2025年的披露显示，总共支付了6,226,670,157韩元，平均每人1,534,418韩元。收入取决于个人努力，并不保证。", "kw": ["수입", "수당", "income", "공시", "平均", "average"]}, {"id": "kb_dec", "q": "12月，爱心之家开启的三大亮点", "a": "十二月带来“团结”促销（在十二月和一月购买三种健康产品可获得35积分），在55/75/95积分时提供积分奖励，十一项特别优惠和三项商业激励。\n活动条件·期限以Melaleuca Korea公告为准。电话·文件上传登记部分活动不适用。", "kw": ["12월", "행사", "프로모션", "december", "promotion", "キャンペーン", "活动"]}, {"id": "kb_prod", "q": "从日常用品开始", "a": "家庭护理是EcoSense（MelaPower 9X、Sol-U-Mel、Tub & Tile），护肤是Renew和Sei Bella，营养是Peak Performance Pack和FiberWise，精油是Pure系列。", "kw": ["제품", "product", "제품군", "라인", "line", "产品", "製品"]}], "wizardMember": "Melaleuca会员每月完成指定积分，即可享受会员价与奖励。加入需由现有会员推荐。", "wizardPartner": "Melaleuca的薪酬结构只要您推荐的客户及团队推荐的客户持续购买，每月就会持续产生收益。Director是该结构中的首个领导阶段。", "shortcuts": {"US": {"catalog": "https://www.melaleuca.com/productstore", "specials": "https://www.melaleuca.com/productstore/extra-savings/monthly-specials", "plan": "https://www.melaleuca.com/help-center/incomestatistics", "join": "https://www.melaleuca.com/account/create-account"}, "CA": {"catalog": "https://ca.melaleuca.com/productstore", "specials": "https://ca.melaleuca.com/productstore/extra-savings/monthly-specials", "plan": "https://ca.melaleuca.com/help-center/incomestatistics", "join": "https://ca.melaleuca.com/account/create-account"}, "MX": {"catalog": "https://mx.melaleuca.com/productstore", "specials": "https://mx.melaleuca.com/productstore", "plan": "https://mx.melaleuca.com/help-center/incomestatistics", "join": "https://mx.melaleuca.com/account/create-account"}, "KR": {"catalog": "https://kr.melaleuca.com/productstore", "specials": "https://kr.melaleuca.com/productstore/ppup-promotion", "plan": "https://kr.melaleuca.com/help-center/incomestatistics", "join": "https://kr.melaleuca.com/account/create-account"}, "JP": {"catalog": "https://jp.melaleuca.com/productstore", "specials": "https://jp.melaleuca.com/productstore/extra-savings", "plan": "https://jp.melaleuca.com/help-center/incomestatistics", "join": "https://jp.melaleuca.com/account/create-account"}, "CN": {"catalog": "https://www.melaleuca.com.cn/productstore", "specials": "https://www.melaleuca.com.cn/productstore", "plan": "https://www.melaleuca.com.cn/our-story/become-a-member", "join": "https://www.melaleuca.com.cn/account/create-account"}, "TW": {"catalog": "https://tw.melaleuca.com/home/productstore", "specials": "https://tw.melaleuca.com/home/productstore/extra-savings/monthly-specials", "plan": "https://tw.melaleuca.com/home/help-center/incomestatistics", "join": "https://tw.melaleuca.com/home/account/create-account"}, "HK": {"catalog": "https://hk.melaleuca.com/home/productstore", "specials": "https://hk.melaleuca.com/home/productstore/extra-savings/monthly-specials", "plan": "https://hk.melaleuca.com/home/help-center/incomestatistics", "join": "https://hk.melaleuca.com/home/account/create-account"}, "SG": {"catalog": "https://sg.melaleuca.com/productstore", "specials": "https://sg.melaleuca.com/productstore/extra-savings", "plan": "https://sg.melaleuca.com/help-center/incomestatistics", "join": "https://sg.melaleuca.com/account/create-account"}, "MY": {"catalog": "https://malaysia.melaleuca.com/productstore", "specials": "https://malaysia.melaleuca.com/productstore/extra-savings", "plan": "https://malaysia.melaleuca.com/help-center/incomestatistics", "join": "https://malaysia.melaleuca.com/account/create-account"}, "PH": {"catalog": "https://ph.melaleuca.com/productstore", "specials": "https://ph.melaleuca.com/productstore/extra-savings", "plan": "https://ph.melaleuca.com/help-center/incomestatistics", "join": "https://ph.melaleuca.com/account/create-account"}, "AU": {"catalog": "https://australia.melaleuca.com/productstore", "specials": "https://australia.melaleuca.com/productstore/extra-savings", "plan": "https://australia.melaleuca.com/help-center/incomestatistics", "join": "https://australia.melaleuca.com/account/create-account"}, "NZ": {"catalog": "https://newzealand.melaleuca.com/productstore", "specials": "https://newzealand.melaleuca.com/productstore/extra-savings", "plan": "https://newzealand.melaleuca.com/help-center/incomestatistics", "join": "https://newzealand.melaleuca.com/account/create-account"}, "GB": {"catalog": "https://uk.melaleuca.com/productstore", "specials": "https://uk.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://uk.melaleuca.com/account/create-account"}, "IE": {"catalog": "https://ie.melaleuca.com/productstore", "specials": "https://ie.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://ie.melaleuca.com/account/create-account"}, "DE": {"catalog": "https://de.melaleuca.com/productstore", "specials": "https://de.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://de.melaleuca.com/account/create-account"}, "AT": {"catalog": "https://de.melaleuca.com/productstore", "specials": "https://de.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://de.melaleuca.com/account/create-account"}, "NL": {"catalog": "https://nl.melaleuca.com/productstore", "specials": "https://nl.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://nl.melaleuca.com/account/create-account"}, "PL": {"catalog": "https://pl.melaleuca.com/productstore", "specials": "https://pl.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://pl.melaleuca.com/account/create-account"}, "LT": {"catalog": "https://lt.melaleuca.com/productstore", "specials": "https://lt.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://lt.melaleuca.com/account/create-account"}}, "defaultIso": "CN", "films": [{"id": "part1-company", "title": "part1-company", "src": "../assets/global/films/part1-company.mp4", "subs": "../assets/global/films/subs/part1-company/"}, {"id": "part2-products", "title": "part2-products", "src": "../assets/global/films/part2-products.mp4", "subs": "../assets/global/films/subs/part2-products/"}, {"id": "part3-membership", "title": "part3-membership", "src": "../assets/global/films/part3-membership.mp4", "subs": "../assets/global/films/subs/part3-membership/"}, {"id": "part4-director", "title": "part4-director", "src": "../assets/global/films/part4-director.mp4", "subs": "../assets/global/films/subs/part4-director/"}, {"id": "part5-start", "title": "part5-start", "src": "../assets/global/films/part5-start.mp4", "subs": "../assets/global/films/subs/part5-start/"}], "tracks": [{"code": "ko", "hl": "ko", "label": "한국어"}, {"code": "en", "hl": "en", "label": "English"}, {"code": "ja", "hl": "ja", "label": "日本語"}, {"code": "zhHant", "hl": "zh-Hant", "label": "繁體中文"}, {"code": "zhHans", "hl": "zh-Hans", "label": "简体中文"}, {"code": "es", "hl": "es", "label": "Español"}, {"code": "de", "hl": "de", "label": "Deutsch"}, {"code": "nl", "hl": "nl", "label": "Nederlands"}, {"code": "pl", "hl": "pl", "label": "Polski"}, {"code": "ms", "hl": "ms", "label": "Bahasa Melayu"}]},
+  data: {"greeting": "在此房间即时解答国家·产品·加入条件。如有需要，我们还能帮您梳理加入流程。", "topics": [{"id": "c1", "label": "优待会员条件"}, {"id": "c2", "label": "成为Director的条件"}, {"id": "c3", "label": "产品推荐"}, {"id": "c4", "label": "我国家的步骤"}, {"id": "c5", "label": "收入是否有保障"}, {"id": "c6", "label": "合作伙伴与会员"}, {"id": "c7", "label": "取消或更改"}], "faq": [{"id": "c1", "q": "我如何成为美悦会员？", "a": "美乐家的注册始于现有客户的推荐。在您所在市场的官方网站上，您完成会员协议并承诺每月购买35个产品积分，这将解锁会员价格和奖励。费用和折扣因市场而异（例如，美国每年19美元，澳大利亚25澳元）。请填写下面的表格，您将获得该市场的步骤和推荐人。", "kw": ["我如何成为美悦会员", "member", "preferred", "우대", "회원", "入会", "会員", "会员", "membre", "miembro", "mitglied", "lid"]}, {"id": "c2", "q": "如何成为董事？", "a": "董事是第一个领导地位。在美国的资料中，第一个目标是八个个人推荐的客户，然后是董事2和3，高级董事和执行董事。根据每个市场的计划，您客户和您组织的购买将支付佣金。金额和资格因国家而异 — 请查看该市场的官方补偿计划。", "kw": ["如何成为董事", "director", "디렉터", "ディレクター", "董事", "总监"]}, {"id": "c3", "q": "我应该从哪个产品开始？", "a": "大多数人从EcoSense的洗衣和厨房产品开始，洗澡后使用Renew，然后根据需要使用纯茶树油或巅峰表现包。产品种类因市场而异，因此请查看您所在国家的官方网站商店。", "kw": ["我应该从哪个产品开始", "product", "제품", "製品", "产品", "producto", "produkt"]}, {"id": "c4", "q": "我可以从我的国家加入吗？", "a": "美乐家在美国、加拿大、墨西哥、英国、爱尔兰、荷兰、德国、奥地利、波兰、立陶宛、澳大利亚、新西兰、新加坡、马来西亚、日本、韩国、中国大陆、台湾、香港和菲律宾运营。中国通过一家独立公司和域名运营，步骤不同。请在市场部分打开您的国家卡，以获取官方网站和联系方式。", "kw": ["我可以从我的国家加入吗", "country", "국가", "나라", "国", "país", "land"]}, {"id": "c5", "q": "收入是否有保障？", "a": "No. Earnings from the Melaleuca business depend on your activity and market, and no specific amount is guaranteed. Company data shows that most buyers (about 81%) are customers who simply purchase products. We suggest launching the business in your spare time while keeping your primary job.", "kw": ["收入是否有保障", "income", "수익", "수입", "収入", "收入", "ingreso", "einkommen"]}, {"id": "c6", "q": "What’s the difference between a Preferred Member and a Business Partner?", "a": "A Preferred Member is a customer who purchases products at member price. A Business Partner (Marketing Executive) has the same membership privileges plus earns commissions on purchases made by referred customers. Since Melaleuca handles inventory, sales, shipping, and collections directly, partners do not have to hold inventory or sell it themselves.", "kw": ["and", "difference", "What", "Member", "Preferred", "between", "Partner", "Business", "the", "partner", "파트너", "ビジネス", "partner", "socio"]}, {"id": "c7", "q": "How do I use an invitation link?", "a": "In the Partner section, select a language in the invitation, copy the wording, and send it to your acquaintances. When someone opens the link, they see the site in their own language, and the invitation code is automatically captured when they submit the application.", "kw": ["use", "How", "an", "invitation", "do", "link", "invite", "초대", "招待", "邀请", "invitación", "einladung"]}, {"id": "c8", "q": "我如何取消或更改我的会员资格？", "a": "取消或暂停会员资格，从我的账户更改备份订单、卡片或地址，或拨打1544-3600咨询美乐家韩国。已支付的订单仍会发货，重新加入将从推荐开始。此网站不处理取消请求。", "kw": ["我如何取消或更改我的会员资格", "cancel", "해지", "변경", "解約", "取消", "cancelar", "kündigen"]}, {"id": "c9", "q": "运输和退货是如何运作的？", "a": "运输和退货遵循每个市场的官方政策。在韩国，35积分以上的订单免运费，产品问题请拨打1544-3600联系客服。各市场的期限和条件不同，请查看您所在国家的官方指南。", "kw": ["运输和退货是如何运作的", "shipping", "배송", "반품", "配送", "退货", "envío", "versand"]}, {"id": "c10", "q": "我可以建立国际业务（IMEA）吗？", "a": "美乐家为每位市场执行官提供国际机会。IMEA需年满18岁，居住在韩国，与美乐家韩国签订合同，并与其运营的每个市场签署单独的协议和同意书。仅可使用每个国家批准的产品和材料，禁止直接跨境进口或销售未获批准的产品。奖金要求每个市场的资格，收入不保证。", "kw": ["我可以建立国际业务", "IMEA", "imea", "international", "국제", "国際", "国际", "internacional"]}], "markets": [{"iso": "US", "name": "United States", "en": "United States", "region": "americas", "langs": ["EN", "ES"], "url": "https://www.melaleuca.com/", "phone": "+1 208-522-0870", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "CA", "name": "Canada", "en": "Canada", "region": "americas", "langs": ["EN", "FR"], "url": "https://ca.melaleuca.com/", "phone": "+1 800-282-3000", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "MX", "name": "México", "en": "Mexico", "region": "americas", "langs": ["ES"], "url": "https://mx.melaleuca.com/", "phone": "+52 55-8869-4480", "email": "soporte@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "KR", "name": "대한민국", "en": "Korea", "region": "asia", "langs": ["KO"], "url": "https://kr.melaleuca.com/", "phone": "+82 1544-3600", "email": "wellness@melaleuca.com", "note": "", "hash": "멜라루카", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "JP", "name": "日本", "en": "Japan", "region": "asia", "langs": ["JA"], "url": "https://jp.melaleuca.com/", "phone": "0120-515-055", "email": "japan@melaleuca.com", "note": "", "hash": "メラルーカ", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "CN", "name": "中国", "en": "China", "region": "asia", "langs": ["ZH"], "url": "https://www.melaleuca.com.cn/", "phone": "+86 21-2607-4000", "email": "melaservice9@melaleuca.com.cn", "note": "中国由独立法人及域名(melaleuca.com.cn)运营，其制度与加入流程与其他国家不同。", "hash": "美乐家", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "TW", "name": "台灣", "en": "Taiwan", "region": "asia", "langs": ["ZH-TW"], "url": "https://tw.melaleuca.com/home", "phone": "+886 2-8787-5442", "email": "melaservice@melaleuca.com", "note": "", "hash": "美樂家", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "HK", "name": "香港", "en": "Hong Kong", "region": "asia", "langs": ["ZH-HK"], "url": "https://hk.melaleuca.com/home", "phone": "+852 2577-5266", "email": "hkinfo@melaleuca.com", "note": "", "hash": "美樂家", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "SG", "name": "Singapore", "en": "Singapore", "region": "asia", "langs": ["EN", "ZH"], "url": "https://sg.melaleuca.com/", "phone": "+65 6737-0020", "email": "singapore@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "MY", "name": "Malaysia", "en": "Malaysia", "region": "asia", "langs": ["EN", "ZH", "MS"], "url": "https://malaysia.melaleuca.com/", "phone": "1-800-182-182", "email": "csmalaysia@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "PH", "name": "Philippines", "en": "Philippines", "region": "asia", "langs": ["EN"], "url": "https://ph.melaleuca.com/", "phone": "+63 2-8537-9070", "email": "customerserviceph@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "AU", "name": "Australia", "en": "Australia", "region": "oceania", "langs": ["EN"], "url": "https://australia.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "NZ", "name": "New Zealand", "en": "New Zealand", "region": "oceania", "langs": ["EN"], "url": "https://newzealand.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "GB", "name": "United Kingdom", "en": "United Kingdom", "region": "europe", "langs": ["EN"], "url": "https://uk.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutuk@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "IE", "name": "Ireland", "en": "Ireland", "region": "europe", "langs": ["EN"], "url": "https://ie.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutie@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "DE", "name": "Deutschland", "en": "Germany", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "+49 6105 9802401", "email": "germany@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "AT", "name": "Österreich", "en": "Austria", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "0800 123-44-22", "email": "austria@melaleuca.com", "note": "奥地利将跳转至德国站点(de.melaleuca.com)。", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "NL", "name": "Nederland", "en": "Netherlands", "region": "europe", "langs": ["NL"], "url": "https://nl.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutnl@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "PL", "name": "Polska", "en": "Poland", "region": "europe", "langs": ["PL"], "url": "https://pl.melaleuca.com/", "phone": "800-007-120", "email": "poland@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "LT", "name": "Lietuva", "en": "Lithuania", "region": "europe", "langs": ["LT"], "url": "https://lt.melaleuca.com/", "phone": "+49 6105 9802800", "email": "customerservice@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}], "marketIsos": ["US", "CA", "MX", "KR", "JP", "CN", "TW", "HK", "SG", "MY", "PH", "AU", "NZ", "GB", "IE", "DE", "AT", "NL", "PL", "LT"], "products": [{"id": "p1", "name": "EcoSense · MelaPower 9X", "title": "9倍浓缩洗衣液", "usage": "一盖液体代替粉末。三种分别针对蛋白质、淀粉、褪色的酶分解污渍。", "img": "../assets/global/product-melapower.png", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent", "tags": ["#EcoSense", "#MelaPower", "#laundry"]}, {"id": "p2", "name": "EcoSense", "title": "浓缩家居清洁", "usage": "一瓶浓缩清洁剂相当于12瓶喷雾用量。采用植物源、可生物降解成分，轻松清洁厨房和浴室。", "img": "../assets/global/product-ecosense.jpg", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning", "tags": ["#EcoSense", "#homecare"]}, {"id": "p3", "name": "Renew®", "title": "强效肌肤疗法", "usage": "淋浴后3分钟内薄涂全身。两次临床测试显示，其修复皮肤保湿屏障的效果是代表品牌的17倍。", "img": "../assets/global/product-renew.png", "link": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy", "tags": ["#Renew", "#skincare"]}, {"id": "p4", "name": "Pure™ Essential Oils", "title": "源自Melaleuca油的香气", "usage": "自1985年首款产品以来延续的茶树(Melaleuca)油。手心一滴，或晚间香薰机两三滴。", "img": "../assets/global/product-oils.png", "link": "https://australia.melaleuca.com/productstore/essential-oils", "tags": ["#MelaleucaOil", "#EssentialOils", "#teatree"]}, {"id": "p5", "name": "Peak Performance Pack", "title": "6种每日营养补充剂", "usage": "早餐时一包。针对自由基与均衡营养的每日常规。", "img": "../assets/global/nature-europe.jpg", "link": "https://www.melaleuca.com/productstore/supplements/peak-performance", "tags": ["#Vitality", "#supplements"]}, {"id": "p6", "name": "GC Control", "title": "低糖蛋白奶昔", "usage": "用一杯代替下午3点的加餐。56天临床试验报告显示精力、疲劳感、食欲等指标均有改善。", "img": "../assets/global/nature-oceania.jpg", "link": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake", "tags": ["#GCControl", "#shake"]}], "portals": {"KR": ["kakao", "naverblog"], "JP": ["line", "x"], "CN": ["wechat", "xiaohongshu"], "TW": ["line", "facebook"], "HK": ["whatsapp", "facebook"], "SG": ["whatsapp", "facebook"], "MY": ["whatsapp", "facebook", "tiktok"], "US": ["facebook", "youtube", "reddit"], "CA": ["facebook", "youtube", "reddit"], "MX": ["facebook", "whatsapp"], "GB": ["facebook", "whatsapp", "youtube"], "IE": ["facebook", "whatsapp"], "DE": ["facebook", "whatsapp", "google"], "AT": ["facebook", "whatsapp"], "NL": ["facebook", "whatsapp"], "PL": ["facebook", "youtube"], "LT": ["facebook", "instagram"], "AU": ["facebook", "youtube"], "NZ": ["facebook", "youtube"], "PH": ["facebook", "tiktok"]}, "portalNames": {"instagram": "Instagram", "blog": "Blog / 네이버", "x": "X", "reddit": "Reddit", "xiaohongshu": "小紅書", "whatsapp": "WhatsApp", "facebook": "Facebook", "youtube": "YouTube Shorts", "line": "LINE", "kakao": "KakaoTalk", "wechat": "微信", "tiktok": "TikTok", "google": "Google Business"}, "langCodes": ["ko", "en", "ja", "zhHant", "zhHans", "es", "de", "nl", "pl", "ms"], "labelProduct": "产品故事（日常使用）", "labelBusiness": "商业故事（公司·制度）", "bizTitle": "推荐累积即可成为Director", "bizLine": "Melaleuca的薪酬结构只要您推荐的客户及团队推荐的客户持续购买，每月就会持续产生收益。Director是该结构中的首个领导阶段。", "bizPrefix": "哲学", "businessBlocks": ["自1985年以来在爱达荷州的六种全面健康。", "会员价 30~50% · 以美国建议零售价为基准享30~50%优惠。澳大利亚为20~40%，各国有所不同。", "根据美国资料，个人推荐8人为首个目标。随后可晋升为Director 2、3。", "美乐家为每位市场执行官提供建立国际业务的机会。一旦获得国际独立市场执行官（IMEA）资格，您可以在超出您本国的市场中工作，每个市场需签署单独的协议和同意书。", "所有客户均通过他人推荐加入。人传人，而非广告。"], "slotLines": {"09": "上午 9 点 · 开启一天的产品", "12": "中午 12 点 · 家务间的瞬间", "15": "下午 3 点 · 下午的重置", "18": "晚上 6 点 · 回家的味道", "21": "晚上 9 点 · 睡前的例行"}, "cta": "请在评论或个人资料链接中查看国家和语言。", "ctaShort": "美乐家爱心之家", "blogTitlePrefix": "从日常用品开始", "copyLabel": "复制邀请文案", "tags": {"wellness": "健康生活"}, "inviteBodies": {"ko": "안녕하세요, 멜라루카 이그제큐티브 디렉터 권기일입니다.\n\n제가 오래 써 온 멜라루카 제품과 회원 제도를 정리한 사랑방을 열었습니다. 20개국 공식 사이트와 국가별 가입 절차, 85초 소개 영상이 한곳에 있습니다.\n\n궁금하시면 아래 링크에서 편하신 언어로 보시고, 원하시는 국가를 남겨 주세요. 제가 그 나라 절차로 안내드리겠습니다.\n\n{link}", "en": "Hello, this is Kiil Kwon, a Melaleuca Executive Director.\n\nI have opened Sarangbang, a small house that gathers the Melaleuca products I have used for years and the membership system behind them — official sites for 20 markets, enrollment steps by country, and an 85-second introduction.\n\nIf you are curious, open the link below in the language you prefer and leave the country you would like to start in. I will walk you through that market's steps.\n\n{link}", "ja": "こんにちは、Melaleuca Executive Directorのクォン・ギイルです。\n\n私が長年愛用してきたMelaleucaの製品と会員制度をまとめたSarangbangを開設しました。20カ国の公式サイトと国別の加入手続き、85秒の紹介動画が一緒にあります。\n\nご興味がおありでしたら、下記のリンクからお好きな言語でご覧いただき、ご希望の国をお知らせください。その国の手続きでご案内いたします。\n\n{link}", "zhHant": "您好，我是 Melaleuca Executive Director 權基一。\n\n我開啟了整理我長期使用的 Melaleuca 產品與會員制度的 Sarangbang。這裡集結了 20 個國家的官方網站、各國加入流程以及 85 秒介紹影片。\n\n若您有興趣，請從下方連結以您習慣的語言查看，並告知我您想了解的國家。我將為您引導該國的加入流程。\n\n{link}", "zhHans": "您好，我是 Melaleuca Executive Director 权기일。\n\n我开设了一个整理了我长期使用的 Melaleuca 产品和会员制度的Sarangbang。这里汇集了20个国家的官方网站、各国的注册流程以及85秒的介绍视频。\n\n如果您感兴趣，请在下面的链接中选择您方便的语言查看，并留下您想要的国家。我将按照该国的流程为您指引。\n\n{link}", "es": "Hola, soy Kwon Ki-il, Executive Director de Melaleuca.\n\nHe abierto una Sarangbang donde he recopilado los productos de Melaleuca que he usado durante mucho tiempo y el sistema de membresía. Encontrarás los sitios oficiales de 20 países, los procedimientos de registro por país y un video de presentación de 85 segundos, todo en un solo lugar.\n\nSi tienes curiosidad, visita el enlace a continuación en el idioma que prefieras y déjanos el país que deseas. Te guiaré a través del proceso de ese país.\n\n{link}", "de": "Sehr geehrte Damen und Herren, mein Name ist Kwon Ki-il, Executive Director bei Melaleuca.\n\nIch habe einen Sarangbang eingerichtet, in dem ich die von mir seit langem genutzten Melaleuca‑Produkte und das Mitgliedschaftsprogramm zusammengefasst habe. Dort finden Sie die offiziellen Websites von 20 Ländern, die jeweiligen Anmeldeverfahren sowie ein 85‑Sekunden‑Vorstellungsvideo an einem Ort.\n\nFalls Sie Interesse haben, klicken Sie bitte auf den untenstehenden Link, wählen Sie Ihre bevorzugte Sprache und geben Sie das gewünschte Land an. Ich werde Sie dann durch das jeweilige Anmeldeverfahren führen.\n\n{link}", "nl": "Hallo, ik ben Kwon Ki-il, Executive Director bij Melaleuca.\n\nIk heb een Sarangbang opgezet waarin ik de Melaleuca-producten en het lidmaatschapsprogramma die ik al lange tijd gebruik, overzichtelijk heb samengevat. De officiële sites van 20 landen, de aanmeldprocedures per land en een introductievideo van 85 seconden staan allemaal op één plek.\n\nAls u nieuwsgierig bent, bekijk dan de onderstaande link in de taal die u prettig vindt en laat de gewenste land achter. Ik zal u vervolgens door de procedure van dat land leiden.\n\n{link}", "pl": "Cześć, nazywam się Kiil Kwon, jestem Dyrektorem Wykonawczym Melaleuca.\n\nOtworzyłem Sarangbang, mały dom, który gromadzi produkty Melaleuca, których używam od lat oraz system członkostwa, który je wspiera — oficjalne strony dla 20 rynków, kroki rejestracji według kraju oraz 85-sekundowe wprowadzenie.\n\nJeśli jesteś ciekawy, otwórz poniższy link w preferowanym przez siebie języku i podaj kraj, w którym chciałbyś zacząć. Poprowadzę cię przez kroki tego rynku.\n\n{link}", "ms": "Halo, ini Kiil Kwon, Pengarah Eksekutif Melaleuca.\n\nSaya telah membuka Sarangbang, sebuah rumah kecil yang mengumpulkan produk Melaleuca yang telah saya gunakan selama bertahun-tahun dan sistem keahlian di sebaliknya — laman rasmi untuk 20 pasaran, langkah pendaftaran mengikut negara, dan pengenalan selama 85 saat.\n\nJika anda ingin tahu, buka pautan di bawah dalam bahasa yang anda pilih dan tinggalkan negara yang anda ingin mulakan. Saya akan membimbing anda melalui langkah-langkah pasaran itu.\n\n{link}"}, "kb": [{"id": "kb_price", "q": "韩国会员/常规价格示例", "a": "韩国会员/常规价格示例 · Sol-U-Mel 21,900 / 31,300 KRW · Tub & Tile 12X 10,600 / 15,200 KRW · Tough & Tender 12X 8,900 / 12,800 KRW · MelaPower 9X 39,900 / 81,600 KRW\n价格因市场和日期而异；这些示例为韩国。", "kw": ["가격", "얼마", "price", "cost", "値段", "価格", "价格", "precio", "preis", "prix"]}, {"id": "kb_dir", "q": "韩国奖励 — Director 阶梯 (2026年12月版)", "a": "在韩国，董事需要八个个人推荐，支付410,000韩元；董事2需要十个推荐，累计1,072,500韩元；董事3需要十一推荐，累计2,561,250韩元。\nMelaleuca Korea 官方概览基准金额。晋升·激励金在满足条件时发放，且因国家和时间点而异。", "kw": ["디렉터", "승급", "director", "보상", "commission", "報酬", "奖励"]}, {"id": "kb_income", "q": "2025年平均赞助佣金公示", "a": "2025年的披露显示，总共支付了6,226,670,157韩元，平均每人1,534,418韩元。收入取决于个人努力，并不保证。", "kw": ["수입", "수당", "income", "공시", "平均", "average"]}, {"id": "kb_dec", "q": "12月，爱心之家开启的三大亮点", "a": "十二月带来“团结”促销（在十二月和一月购买三种健康产品可获得35积分），在55/75/95积分时提供积分奖励，十一项特别优惠和三项商业激励。\n活动条件·期限以Melaleuca Korea公告为准。电话·文件上传登记部分活动不适用。", "kw": ["12월", "행사", "프로모션", "december", "promotion", "キャンペーン", "活动"]}, {"id": "kb_prod", "q": "从日常用品开始", "a": "家庭护理是EcoSense（MelaPower 9X、Sol-U-Mel、Tub & Tile），护肤是Renew和Sei Bella，营养是Peak Performance Pack和FiberWise，精油是Pure系列。", "kw": ["제품", "product", "제품군", "라인", "line", "产品", "製品"]}], "wizardMember": "Melaleuca会员每月完成指定积分，即可享受会员价与奖励。加入需由现有会员推荐。", "wizardPartner": "Melaleuca的薪酬结构只要您推荐的客户及团队推荐的客户持续购买，每月就会持续产生收益。Director是该结构中的首个领导阶段。", "shortcuts": {"US": {"catalog": "https://www.melaleuca.com/productstore", "specials": "https://www.melaleuca.com/productstore/extra-savings/monthly-specials", "plan": "https://www.melaleuca.com/help-center/incomestatistics", "join": "https://www.melaleuca.com/account/create-account"}, "CA": {"catalog": "https://ca.melaleuca.com/productstore", "specials": "https://ca.melaleuca.com/productstore/extra-savings/monthly-specials", "plan": "https://ca.melaleuca.com/help-center/incomestatistics", "join": "https://ca.melaleuca.com/account/create-account"}, "MX": {"catalog": "https://mx.melaleuca.com/productstore", "specials": "https://mx.melaleuca.com/productstore", "plan": "https://mx.melaleuca.com/help-center/incomestatistics", "join": "https://mx.melaleuca.com/account/create-account"}, "KR": {"catalog": "https://kr.melaleuca.com/productstore", "specials": "https://kr.melaleuca.com/productstore/ppup-promotion", "plan": "https://kr.melaleuca.com/help-center/incomestatistics", "join": "https://kr.melaleuca.com/account/create-account"}, "JP": {"catalog": "https://jp.melaleuca.com/productstore", "specials": "https://jp.melaleuca.com/productstore/extra-savings", "plan": "https://jp.melaleuca.com/help-center/incomestatistics", "join": "https://jp.melaleuca.com/account/create-account"}, "CN": {"catalog": "https://www.melaleuca.com.cn/productstore", "specials": "https://www.melaleuca.com.cn/productstore", "plan": "https://www.melaleuca.com.cn/our-story/become-a-member", "join": "https://www.melaleuca.com.cn/account/create-account"}, "TW": {"catalog": "https://tw.melaleuca.com/home/productstore", "specials": "https://tw.melaleuca.com/home/productstore/extra-savings/monthly-specials", "plan": "https://tw.melaleuca.com/home/help-center/incomestatistics", "join": "https://tw.melaleuca.com/home/account/create-account"}, "HK": {"catalog": "https://hk.melaleuca.com/home/productstore", "specials": "https://hk.melaleuca.com/home/productstore/extra-savings/monthly-specials", "plan": "https://hk.melaleuca.com/home/help-center/incomestatistics", "join": "https://hk.melaleuca.com/home/account/create-account"}, "SG": {"catalog": "https://sg.melaleuca.com/productstore", "specials": "https://sg.melaleuca.com/productstore/extra-savings", "plan": "https://sg.melaleuca.com/help-center/incomestatistics", "join": "https://sg.melaleuca.com/account/create-account"}, "MY": {"catalog": "https://malaysia.melaleuca.com/productstore", "specials": "https://malaysia.melaleuca.com/productstore/extra-savings", "plan": "https://malaysia.melaleuca.com/help-center/incomestatistics", "join": "https://malaysia.melaleuca.com/account/create-account"}, "PH": {"catalog": "https://ph.melaleuca.com/productstore", "specials": "https://ph.melaleuca.com/productstore/extra-savings", "plan": "https://ph.melaleuca.com/help-center/incomestatistics", "join": "https://ph.melaleuca.com/account/create-account"}, "AU": {"catalog": "https://australia.melaleuca.com/productstore", "specials": "https://australia.melaleuca.com/productstore/extra-savings", "plan": "https://australia.melaleuca.com/help-center/incomestatistics", "join": "https://australia.melaleuca.com/account/create-account"}, "NZ": {"catalog": "https://newzealand.melaleuca.com/productstore", "specials": "https://newzealand.melaleuca.com/productstore/extra-savings", "plan": "https://newzealand.melaleuca.com/help-center/incomestatistics", "join": "https://newzealand.melaleuca.com/account/create-account"}, "GB": {"catalog": "https://uk.melaleuca.com/productstore", "specials": "https://uk.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://uk.melaleuca.com/account/create-account"}, "IE": {"catalog": "https://ie.melaleuca.com/productstore", "specials": "https://ie.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://ie.melaleuca.com/account/create-account"}, "DE": {"catalog": "https://de.melaleuca.com/productstore", "specials": "https://de.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://de.melaleuca.com/account/create-account"}, "AT": {"catalog": "https://de.melaleuca.com/productstore", "specials": "https://de.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://de.melaleuca.com/account/create-account"}, "NL": {"catalog": "https://nl.melaleuca.com/productstore", "specials": "https://nl.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://nl.melaleuca.com/account/create-account"}, "PL": {"catalog": "https://pl.melaleuca.com/productstore", "specials": "https://pl.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://pl.melaleuca.com/account/create-account"}, "LT": {"catalog": "https://lt.melaleuca.com/productstore", "specials": "https://lt.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://lt.melaleuca.com/account/create-account"}}, "defaultIso": "CN", "films": [{"id": "part1-company", "title": "part1-company", "src": "../assets/global/films/part1-company.mp4", "subs": "../assets/global/films/subs/part1-company/"}, {"id": "part2-products", "title": "part2-products", "src": "../assets/global/films/part2-products.mp4", "subs": "../assets/global/films/subs/part2-products/"}, {"id": "part3-membership", "title": "part3-membership", "src": "../assets/global/films/part3-membership.mp4", "subs": "../assets/global/films/subs/part3-membership/"}, {"id": "part4-director", "title": "part4-director", "src": "../assets/global/films/part4-director.mp4", "subs": "../assets/global/films/subs/part4-director/"}, {"id": "part5-start", "title": "part5-start", "src": "../assets/global/films/part5-start.mp4", "subs": "../assets/global/films/subs/part5-start/"}], "tracks": [{"code": "ko", "hl": "ko", "label": "한국어"}, {"code": "en", "hl": "en", "label": "English"}, {"code": "ja", "hl": "ja", "label": "日本語"}, {"code": "zhHant", "hl": "zh-Hant", "label": "繁體中文"}, {"code": "zhHans", "hl": "zh-Hans", "label": "简体中文"}, {"code": "es", "hl": "es", "label": "Español"}, {"code": "de", "hl": "de", "label": "Deutsch"}, {"code": "nl", "hl": "nl", "label": "Nederlands"}, {"code": "pl", "hl": "pl", "label": "Polski"}, {"code": "ms", "hl": "ms", "label": "Bahasa Melayu"}]},
   ui: {"cuts.eyebrow": "各国四大快捷入口", "cuts.lead": "选择国家，直接打开该国官方站点的产品目录、本月活动与会员注册页面。", "cuts.catalog": "产品目录", "cuts.specials": "本月活动", "cuts.plan": "美悦会员", "cuts.join": "会员注册", "cuts.country": "国家", "cuts.note": "各链接均打开该国美乐家官方站点。活动、价格与制度以当地公告为准。", "cuts.alt": "官方站点", "films.eyebrow": "五集概览", "films.title": "五集短片看懂美乐家", "films.lead": "五集短片为英语旁白，共19分16秒。字幕按页面语言自动开启，也可自行切换。", "films.p1": "第1集 · 公司与理念", "films.p2": "第2集 · 日常产品", "films.p3": "第3集 · 会员制度", "films.p4": "第4集 · 晋升与奖励", "films.p5": "第5集 · 开始与全球团队", "films.subLabel": "字幕语言", "films.off": "关闭字幕", "films.note": "旁白为英语 · 收入不予保证 · 本站为独立事业者指南，非官方站点。", "films.part": "集", "films.nojs": "请开启 JavaScript 以播放影片。", "seven.eyebrow": "成功七步骤", "seven.title": "成功的七个步骤", "seven.lead": "这是经过验证的七项行动。按顺序做，新手也能走同样的路。", "seven.s1t": "列出认识的人", "seven.s1s": "家人、朋友、邻居、同事，先写下来。", "seven.s2t": "约好时间", "seven.s2s": "约15分钟见面谈谈。", "seven.s3t": "介绍概览", "seven.s3s": "用五集短片或官方资料介绍公司与制度。", "seven.s4t": "48小时内跟进", "seven.s4s": "回答问题，一起决定下一步。", "seven.s5t": "设定目标并庆祝", "seven.s5s": "写下30天目标，达成时一起庆祝。", "seven.s6t": "参加官方培训", "seven.s6s": "参加该国官方培训，并配合团队入门课。", "seven.s7t": "每天使用产品", "seven.s7s": "只有亲自使用的人，才能自然地讲给人听。", "team.eyebrow": "团队专区", "team.title": "团队访问码", "team.lead": "每位伙伴都有专属访问码。登录后，您的姓名与会员号会自动用于本页的邀请链接与咨询推荐人。", "team.code": "访问码", "team.login": "登入", "team.logout": "登出", "team.name": "姓名", "team.mid": "美乐家会员号", "team.save": "保存", "team.saved": "已保存，邀请链接已更新。", "team.plan": "使用方案", "team.bad": "请确认访问码。", "team.err": "暂时无法连接，请稍后再试。", "team.myLink": "我的邀请链接", "team.copy": "复制", "team.admin": "管理员", "team.adminTitle": "管理员 · 伙伴访问码", "team.key": "管理员密钥", "team.load": "载入清单", "team.add": "新增伙伴", "team.suspend": "停用", "team.resume": "重新启用", "team.planSet": "方案", "team.seat": "负责人席位", "team.seatSet": "指定为该国负责人", "team.seatClear": "取消负责人", "team.ok": "已完成。", "team.codeCopy": "复制访问码", "team.needCode": "请先输入访问码。", "price.eyebrow": "使用说明", "price.title": "目前团队成员全部免费", "price.lead": "目前团队成员均使用免费团队方案。付费方案上线前会先通知，在此之前不收取任何费用。", "price.free": "团队免费", "price.freeS": "现有成员，全部功能", "price.m": "每月15,000韩元", "price.mS": "约11美元 · 付费方案启用后", "price.a": "每年99,000韩元", "price.aS": "约72美元 · 付费方案启用后", "price.now": "目前适用", "price.soon": "准备中，暂不收费", "price.fx": "美元金额随汇率变动。", "ovr.eyebrow": "概览影片", "ovr.title": "五集概览", "ovr.lead": "五集英语旁白，共19分16秒，字幕按页面语言自动开启。", "cn.guideTitle": "美乐家爱心之家 · 产品体验与美悦会员指南", "cn.guideLead": "在中国，本站只介绍产品体验与美悦会员制度，不涉及招募或团队层级内容。", "cn.p1t": "美悦会员", "cn.p1s": "每月18点以上，较零售价优惠20%（2026年4月1日施行）", "cn.p2t": "产品体验", "cn.p2s": "可在健康生活馆亲自体验并接受咨询。", "cn.p3t": "官方咨询", "cn.p3s": "021-2607-4000 · www.melaleuca.com.cn", "cn.note": "涉及中国经营结构与奖励的内容，需以美乐家（中国）官方规定为准，本页不作说明。", "cuts.title": "选择国家，直接进入", "films.dur": "时长"},
   fn: "https://melaleuca-sarangbang.netlify.app/.netlify/functions",
   i18n: {
@@ -1611,11 +1613,35 @@ window.SB = {
     });
   }
 
-  /* ---------- assistant ---------- */
+  /* ---------- assistant: server Q&A + server STT/TTS ---------- */
   var panel = $("#asstPanel"), log = $("#asstLog"), state = $("#asstState");
   var input = $("#asstInput");
   var faq = (D.faq || []).concat(D.kb || []);
   var lastLead = {};
+  var FN = (window.SB_FN_BASE || SB.fn || "https://melaleuca-sarangbang.netlify.app/.netlify/functions").replace(/\/+$/, "");
+  var SRV_LANG = { zhHant: "zh-Hant", zhHans: "zh-Hans" };
+  var SITE_LANG = SRV_LANG[L] || L;                                   /* site-chat + voice-tts key */
+  var STT_LANG = (L === "zhHant" || L === "zhHans") ? "zh" : (SRV_LANG[L] || L).slice(0, 2);
+  var voiceLang = { ko: "ko-KR", en: "en-US", ja: "ja-JP", zhHant: "zh-TW", zhHans: "zh-CN", es: "es-ES", de: "de-DE", nl: "nl-NL", pl: "pl-PL", ms: "ms-MY" };
+  var BUSY = {
+    ko: "잠시 많은 질문이 몰렸어요. 몇 초 뒤에 다시 말씀해 주시겠어요?",
+    en: "Quite a few questions are coming in just now. Could you ask me again in a few seconds?",
+    ja: "今、質問が集中しています。数秒後にもう一度お願いできますか。",
+    zhHant: "現在提問較多，請幾秒後再問一次好嗎？",
+    zhHans: "现在提问较多，请几秒后再问一次好吗？",
+    es: "Ahora hay muchas preguntas. ¿Podría preguntarme otra vez en unos segundos?",
+    de: "Gerade kommen viele Fragen. Könnten Sie es in ein paar Sekunden noch einmal fragen?",
+    nl: "Er komen nu veel vragen binnen. Kunt u het over een paar seconden nog eens vragen?",
+    pl: "Teraz jest dużo pytań. Czy mogę prosić o powtórzenie za kilka sekund?",
+    ms: "Banyak soalan sedang masuk sekarang. Boleh tanya lagi dalam beberapa saat?"
+  };
+  var asstHistory = [];                                               /* this tab's memory only */
+  var busy = false;
+  var ttsOn = true;
+
+  function setState(t) { if (state) state.textContent = t || ""; }
+  function orbLive(on) { var o = $("#orb"); if (o) { if (on) o.classList.add("live"); else o.classList.remove("live"); } }
+  function trimHistory() { if (asstHistory.length > 18) asstHistory = asstHistory.slice(-18); }
 
   function openAsst(v) {
     panel.classList.toggle("open", v);
@@ -1623,6 +1649,7 @@ window.SB = {
       log.dataset.init = "1";
       addBot(D.greeting || "", D.topics || []);
     }
+    if (!v) { stopSpeak(); micStop(); }
   }
   $("#asstFab") && $("#asstFab").addEventListener("click", function () { openAsst(!panel.classList.contains("open")); });
   $("#asstClose") && $("#asstClose").addEventListener("click", function () { openAsst(false); });
@@ -1666,29 +1693,74 @@ window.SB = {
     speak(text);
   }
 
-  /* speech synthesis */
-  var voiceLang = { ko: "ko-KR", en: "en-US", ja: "ja-JP", zhHant: "zh-TW", zhHans: "zh-CN", es: "es-ES", de: "de-DE", nl: "nl-NL", pl: "pl-PL", ms: "ms-MY" };
-  var ttsOn = true;
-  function setState(t) { if (state) state.textContent = t || ""; }
-  function speak(text) {
-    if (!ttsOn || !window.speechSynthesis) return;
+  /* ---------- voice output: server TTS, browser voice only as fallback ---------- */
+  var player = null, playerURL = "";
+  function stopSpeak() {
+    if (player) { try { player.pause(); } catch (e) {} player = null; }
+    if (playerURL) { try { URL.revokeObjectURL(playerURL); } catch (e) {} playerURL = ""; }
+    if (window.speechSynthesis) { try { speechSynthesis.cancel(); } catch (e) {} }
+    orbLive(false);
+  }
+  function browserSpeak(text, end) {
+    if (!window.speechSynthesis) { end(); return; }
     try {
-      speechSynthesis.cancel();
-      var u = new SpeechSynthesisUtterance(text.replace(/\n+/g, " ").slice(0, 380));
+      var u = new SpeechSynthesisUtterance(String(text).slice(0, 380));
       u.lang = voiceLang[L] || "en-US";
       u.rate = 0.98;
-      var vs = speechSynthesis.getVoices();
-      var base2 = (u.lang || "").slice(0, 2).toLowerCase();
-      var v = vs.filter(function (x) { return x.lang.toLowerCase() === u.lang.toLowerCase(); })[0] ||
-              vs.filter(function (x) { return x.lang.toLowerCase().replace("_", "-").indexOf(base2) === 0; })[0];
-      if (!v) { setState(SB.i18n.asst.noVoice || ""); return; }
-      u.voice = v;
+      var vs = speechSynthesis.getVoices() || [];
+      var want = u.lang.toLowerCase();
+      var v = vs.filter(function (x) { return (x.lang || "").toLowerCase() === want; })[0] ||
+              vs.filter(function (x) { return (x.lang || "").toLowerCase().indexOf(want.slice(0, 2)) === 0; })[0];
+      if (v) u.voice = v;
+      u.onend = end; u.onerror = end;
       speechSynthesis.speak(u);
-      var orb = $("#orb");
-      if (orb) { orb.classList.add("live"); u.onend = function () { orb.classList.remove("live"); }; }
-    } catch (e) {}
+    }
+    catch (e) { end(); }
+  }
+  function speak(text, done) {
+    var finished = false, guard = 0;
+    function end() {
+      if (finished) return;
+      finished = true;
+      clearTimeout(guard);
+      orbLive(false);
+      micPause(false);
+      if (done) done();
+    }
+    stopSpeak();
+    text = String(text || "").replace(/\s+/g, " ").trim();
+    if (!ttsOn || !text) { if (done) done(); return; }
+    orbLive(true);
+    micPause(true);
+    guard = setTimeout(end, Math.max(4000, text.length * 130));
+    fetch(FN + "/api/voice-tts", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ text: text.slice(0, 900), lang: SITE_LANG })
+    }).then(function (r) {
+      if (!r.ok) throw new Error("tts");
+      var ct = (r.headers.get("content-type") || "").toLowerCase();
+      if (ct.indexOf("json") > -1) {
+        return r.json().then(function (j) {
+          if (!j || !j.body) throw new Error("tts");
+          var bin = atob(j.body), arr = new Uint8Array(bin.length);
+          for (var i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+          return new Blob([arr], { type: "audio/mpeg" });
+        });
+      }
+      return r.blob();
+    }).then(function (blob) {
+      if (!blob || blob.size < 500) throw new Error("tts");
+      var url = URL.createObjectURL(blob);
+      playerURL = url;
+      player = new Audio(url);
+      player.onended = end;
+      player.onerror = function () { browserSpeak(text, end); };
+      var p = player.play();
+      if (p && p.catch) p.catch(function () { browserSpeak(text, end); });
+    }).catch(function () { browserSpeak(text, end); });
   }
 
+  /* ---------- local FAQ match: offline fallback only ---------- */
   function normalize(s) { return (s || "").toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, " "); }
   function score(text, item) {
     var t = normalize(text), s = 0;
@@ -1713,22 +1785,66 @@ window.SB = {
     addMsg(f.q, "me");
     addMsg(f.a, "bot", contactActions());
     lastLead.topic = id;
+    asstHistory.push({ role: "user", content: f.q }, { role: "assistant", content: f.a });
+    trimHistory();
+    speak(f.a);
   }
 
-  function ask(text) {
-    if (!text || !text.trim()) return;
-    addMsg(text, "me");
+  function localAnswer(text) {
     var f = findFaq(text);
-    if (f) {
-      setTimeout(function () { addMsg(f.a, "bot", contactActions()); lastLead.topic = f.id; }, 220);
-    } else {
-      setTimeout(function () {
-        addMsg(SB.i18n.asst.fallback + "\n" + (SB.i18n.asst.escalate || ""), "bot", (D.topics || []).map(function (t) {
-          return { label: t.label, fn: function () { answerTopic(t.id); } };
-        }).concat([{ label: SB.i18n.asst.start, fn: function () { startWizard(); } }]));
-      }, 220);
-    }
+    var reply = f ? f.a : ((SB.i18n.asst.fallback || "") + (SB.i18n.asst.escalate ? " " + SB.i18n.asst.escalate : ""));
+    var acts = f ? contactActions() : (D.topics || []).map(function (t) {
+      return { label: t.label, fn: function () { answerTopic(t.id); } };
+    }).concat([{ label: SB.i18n.asst.start, fn: function () { startWizard(); } }]);
+    if (f) lastLead.topic = f.id;
+    addMsg(reply, "bot", acts);
+    asstHistory.push({ role: "assistant", content: reply });
+    trimHistory();
+    speak(reply);
+  }
+
+  /* ---------- conversation: any question goes to the server ---------- */
+  function ask(text) {
+    if (!text || !String(text).trim()) return;
+    text = String(text).replace(/\s+/g, " ").trim().slice(0, 600);
+    addMsg(text, "me");
     if (input) input.value = "";
+    asstHistory.push({ role: "user", content: text });
+    trimHistory();
+    busy = true;
+    setState(SB.i18n.asst.thinking || "…");
+    var wait = addMsg("…", "bot");
+    var ctl = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function () { if (ctl) { try { ctl.abort(); } catch (e) {} } }, 22000);
+    fetch(FN + "/api/site-chat", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ messages: asstHistory.slice(-16), lang: SITE_LANG }),
+      signal: ctl ? ctl.signal : undefined
+    }).then(function (r) { return r.json().catch(function () { return { ok: false }; }); }).then(function (j) {
+      var reply = (j && typeof j.reply === "string") ? j.reply.trim() : "";
+      if (!reply) { var e = new Error("empty"); e.code = (j && j.error) || ""; throw e; }
+      clearTimeout(timer);
+      busy = false;
+      setState("");
+      if (wait && wait.parentNode) { wait.textContent = reply; }
+      log.scrollTop = log.scrollHeight;
+      asstHistory.push({ role: "assistant", content: reply });
+      trimHistory();
+      speak(reply);
+    }).catch(function (err) {
+      clearTimeout(timer);
+      busy = false;
+      setState("");
+      if (wait && wait.parentNode) {
+        if (err && err.code === "busy") {
+          wait.textContent = BUSY[L] || BUSY.en;
+          speak(BUSY[L] || BUSY.en);
+          return;
+        }
+        wait.parentNode.removeChild(wait);
+      }
+      localAnswer(text);
+    });
   }
   $("#asstSend") && $("#asstSend").addEventListener("click", function () { ask(input.value); });
   input && input.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); ask(input.value); } });
@@ -1749,51 +1865,131 @@ window.SB = {
     if (e.key === "Enter") { e.preventDefault(); openAsst(true); ask($("#heroAsk").value); $("#heroAsk").value = ""; }
   });
 
-  /* voice input: continuous conversation */
-  var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  var rec = null, recOn = false;
-  function startRec() {
-    if (!SR) { state.textContent = SB.i18n.asst.noPhone; return; }
-    if (recOn) { recOn = false; try { rec.stop(); } catch (e) {} return; }
-    rec = new SR();
-    rec.lang = voiceLang[L] || "en-US";
-    rec.continuous = true;
-    rec.interimResults = true;
-    recOn = true;
-    state.textContent = SB.i18n.asst.listening;
-    var fab = $("#asstFab"), orb = $("#orb");
-    if (orb) orb.classList.add("live");
-    rec.onresult = function (ev) {
-      var finalTxt = "", interim = "";
-      for (var i = ev.resultIndex; i < ev.results.length; i++) {
-        var r = ev.results[i];
-        if (r.isFinal) finalTxt += r[0].transcript;
-        else interim += r[0].transcript;
-      }
-      if (interim) state.textContent = "… " + interim;
-      if (finalTxt.trim()) {
-        state.textContent = SB.i18n.asst.listening;
-        ask(finalTxt.trim());
-      }
-    };
-    rec.onerror = function (e) {
-      recOn = false;
-      if (orb) orb.classList.remove("live");
-      if (["not-allowed", "service-not-allowed", "audio-capture", "language-not-supported", "network"].indexOf(e.error) > -1) {
-        setState(SB.i18n.asst.noPhone || "");
-        addMsg(SB.i18n.asst.noPhone || "", "bot", contactActions());
-      } else setState("");
-    };
-    rec.onend = function () {
-      if (recOn) { try { rec.start(); } catch (e) { recOn = false; } }
-      else { state.textContent = ""; if (orb) orb.classList.remove("live"); }
-    };
-    try { rec.start(); } catch (e) { recOn = false; }
+  /* ---------- voice input: one getUserMedia stream + VAD (no OS "beep") ----------
+     The microphone stream is analysed in memory and sent in a single request;
+     no audio and no transcript is kept. Nothing is written to storage. */
+  var mic = { stream: null, ac: null, raf: 0, rec: null, chunks: [], silenceStart: 0, startedAt: 0, active: false, paused: false, peak: 0 };
+
+  function micUI(on) {
+    var m = $("#asstMic");
+    if (m) { if (on) m.classList.add("live"); else m.classList.remove("live"); }
+    orbLive(!!on);
   }
-  $("#asstMic") && $("#asstMic").addEventListener("click", startRec);
-  $("#orb") && $("#orb").addEventListener("click", function () { openAsst(true); startRec(); });
+  function micPause(v) {
+    mic.paused = !!v;
+    if (v) {
+      try { if (mic.rec && mic.rec.state === "recording") mic.rec.stop(); } catch (e) {}
+    } else {
+      mic.silenceStart = 0;
+      if (mic.active) setState(SB.i18n.asst.listening || "…");
+    }
+  }
+  function micStop() {
+    mic.active = false; mic.paused = false;
+    cancelAnimationFrame(mic.raf);
+    try { if (mic.rec && mic.rec.state !== "inactive") mic.rec.stop(); } catch (e) {}
+    mic.rec = null; mic.chunks = [];
+    if (mic.stream) mic.stream.getTracks().forEach(function (t) { try { t.stop(); } catch (e) {} });
+    mic.stream = null;
+    if (mic.ac) { try { mic.ac.close(); } catch (e) {} mic.ac = null; }
+    micUI(false);
+    setState("");
+  }
+  function micStart() {
+    if (mic.active) { micStop(); return; }
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { setState(SB.i18n.asst.noPhone || ""); return; }
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC || !window.MediaRecorder) { setState(SB.i18n.asst.noPhone || ""); return; }
+    stopSpeak();
+    navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } })
+      .then(function (stream) {
+        mic.stream = stream;
+        mic.active = true;
+        micUI(true);
+        var ac = new AC();
+        mic.ac = ac;
+        if (ac.state === "suspended") ac.resume();
+        var src = ac.createMediaStreamSource(stream);
+        var an = ac.createAnalyser();
+        an.fftSize = 1024;
+        src.connect(an);
+        var buf = new Uint8Array(an.fftSize);
+        var started = false;
+        var tick = function () {
+          if (!mic.active) return;
+          mic.raf = requestAnimationFrame(tick);
+          if (mic.paused) { started = false; return; }
+          an.getByteTimeDomainData(buf);
+          var sum = 0;
+          for (var i = 0; i < buf.length; i++) { var v = (buf[i] - 128) / 128; sum += v * v; }
+          var rms = Math.sqrt(sum / buf.length);
+          var now = Date.now();
+          if (rms > 0.022) {
+            mic.silenceStart = 0;
+            if (rms > mic.peak) mic.peak = rms;
+            if (!started && !busy) { started = true; recStart(); }
+          } else if (started) {
+            if (!mic.silenceStart) mic.silenceStart = now;
+            else if (now - mic.silenceStart > 1100) { started = false; recStop(); }
+          }
+          if (started && now - mic.startedAt > 20000) { started = false; recStop(); }
+        };
+        tick();
+        setState(SB.i18n.asst.listening || "…");
+      })
+      .catch(function () { setState(SB.i18n.asst.noPhone || ""); micUI(false); });
+  }
+  function recStart() {
+    try {
+      mic.chunks = [];
+      mic.peak = 0;
+      var mime = (MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported("audio/webm;codecs=opus")) ? "audio/webm;codecs=opus" : "audio/webm";
+      mic.rec = new MediaRecorder(mic.stream, { mimeType: mime });
+      mic.rec.ondataavailable = function (e) { if (e.data && e.data.size) mic.chunks.push(e.data); };
+      mic.rec.start();
+      mic.startedAt = Date.now();
+      setState(SB.i18n.asst.listening || "…");
+    } catch (e) { mic.rec = null; }
+  }
+  function recStop() {
+    var rec = mic.rec;
+    if (!rec || rec.state === "inactive") return;
+    rec.onstop = function () {
+      var blob = new Blob(mic.chunks, { type: (rec && rec.mimeType) || "audio/webm" });
+      mic.chunks = [];
+      mic.rec = null;
+      if (!blob.size || blob.size < 2000) return;
+      if (mic.peak < 0.05) return;                       /* steady room noise, no voice */
+      setState(SB.i18n.asst.thinking || "…");
+      sendStt(blob);
+    };
+    try { rec.stop(); } catch (e) {}
+  }
+  /* base64 JSON: the exact bytes reach the function whatever the edge does with binary bodies */
+  function sendStt(blob) {
+    var fr = new FileReader();
+    fr.onload = function () {
+      var b64 = String(fr.result || "");
+      b64 = b64.indexOf(",") > -1 ? b64.slice(b64.indexOf(",") + 1) : b64;
+      fetch(FN + "/api/voice-stt", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ audio: b64, mime: blob.type || "audio/webm", lang: STT_LANG })
+      }).then(function (r) { return r.json(); }).then(function (j) {
+        var t = (j && j.text) ? String(j.text).trim() : "";
+        setState(mic.active && !mic.paused ? (SB.i18n.asst.listening || "") : "");
+        if (t) ask(t);
+      }).catch(function () { setState(mic.active && !mic.paused ? (SB.i18n.asst.listening || "") : ""); });
+    };
+    fr.onerror = function () { setState(mic.active && !mic.paused ? (SB.i18n.asst.listening || "") : ""); };
+    fr.readAsDataURL(blob);
+  }
+  $("#asstMic") && $("#asstMic").addEventListener("click", micStart);
+  $("#orb") && $("#orb").addEventListener("click", function () { openAsst(true); micStart(); });
   $$("[data-voice='open']").forEach(function (b) {
-    b.addEventListener("click", function () { openAsst(true); startRec(); });
+    b.addEventListener("click", function () { openAsst(true); micStart(); });
+  });
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden && mic.active) micStop();
   });
 
   /* wizard */

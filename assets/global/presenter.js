@@ -30,6 +30,8 @@
   if (lang.indexOf("zh-hant") === 0 || lang === "zh-tw") lang = "zhHant";
   else if (lang.indexOf("zh") === 0) lang = "zhHans";
   else lang = lang.split("-")[0];
+  /* the voice functions use the dashed codes */
+  var fnLang = (lang === "zhHant") ? "zh-Hant" : (lang === "zhHans") ? "zh-Hans" : lang;
 
   var data = null;
   var cues = [];
@@ -127,16 +129,23 @@
       var guard = setTimeout(done, Math.max(3500, text.length * 95));
       fetch(FN + "/api/voice-tts", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ text: text, lang: lang })
+        body: JSON.stringify({ text: text, lang: fnLang })
       }).then(function (r) {
         if (!r.ok) throw new Error("tts");
-        return r.json();
-      }).then(function (j) {
-        if (!j || !j.body) throw new Error("tts");
-        var bin = atob(j.body);
-        var arr = new Uint8Array(bin.length);
-        for (var i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
-        var url = URL.createObjectURL(new Blob([arr], { type: "audio/mpeg" }));
+        var ct = (r.headers.get("content-type") || "").toLowerCase();
+        if (ct.indexOf("json") > -1) {
+          return r.json().then(function (j) {
+            if (!j || !j.body) throw new Error("tts");
+            var bin = atob(j.body);
+            var arr = new Uint8Array(bin.length);
+            for (var i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+            return new Blob([arr], { type: "audio/mpeg" });
+          });
+        }
+        return r.blob();
+      }).then(function (blob) {
+        if (!blob || blob.size < 500) throw new Error("tts");
+        var url = URL.createObjectURL(blob);
         if (audioEl) { audioEl.pause(); audioEl.src = ""; }
         audioEl = new Audio(url);
         attachAnalyser(audioEl);
@@ -245,7 +254,7 @@
     say(text.trim());
     fetch(FN + "/api/site-chat", {
       method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ messages: convo.slice(-8), lang: lang })
+      body: JSON.stringify({ messages: convo.slice(-16), lang: fnLang })
     }).then(function (r) { return r.json(); }).then(function (j) {
       var reply = (j && j.reply) || (lang === "ko" ? "공식 자료를 확인한 뒤 안내드리겠습니다." : "Let me check the official material and come back to you.");
       convo.push({ role: "assistant", content: reply });
@@ -357,14 +366,21 @@
         var blob = new Blob(mic.chunks, { type: mic.rec.mimeType || "audio/webm" });
         if (blob.size < 2000) return;
         setStatus(lang === "ko" ? "…" : "…");
-        fetch(FN + "/api/voice-stt", {
-          method: "POST", headers: { "Content-Type": "audio/webm", "X-Language": lang },
-          body: blob
-        }).then(function (r) { return r.json(); }).then(function (j) {
-          var t = (j && j.text || "").trim();
-          setStatus("");
-          if (t) ask(t);
-        }).catch(function () { setStatus(""); });
+        var fr = new FileReader();
+        fr.onload = function () {
+          var b64 = String(fr.result || "");
+          b64 = b64.indexOf(",") > -1 ? b64.slice(b64.indexOf(",") + 1) : b64;
+          fetch(FN + "/api/voice-stt", {
+            method: "POST", headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ audio: b64, mime: blob.type || "audio/webm", lang: lang.slice(0, 2) })
+          }).then(function (r) { return r.json(); }).then(function (j) {
+            var t = (j && j.text || "").trim();
+            setStatus("");
+            if (t) ask(t);
+          }).catch(function () { setStatus(""); });
+        };
+        fr.onerror = function () { setStatus(""); };
+        fr.readAsDataURL(blob);
         mic.chunks = [];
       };
       mic.rec.stop();
