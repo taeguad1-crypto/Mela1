@@ -2,7 +2,7 @@
  "site": "https://taeguad1-crypto.github.io/Mela1/",
  "referrer": "1611466936",
  "timezone": "Asia/Seoul",
- "generated": "2026-12-08T16:20:42+09:00",
+ "generated": "2026-12-08T18:09:50+09:00",
  "slots": [
   "09",
   "12",
@@ -303,7 +303,7 @@
      "language": "ko",
      "title": "EcoSense · 농축 홈클리닝",
      "text": "아침 9시 · 하루를 여는 제품\n\nEcoSense — 농축 홈클리닝\n농축 세정제 한 병이 스프레이 12병 분량. 식물유래·생분해 성분으로 부엌과 욕실을 가볍게 닦습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -333,9 +333,9 @@
      "language": "ko",
      "title": "Peak Performance Pack · 6가지 데일리 서플리먼트",
      "text": "아침 9시 · 하루를 여는 제품\n\nPeak Performance Pack — 6가지 데일리 서플리먼트\n아침 식사 옆에 한 팩. 자유라디칼과 균형 잡힌 영양을 겨냥한 데일리 루틴입니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "09",
@@ -343,9 +343,9 @@
      "language": "ko",
      "title": "GC Control · 저당 단백질 셰이크",
      "text": "아침 9시 · 하루를 여는 제품\n\nGC Control — 저당 단백질 셰이크\n오후 3시의 간식 대신 한 잔. 56일 임상 시험에서 에너지·피로·식욕 항목의 개선이 보고되었습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "12",
@@ -363,7 +363,7 @@
      "language": "ko",
      "title": "EcoSense · 농축 홈클리닝",
      "text": "낮 12시 · 집안일 사이의 한 컷\n\nEcoSense — 농축 홈클리닝\n농축 세정제 한 병이 스프레이 12병 분량. 식물유래·생분해 성분으로 부엌과 욕실을 가볍게 닦습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -393,9 +393,9 @@
      "language": "ko",
      "title": "Peak Performance Pack · 6가지 데일리 서플리먼트",
      "text": "낮 12시 · 집안일 사이의 한 컷\n\nPeak Performance Pack — 6가지 데일리 서플리먼트\n아침 식사 옆에 한 팩. 자유라디칼과 균형 잡힌 영양을 겨냥한 데일리 루틴입니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "12",
@@ -403,9 +403,9 @@
      "language": "ko",
      "title": "GC Control · 저당 단백질 셰이크",
      "text": "낮 12시 · 집안일 사이의 한 컷\n\nGC Control — 저당 단백질 셰이크\n오후 3시의 간식 대신 한 잔. 56일 임상 시험에서 에너지·피로·식욕 항목의 개선이 보고되었습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "15",
@@ -423,7 +423,7 @@
      "language": "ko",
      "title": "EcoSense · 농축 홈클리닝",
      "text": "오후 3시 · 오후의 리셋\n\nEcoSense — 농축 홈클리닝\n농축 세정제 한 병이 스프레이 12병 분량. 식물유래·생분해 성분으로 부엌과 욕실을 가볍게 닦습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -453,9 +453,9 @@
      "language": "ko",
      "title": "Peak Performance Pack · 6가지 데일리 서플리먼트",
      "text": "오후 3시 · 오후의 리셋\n\nPeak Performance Pack — 6가지 데일리 서플리먼트\n아침 식사 옆에 한 팩. 자유라디칼과 균형 잡힌 영양을 겨냥한 데일리 루틴입니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "15",
@@ -463,9 +463,9 @@
      "language": "ko",
      "title": "GC Control · 저당 단백질 셰이크",
      "text": "오후 3시 · 오후의 리셋\n\nGC Control — 저당 단백질 셰이크\n오후 3시의 간식 대신 한 잔. 56일 임상 시험에서 에너지·피로·식욕 항목의 개선이 보고되었습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "18",
@@ -483,7 +483,7 @@
      "language": "ko",
      "title": "EcoSense · 농축 홈클리닝",
      "text": "저녁 6시 · 돌아온 집의 냄새\n\nEcoSense — 농축 홈클리닝\n농축 세정제 한 병이 스프레이 12병 분량. 식물유래·생분해 성분으로 부엌과 욕실을 가볍게 닦습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -513,9 +513,9 @@
      "language": "ko",
      "title": "Peak Performance Pack · 6가지 데일리 서플리먼트",
      "text": "저녁 6시 · 돌아온 집의 냄새\n\nPeak Performance Pack — 6가지 데일리 서플리먼트\n아침 식사 옆에 한 팩. 자유라디칼과 균형 잡힌 영양을 겨냥한 데일리 루틴입니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "18",
@@ -523,9 +523,9 @@
      "language": "ko",
      "title": "GC Control · 저당 단백질 셰이크",
      "text": "저녁 6시 · 돌아온 집의 냄새\n\nGC Control — 저당 단백질 셰이크\n오후 3시의 간식 대신 한 잔. 56일 임상 시험에서 에너지·피로·식욕 항목의 개선이 보고되었습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "21",
@@ -543,7 +543,7 @@
      "language": "ko",
      "title": "EcoSense · 농축 홈클리닝",
      "text": "밤 9시 · 자기 전의 루틴\n\nEcoSense — 농축 홈클리닝\n농축 세정제 한 병이 스프레이 12병 분량. 식물유래·생분해 성분으로 부엌과 욕실을 가볍게 닦습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -573,9 +573,9 @@
      "language": "ko",
      "title": "Peak Performance Pack · 6가지 데일리 서플리먼트",
      "text": "밤 9시 · 자기 전의 루틴\n\nPeak Performance Pack — 6가지 데일리 서플리먼트\n아침 식사 옆에 한 팩. 자유라디칼과 균형 잡힌 영양을 겨냥한 데일리 루틴입니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "21",
@@ -583,9 +583,9 @@
      "language": "ko",
      "title": "GC Control · 저당 단백질 셰이크",
      "text": "밤 9시 · 자기 전의 루틴\n\nGC Control — 저당 단백질 셰이크\n오후 3시의 간식 대신 한 잔. 56일 임상 시험에서 에너지·피로·식욕 항목의 개선이 보고되었습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     }
    ]
   },
@@ -609,7 +609,7 @@
      "language": "en",
      "title": "EcoSense · Concentrated home care",
      "text": "9 AM · the product that opens the day\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/en/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -639,9 +639,9 @@
      "language": "en",
      "title": "Peak Performance Pack · Six daily supplements",
      "text": "9 AM · the product that opens the day\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/en/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "09",
@@ -649,9 +649,9 @@
      "language": "en",
      "title": "GC Control · Low-sugar protein shake",
      "text": "9 AM · the product that opens the day\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/en/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "12",
@@ -669,7 +669,7 @@
      "language": "en",
      "title": "EcoSense · Concentrated home care",
      "text": "Noon · one frame between chores\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/en/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -699,9 +699,9 @@
      "language": "en",
      "title": "Peak Performance Pack · Six daily supplements",
      "text": "Noon · one frame between chores\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/en/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "12",
@@ -709,9 +709,9 @@
      "language": "en",
      "title": "GC Control · Low-sugar protein shake",
      "text": "Noon · one frame between chores\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/en/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "15",
@@ -729,7 +729,7 @@
      "language": "en",
      "title": "EcoSense · Concentrated home care",
      "text": "3 PM · the afternoon reset\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/en/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -759,9 +759,9 @@
      "language": "en",
      "title": "Peak Performance Pack · Six daily supplements",
      "text": "3 PM · the afternoon reset\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/en/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "15",
@@ -769,9 +769,9 @@
      "language": "en",
      "title": "GC Control · Low-sugar protein shake",
      "text": "3 PM · the afternoon reset\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/en/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "18",
@@ -789,7 +789,7 @@
      "language": "en",
      "title": "EcoSense · Concentrated home care",
      "text": "6 PM · the smell of home again\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/en/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -819,9 +819,9 @@
      "language": "en",
      "title": "Peak Performance Pack · Six daily supplements",
      "text": "6 PM · the smell of home again\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/en/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "18",
@@ -829,9 +829,9 @@
      "language": "en",
      "title": "GC Control · Low-sugar protein shake",
      "text": "6 PM · the smell of home again\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/en/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "21",
@@ -849,7 +849,7 @@
      "language": "en",
      "title": "EcoSense · Concentrated home care",
      "text": "9 PM · the routine before sleep\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/en/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -879,9 +879,9 @@
      "language": "en",
      "title": "Peak Performance Pack · Six daily supplements",
      "text": "9 PM · the routine before sleep\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/en/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "21",
@@ -889,9 +889,9 @@
      "language": "en",
      "title": "GC Control · Low-sugar protein shake",
      "text": "9 PM · the routine before sleep\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/en/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     }
    ]
   },
@@ -915,7 +915,7 @@
      "language": "ja",
      "title": "EcoSense · 濃縮ホームクリーニング",
      "text": "朝9時・一日を始める製品\n\nEcoSense — 濃縮ホームクリーニング\n濃縮洗浄剤1本でスプレー12本分です。植物由来・生分解性成分でキッチンとバスルームを軽く拭き取れます。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -945,9 +945,9 @@
      "language": "ja",
      "title": "Peak Performance Pack · 6種類のデイリーサプリメント",
      "text": "朝9時・一日を始める製品\n\nPeak Performance Pack — 6種類のデイリーサプリメント\n朝食の横に1パック。フリーラジカルとバランスの取れた栄養を狙ったデイリールーティンです。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "09",
@@ -955,9 +955,9 @@
      "language": "ja",
      "title": "GC Control · 低糖質プロテインシェイク",
      "text": "朝9時・一日を始める製品\n\nGC Control — 低糖質プロテインシェイク\n午後3時のおやつ代わりに1杯。56日間の臨床試験で、エネルギー・疲労・食欲の項目が改善されたと報告されています。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "12",
@@ -975,7 +975,7 @@
      "language": "ja",
      "title": "EcoSense · 濃縮ホームクリーニング",
      "text": "昼12時・家事の合間のひとコマ\n\nEcoSense — 濃縮ホームクリーニング\n濃縮洗浄剤1本でスプレー12本分です。植物由来・生分解性成分でキッチンとバスルームを軽く拭き取れます。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1005,9 +1005,9 @@
      "language": "ja",
      "title": "Peak Performance Pack · 6種類のデイリーサプリメント",
      "text": "昼12時・家事の合間のひとコマ\n\nPeak Performance Pack — 6種類のデイリーサプリメント\n朝食の横に1パック。フリーラジカルとバランスの取れた栄養を狙ったデイリールーティンです。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "12",
@@ -1015,9 +1015,9 @@
      "language": "ja",
      "title": "GC Control · 低糖質プロテインシェイク",
      "text": "昼12時・家事の合間のひとコマ\n\nGC Control — 低糖質プロテインシェイク\n午後3時のおやつ代わりに1杯。56日間の臨床試験で、エネルギー・疲労・食欲の項目が改善されたと報告されています。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "15",
@@ -1035,7 +1035,7 @@
      "language": "ja",
      "title": "EcoSense · 濃縮ホームクリーニング",
      "text": "午後3時・午後のリセット\n\nEcoSense — 濃縮ホームクリーニング\n濃縮洗浄剤1本でスプレー12本分です。植物由来・生分解性成分でキッチンとバスルームを軽く拭き取れます。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1065,9 +1065,9 @@
      "language": "ja",
      "title": "Peak Performance Pack · 6種類のデイリーサプリメント",
      "text": "午後3時・午後のリセット\n\nPeak Performance Pack — 6種類のデイリーサプリメント\n朝食の横に1パック。フリーラジカルとバランスの取れた栄養を狙ったデイリールーティンです。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "15",
@@ -1075,9 +1075,9 @@
      "language": "ja",
      "title": "GC Control · 低糖質プロテインシェイク",
      "text": "午後3時・午後のリセット\n\nGC Control — 低糖質プロテインシェイク\n午後3時のおやつ代わりに1杯。56日間の臨床試験で、エネルギー・疲労・食欲の項目が改善されたと報告されています。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "18",
@@ -1095,7 +1095,7 @@
      "language": "ja",
      "title": "EcoSense · 濃縮ホームクリーニング",
      "text": "夕方6時・帰宅した家の香り\n\nEcoSense — 濃縮ホームクリーニング\n濃縮洗浄剤1本でスプレー12本分です。植物由来・生分解性成分でキッチンとバスルームを軽く拭き取れます。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1125,9 +1125,9 @@
      "language": "ja",
      "title": "Peak Performance Pack · 6種類のデイリーサプリメント",
      "text": "夕方6時・帰宅した家の香り\n\nPeak Performance Pack — 6種類のデイリーサプリメント\n朝食の横に1パック。フリーラジカルとバランスの取れた栄養を狙ったデイリールーティンです。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "18",
@@ -1135,9 +1135,9 @@
      "language": "ja",
      "title": "GC Control · 低糖質プロテインシェイク",
      "text": "夕方6時・帰宅した家の香り\n\nGC Control — 低糖質プロテインシェイク\n午後3時のおやつ代わりに1杯。56日間の臨床試験で、エネルギー・疲労・食欲の項目が改善されたと報告されています。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "21",
@@ -1155,7 +1155,7 @@
      "language": "ja",
      "title": "EcoSense · 濃縮ホームクリーニング",
      "text": "夜9時・就寝前のルーティン\n\nEcoSense — 濃縮ホームクリーニング\n濃縮洗浄剤1本でスプレー12本分です。植物由来・生分解性成分でキッチンとバスルームを軽く拭き取れます。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1185,9 +1185,9 @@
      "language": "ja",
      "title": "Peak Performance Pack · 6種類のデイリーサプリメント",
      "text": "夜9時・就寝前のルーティン\n\nPeak Performance Pack — 6種類のデイリーサプリメント\n朝食の横に1パック。フリーラジカルとバランスの取れた栄養を狙ったデイリールーティンです。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "21",
@@ -1195,9 +1195,9 @@
      "language": "ja",
      "title": "GC Control · 低糖質プロテインシェイク",
      "text": "夜9時・就寝前のルーティン\n\nGC Control — 低糖質プロテインシェイク\n午後3時のおやつ代わりに1杯。56日間の臨床試験で、エネルギー・疲労・食欲の項目が改善されたと報告されています。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     }
    ]
   },
@@ -1221,7 +1221,7 @@
      "language": "zhHant",
      "title": "EcoSense · 濃縮家居清潔",
      "text": "早上 9 點 · 開啟一天的產品\n\nEcoSense — 濃縮家居清潔\n一瓶濃縮清潔劑可稀釋成 12 瓶噴霧裝用量。採用植物萃取、可生物分解成分，輕鬆淨化廚房與浴室。\n\n請在留言或個人檔案連結查看國家與語言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1251,9 +1251,9 @@
      "language": "zhHant",
      "title": "Peak Performance Pack · 六大每日營養補給",
      "text": "早上 9 點 · 開啟一天的產品\n\nPeak Performance Pack — 六大每日營養補給\n早餐旁放一包。針對自由基防護與均衡營養設計的每日習慣。\n\n請在留言或個人檔案連結查看國家與語言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "09",
@@ -1261,9 +1261,9 @@
      "language": "zhHant",
      "title": "GC Control · 低糖蛋白奶昔",
      "text": "早上 9 點 · 開啟一天的產品\n\nGC Control — 低糖蛋白奶昔\n以一杯取代下午三點的點心。56天臨床試驗報告能量、疲勞、食慾等項目均有改善。\n\n請在留言或個人檔案連結查看國家與語言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "12",
@@ -1281,7 +1281,7 @@
      "language": "zhHant",
      "title": "EcoSense · 濃縮家居清潔",
      "text": "中午 12 點 · 家務間隙的一幕\n\nEcoSense — 濃縮家居清潔\n一瓶濃縮清潔劑可稀釋成 12 瓶噴霧裝用量。採用植物萃取、可生物分解成分，輕鬆淨化廚房與浴室。\n\n請在留言或個人檔案連結查看國家與語言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1311,9 +1311,9 @@
      "language": "zhHant",
      "title": "Peak Performance Pack · 六大每日營養補給",
      "text": "中午 12 點 · 家務間隙的一幕\n\nPeak Performance Pack — 六大每日營養補給\n早餐旁放一包。針對自由基防護與均衡營養設計的每日習慣。\n\n請在留言或個人檔案連結查看國家與語言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "12",
@@ -1321,9 +1321,9 @@
      "language": "zhHant",
      "title": "GC Control · 低糖蛋白奶昔",
      "text": "中午 12 點 · 家務間隙的一幕\n\nGC Control — 低糖蛋白奶昔\n以一杯取代下午三點的點心。56天臨床試驗報告能量、疲勞、食慾等項目均有改善。\n\n請在留言或個人檔案連結查看國家與語言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "15",
@@ -1341,7 +1341,7 @@
      "language": "zhHant",
      "title": "EcoSense · 濃縮家居清潔",
      "text": "下午 3 點 · 午後重置\n\nEcoSense — 濃縮家居清潔\n一瓶濃縮清潔劑可稀釋成 12 瓶噴霧裝用量。採用植物萃取、可生物分解成分，輕鬆淨化廚房與浴室。\n\n請在留言或個人檔案連結查看國家與語言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1371,9 +1371,9 @@
      "language": "zhHant",
      "title": "Peak Performance Pack · 六大每日營養補給",
      "text": "下午 3 點 · 午後重置\n\nPeak Performance Pack — 六大每日營養補給\n早餐旁放一包。針對自由基防護與均衡營養設計的每日習慣。\n\n請在留言或個人檔案連結查看國家與語言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "15",
@@ -1381,9 +1381,9 @@
      "language": "zhHant",
      "title": "GC Control · 低糖蛋白奶昔",
      "text": "下午 3 點 · 午後重置\n\nGC Control — 低糖蛋白奶昔\n以一杯取代下午三點的點心。56天臨床試驗報告能量、疲勞、食慾等項目均有改善。\n\n請在留言或個人檔案連結查看國家與語言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "18",
@@ -1401,7 +1401,7 @@
      "language": "zhHant",
      "title": "EcoSense · 濃縮家居清潔",
      "text": "晚上 6 點 · 回家的味道\n\nEcoSense — 濃縮家居清潔\n一瓶濃縮清潔劑可稀釋成 12 瓶噴霧裝用量。採用植物萃取、可生物分解成分，輕鬆淨化廚房與浴室。\n\n請在留言或個人檔案連結查看國家與語言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1431,9 +1431,9 @@
      "language": "zhHant",
      "title": "Peak Performance Pack · 六大每日營養補給",
      "text": "晚上 6 點 · 回家的味道\n\nPeak Performance Pack — 六大每日營養補給\n早餐旁放一包。針對自由基防護與均衡營養設計的每日習慣。\n\n請在留言或個人檔案連結查看國家與語言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "18",
@@ -1441,9 +1441,9 @@
      "language": "zhHant",
      "title": "GC Control · 低糖蛋白奶昔",
      "text": "晚上 6 點 · 回家的味道\n\nGC Control — 低糖蛋白奶昔\n以一杯取代下午三點的點心。56天臨床試驗報告能量、疲勞、食慾等項目均有改善。\n\n請在留言或個人檔案連結查看國家與語言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "21",
@@ -1461,7 +1461,7 @@
      "language": "zhHant",
      "title": "EcoSense · 濃縮家居清潔",
      "text": "晚上 9 點 · 睡前例行程序\n\nEcoSense — 濃縮家居清潔\n一瓶濃縮清潔劑可稀釋成 12 瓶噴霧裝用量。採用植物萃取、可生物分解成分，輕鬆淨化廚房與浴室。\n\n請在留言或個人檔案連結查看國家與語言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1491,9 +1491,9 @@
      "language": "zhHant",
      "title": "Peak Performance Pack · 六大每日營養補給",
      "text": "晚上 9 點 · 睡前例行程序\n\nPeak Performance Pack — 六大每日營養補給\n早餐旁放一包。針對自由基防護與均衡營養設計的每日習慣。\n\n請在留言或個人檔案連結查看國家與語言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "21",
@@ -1501,9 +1501,9 @@
      "language": "zhHant",
      "title": "GC Control · 低糖蛋白奶昔",
      "text": "晚上 9 點 · 睡前例行程序\n\nGC Control — 低糖蛋白奶昔\n以一杯取代下午三點的點心。56天臨床試驗報告能量、疲勞、食慾等項目均有改善。\n\n請在留言或個人檔案連結查看國家與語言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     }
    ]
   },
@@ -1527,7 +1527,7 @@
      "language": "zhHans",
      "title": "EcoSense · 浓缩家居清洁",
      "text": "上午 9 点 · 开启一天的产品\n\nEcoSense — 浓缩家居清洁\n一瓶浓缩清洁剂相当于12瓶喷雾用量。采用植物源、可生物降解成分，轻松清洁厨房和浴室。\n\n请在评论或个人资料链接中查看国家和语言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1557,9 +1557,9 @@
      "language": "zhHans",
      "title": "Peak Performance Pack · 6种每日营养补充剂",
      "text": "上午 9 点 · 开启一天的产品\n\nPeak Performance Pack — 6种每日营养补充剂\n早餐时一包。针对自由基与均衡营养的每日常规。\n\n请在评论或个人资料链接中查看国家和语言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "09",
@@ -1567,9 +1567,9 @@
      "language": "zhHans",
      "title": "GC Control · 低糖蛋白奶昔",
      "text": "上午 9 点 · 开启一天的产品\n\nGC Control — 低糖蛋白奶昔\n用一杯代替下午3点的加餐。56天临床试验报告显示精力、疲劳感、食欲等指标均有改善。\n\n请在评论或个人资料链接中查看国家和语言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "12",
@@ -1587,7 +1587,7 @@
      "language": "zhHans",
      "title": "EcoSense · 浓缩家居清洁",
      "text": "中午 12 点 · 家务间的瞬间\n\nEcoSense — 浓缩家居清洁\n一瓶浓缩清洁剂相当于12瓶喷雾用量。采用植物源、可生物降解成分，轻松清洁厨房和浴室。\n\n请在评论或个人资料链接中查看国家和语言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1617,9 +1617,9 @@
      "language": "zhHans",
      "title": "Peak Performance Pack · 6种每日营养补充剂",
      "text": "中午 12 点 · 家务间的瞬间\n\nPeak Performance Pack — 6种每日营养补充剂\n早餐时一包。针对自由基与均衡营养的每日常规。\n\n请在评论或个人资料链接中查看国家和语言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "12",
@@ -1627,9 +1627,9 @@
      "language": "zhHans",
      "title": "GC Control · 低糖蛋白奶昔",
      "text": "中午 12 点 · 家务间的瞬间\n\nGC Control — 低糖蛋白奶昔\n用一杯代替下午3点的加餐。56天临床试验报告显示精力、疲劳感、食欲等指标均有改善。\n\n请在评论或个人资料链接中查看国家和语言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "15",
@@ -1647,7 +1647,7 @@
      "language": "zhHans",
      "title": "EcoSense · 浓缩家居清洁",
      "text": "下午 3 点 · 下午的重置\n\nEcoSense — 浓缩家居清洁\n一瓶浓缩清洁剂相当于12瓶喷雾用量。采用植物源、可生物降解成分，轻松清洁厨房和浴室。\n\n请在评论或个人资料链接中查看国家和语言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1677,9 +1677,9 @@
      "language": "zhHans",
      "title": "Peak Performance Pack · 6种每日营养补充剂",
      "text": "下午 3 点 · 下午的重置\n\nPeak Performance Pack — 6种每日营养补充剂\n早餐时一包。针对自由基与均衡营养的每日常规。\n\n请在评论或个人资料链接中查看国家和语言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "15",
@@ -1687,9 +1687,9 @@
      "language": "zhHans",
      "title": "GC Control · 低糖蛋白奶昔",
      "text": "下午 3 点 · 下午的重置\n\nGC Control — 低糖蛋白奶昔\n用一杯代替下午3点的加餐。56天临床试验报告显示精力、疲劳感、食欲等指标均有改善。\n\n请在评论或个人资料链接中查看国家和语言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "18",
@@ -1707,7 +1707,7 @@
      "language": "zhHans",
      "title": "EcoSense · 浓缩家居清洁",
      "text": "晚上 6 点 · 回家的味道\n\nEcoSense — 浓缩家居清洁\n一瓶浓缩清洁剂相当于12瓶喷雾用量。采用植物源、可生物降解成分，轻松清洁厨房和浴室。\n\n请在评论或个人资料链接中查看国家和语言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1737,9 +1737,9 @@
      "language": "zhHans",
      "title": "Peak Performance Pack · 6种每日营养补充剂",
      "text": "晚上 6 点 · 回家的味道\n\nPeak Performance Pack — 6种每日营养补充剂\n早餐时一包。针对自由基与均衡营养的每日常规。\n\n请在评论或个人资料链接中查看国家和语言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "18",
@@ -1747,9 +1747,9 @@
      "language": "zhHans",
      "title": "GC Control · 低糖蛋白奶昔",
      "text": "晚上 6 点 · 回家的味道\n\nGC Control — 低糖蛋白奶昔\n用一杯代替下午3点的加餐。56天临床试验报告显示精力、疲劳感、食欲等指标均有改善。\n\n请在评论或个人资料链接中查看国家和语言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "21",
@@ -1767,7 +1767,7 @@
      "language": "zhHans",
      "title": "EcoSense · 浓缩家居清洁",
      "text": "晚上 9 点 · 睡前的例行\n\nEcoSense — 浓缩家居清洁\n一瓶浓缩清洁剂相当于12瓶喷雾用量。采用植物源、可生物降解成分，轻松清洁厨房和浴室。\n\n请在评论或个人资料链接中查看国家和语言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1797,9 +1797,9 @@
      "language": "zhHans",
      "title": "Peak Performance Pack · 6种每日营养补充剂",
      "text": "晚上 9 点 · 睡前的例行\n\nPeak Performance Pack — 6种每日营养补充剂\n早餐时一包。针对自由基与均衡营养的每日常规。\n\n请在评论或个人资料链接中查看国家和语言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "21",
@@ -1807,9 +1807,9 @@
      "language": "zhHans",
      "title": "GC Control · 低糖蛋白奶昔",
      "text": "晚上 9 点 · 睡前的例行\n\nGC Control — 低糖蛋白奶昔\n用一杯代替下午3点的加餐。56天临床试验报告显示精力、疲劳感、食欲等指标均有改善。\n\n请在评论或个人资料链接中查看国家和语言。",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     }
    ]
   },
@@ -1833,7 +1833,7 @@
      "language": "es",
      "title": "EcoSense · Limpieza del hogar concentrada",
      "text": "9 a.m. · Producto que abre el día\n\nEcoSense — Limpieza del hogar concentrada\nUna botella de limpiador concentrado equivale a 12 botellas de spray. Con ingredientes de origen vegetal y biodegradables, limpia suavemente la cocina y el baño.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/es/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1863,9 +1863,9 @@
      "language": "es",
      "title": "Peak Performance Pack · Seis suplementos diarios",
      "text": "9 a.m. · Producto que abre el día\n\nPeak Performance Pack — Seis suplementos diarios\nUn paquete junto al desayuno. Es una rutina diaria enfocada en los radicales libres y una nutrición equilibrada.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/es/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "09",
@@ -1873,9 +1873,9 @@
      "language": "es",
      "title": "GC Control · Batido de proteína bajo en azúcar",
      "text": "9 a.m. · Producto que abre el día\n\nGC Control — Batido de proteína bajo en azúcar\nUna taza en lugar del tentempié de las 3 p.m. En un estudio clínico de 56 días se observó una mejora en energía, fatiga y apetito.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/es/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "12",
@@ -1893,7 +1893,7 @@
      "language": "es",
      "title": "EcoSense · Limpieza del hogar concentrada",
      "text": "12 p.m. · Un momento entre las tareas del hogar\n\nEcoSense — Limpieza del hogar concentrada\nUna botella de limpiador concentrado equivale a 12 botellas de spray. Con ingredientes de origen vegetal y biodegradables, limpia suavemente la cocina y el baño.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/es/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1923,9 +1923,9 @@
      "language": "es",
      "title": "Peak Performance Pack · Seis suplementos diarios",
      "text": "12 p.m. · Un momento entre las tareas del hogar\n\nPeak Performance Pack — Seis suplementos diarios\nUn paquete junto al desayuno. Es una rutina diaria enfocada en los radicales libres y una nutrición equilibrada.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/es/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "12",
@@ -1933,9 +1933,9 @@
      "language": "es",
      "title": "GC Control · Batido de proteína bajo en azúcar",
      "text": "12 p.m. · Un momento entre las tareas del hogar\n\nGC Control — Batido de proteína bajo en azúcar\nUna taza en lugar del tentempié de las 3 p.m. En un estudio clínico de 56 días se observó una mejora en energía, fatiga y apetito.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/es/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "15",
@@ -1953,7 +1953,7 @@
      "language": "es",
      "title": "EcoSense · Limpieza del hogar concentrada",
      "text": "3 p.m. · Reinicio de la tarde\n\nEcoSense — Limpieza del hogar concentrada\nUna botella de limpiador concentrado equivale a 12 botellas de spray. Con ingredientes de origen vegetal y biodegradables, limpia suavemente la cocina y el baño.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/es/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -1983,9 +1983,9 @@
      "language": "es",
      "title": "Peak Performance Pack · Seis suplementos diarios",
      "text": "3 p.m. · Reinicio de la tarde\n\nPeak Performance Pack — Seis suplementos diarios\nUn paquete junto al desayuno. Es una rutina diaria enfocada en los radicales libres y una nutrición equilibrada.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/es/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "15",
@@ -1993,9 +1993,9 @@
      "language": "es",
      "title": "GC Control · Batido de proteína bajo en azúcar",
      "text": "3 p.m. · Reinicio de la tarde\n\nGC Control — Batido de proteína bajo en azúcar\nUna taza en lugar del tentempié de las 3 p.m. En un estudio clínico de 56 días se observó una mejora en energía, fatiga y apetito.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/es/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "18",
@@ -2013,7 +2013,7 @@
      "language": "es",
      "title": "EcoSense · Limpieza del hogar concentrada",
      "text": "6 p.m. · El aroma del hogar al volver\n\nEcoSense — Limpieza del hogar concentrada\nUna botella de limpiador concentrado equivale a 12 botellas de spray. Con ingredientes de origen vegetal y biodegradables, limpia suavemente la cocina y el baño.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/es/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2043,9 +2043,9 @@
      "language": "es",
      "title": "Peak Performance Pack · Seis suplementos diarios",
      "text": "6 p.m. · El aroma del hogar al volver\n\nPeak Performance Pack — Seis suplementos diarios\nUn paquete junto al desayuno. Es una rutina diaria enfocada en los radicales libres y una nutrición equilibrada.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/es/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "18",
@@ -2053,9 +2053,9 @@
      "language": "es",
      "title": "GC Control · Batido de proteína bajo en azúcar",
      "text": "6 p.m. · El aroma del hogar al volver\n\nGC Control — Batido de proteína bajo en azúcar\nUna taza en lugar del tentempié de las 3 p.m. En un estudio clínico de 56 días se observó una mejora en energía, fatiga y apetito.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/es/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "21",
@@ -2073,7 +2073,7 @@
      "language": "es",
      "title": "EcoSense · Limpieza del hogar concentrada",
      "text": "9 p.m. · Rutina antes de dormir\n\nEcoSense — Limpieza del hogar concentrada\nUna botella de limpiador concentrado equivale a 12 botellas de spray. Con ingredientes de origen vegetal y biodegradables, limpia suavemente la cocina y el baño.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/es/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2103,9 +2103,9 @@
      "language": "es",
      "title": "Peak Performance Pack · Seis suplementos diarios",
      "text": "9 p.m. · Rutina antes de dormir\n\nPeak Performance Pack — Seis suplementos diarios\nUn paquete junto al desayuno. Es una rutina diaria enfocada en los radicales libres y una nutrición equilibrada.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/es/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "21",
@@ -2113,9 +2113,9 @@
      "language": "es",
      "title": "GC Control · Batido de proteína bajo en azúcar",
      "text": "9 p.m. · Rutina antes de dormir\n\nGC Control — Batido de proteína bajo en azúcar\nUna taza en lugar del tentempié de las 3 p.m. En un estudio clínico de 56 días se observó una mejora en energía, fatiga y apetito.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/es/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     }
    ]
   },
@@ -2139,7 +2139,7 @@
      "language": "de",
      "title": "EcoSense · Konzentrationsreiniger für den Haushalt",
      "text": "9 AM · the product that opens the day\n\nEcoSense — Konzentrationsreiniger für den Haushalt\nEine Flasche des konzentrierten Reinigers entspricht 12 Sprühflaschen. Pflanzliche, biologisch abbaubare Inhaltsstoffe ermöglichen eine leichte Reinigung von Küche und Bad.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/de/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2169,9 +2169,9 @@
      "language": "de",
      "title": "Peak Performance Pack · 6 tägliche Nahrungsergänzungsmittel",
      "text": "9 AM · the product that opens the day\n\nPeak Performance Pack — 6 tägliche Nahrungsergänzungsmittel\nEin Päckchen neben dem Frühstück. Eine tägliche Routine, die freie Radikale und ausgewogene Ernährung gezielt anspricht.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/de/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "09",
@@ -2179,9 +2179,9 @@
      "language": "de",
      "title": "GC Control · Proteinshake mit niedrigem Zuckergehalt",
      "text": "9 AM · the product that opens the day\n\nGC Control — Proteinshake mit niedrigem Zuckergehalt\nEin Glas anstelle des Nachmittags‑Snacks um 15 Uhr. In einer 56‑tägigen klinischen Studie wurden Verbesserungen bei Energie, Müdigkeit und Appetit festgestellt.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/de/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "12",
@@ -2199,7 +2199,7 @@
      "language": "de",
      "title": "EcoSense · Konzentrationsreiniger für den Haushalt",
      "text": "Noon · one frame between chores\n\nEcoSense — Konzentrationsreiniger für den Haushalt\nEine Flasche des konzentrierten Reinigers entspricht 12 Sprühflaschen. Pflanzliche, biologisch abbaubare Inhaltsstoffe ermöglichen eine leichte Reinigung von Küche und Bad.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/de/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2229,9 +2229,9 @@
      "language": "de",
      "title": "Peak Performance Pack · 6 tägliche Nahrungsergänzungsmittel",
      "text": "Noon · one frame between chores\n\nPeak Performance Pack — 6 tägliche Nahrungsergänzungsmittel\nEin Päckchen neben dem Frühstück. Eine tägliche Routine, die freie Radikale und ausgewogene Ernährung gezielt anspricht.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/de/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "12",
@@ -2239,9 +2239,9 @@
      "language": "de",
      "title": "GC Control · Proteinshake mit niedrigem Zuckergehalt",
      "text": "Noon · one frame between chores\n\nGC Control — Proteinshake mit niedrigem Zuckergehalt\nEin Glas anstelle des Nachmittags‑Snacks um 15 Uhr. In einer 56‑tägigen klinischen Studie wurden Verbesserungen bei Energie, Müdigkeit und Appetit festgestellt.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/de/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "15",
@@ -2259,7 +2259,7 @@
      "language": "de",
      "title": "EcoSense · Konzentrationsreiniger für den Haushalt",
      "text": "3 PM · the afternoon reset\n\nEcoSense — Konzentrationsreiniger für den Haushalt\nEine Flasche des konzentrierten Reinigers entspricht 12 Sprühflaschen. Pflanzliche, biologisch abbaubare Inhaltsstoffe ermöglichen eine leichte Reinigung von Küche und Bad.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/de/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2289,9 +2289,9 @@
      "language": "de",
      "title": "Peak Performance Pack · 6 tägliche Nahrungsergänzungsmittel",
      "text": "3 PM · the afternoon reset\n\nPeak Performance Pack — 6 tägliche Nahrungsergänzungsmittel\nEin Päckchen neben dem Frühstück. Eine tägliche Routine, die freie Radikale und ausgewogene Ernährung gezielt anspricht.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/de/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "15",
@@ -2299,9 +2299,9 @@
      "language": "de",
      "title": "GC Control · Proteinshake mit niedrigem Zuckergehalt",
      "text": "3 PM · the afternoon reset\n\nGC Control — Proteinshake mit niedrigem Zuckergehalt\nEin Glas anstelle des Nachmittags‑Snacks um 15 Uhr. In einer 56‑tägigen klinischen Studie wurden Verbesserungen bei Energie, Müdigkeit und Appetit festgestellt.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/de/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "18",
@@ -2319,7 +2319,7 @@
      "language": "de",
      "title": "EcoSense · Konzentrationsreiniger für den Haushalt",
      "text": "6 PM · the smell of home again\n\nEcoSense — Konzentrationsreiniger für den Haushalt\nEine Flasche des konzentrierten Reinigers entspricht 12 Sprühflaschen. Pflanzliche, biologisch abbaubare Inhaltsstoffe ermöglichen eine leichte Reinigung von Küche und Bad.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/de/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2349,9 +2349,9 @@
      "language": "de",
      "title": "Peak Performance Pack · 6 tägliche Nahrungsergänzungsmittel",
      "text": "6 PM · the smell of home again\n\nPeak Performance Pack — 6 tägliche Nahrungsergänzungsmittel\nEin Päckchen neben dem Frühstück. Eine tägliche Routine, die freie Radikale und ausgewogene Ernährung gezielt anspricht.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/de/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "18",
@@ -2359,9 +2359,9 @@
      "language": "de",
      "title": "GC Control · Proteinshake mit niedrigem Zuckergehalt",
      "text": "6 PM · the smell of home again\n\nGC Control — Proteinshake mit niedrigem Zuckergehalt\nEin Glas anstelle des Nachmittags‑Snacks um 15 Uhr. In einer 56‑tägigen klinischen Studie wurden Verbesserungen bei Energie, Müdigkeit und Appetit festgestellt.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/de/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "21",
@@ -2379,7 +2379,7 @@
      "language": "de",
      "title": "EcoSense · Konzentrationsreiniger für den Haushalt",
      "text": "9 PM · the routine before sleep\n\nEcoSense — Konzentrationsreiniger für den Haushalt\nEine Flasche des konzentrierten Reinigers entspricht 12 Sprühflaschen. Pflanzliche, biologisch abbaubare Inhaltsstoffe ermöglichen eine leichte Reinigung von Küche und Bad.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/de/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2409,9 +2409,9 @@
      "language": "de",
      "title": "Peak Performance Pack · 6 tägliche Nahrungsergänzungsmittel",
      "text": "9 PM · the routine before sleep\n\nPeak Performance Pack — 6 tägliche Nahrungsergänzungsmittel\nEin Päckchen neben dem Frühstück. Eine tägliche Routine, die freie Radikale und ausgewogene Ernährung gezielt anspricht.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/de/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "21",
@@ -2419,9 +2419,9 @@
      "language": "de",
      "title": "GC Control · Proteinshake mit niedrigem Zuckergehalt",
      "text": "9 PM · the routine before sleep\n\nGC Control — Proteinshake mit niedrigem Zuckergehalt\nEin Glas anstelle des Nachmittags‑Snacks um 15 Uhr. In einer 56‑tägigen klinischen Studie wurden Verbesserungen bei Energie, Müdigkeit und Appetit festgestellt.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/de/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     }
    ]
   },
@@ -2445,7 +2445,7 @@
      "language": "nl",
      "title": "EcoSense · Gecentreerde thuisreiniging",
      "text": "09:00 uur · product dat de dag opent\n\nEcoSense — Gecentreerde thuisreiniging\nÉén fles geconcentreerd reinigingsmiddel is gelijk aan 12 spuitbussen. Met plantaardige, biologisch afbreekbare ingrediënten maakt u de keuken en badkamer gemakkelijk schoon.\n\nControleer land en taal via de reacties·profiel‑link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2475,9 +2475,9 @@
      "language": "nl",
      "title": "Peak Performance Pack · 6 dagelijkse supplementen",
      "text": "09:00 uur · product dat de dag opent\n\nPeak Performance Pack — 6 dagelijkse supplementen\nEen pak naast uw ontbijt. Een dagelijkse routine gericht op vrije radicalen en uitgebalanceerde voeding.\n\nControleer land en taal via de reacties·profiel‑link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "09",
@@ -2485,9 +2485,9 @@
      "language": "nl",
      "title": "GC Control · Laag‑koolhydraat eiwitshake",
      "text": "09:00 uur · product dat de dag opent\n\nGC Control — Laag‑koolhydraat eiwitshake\nEen glas in plaats van een snack om 15.00 uur. In een 56‑daagse klinische studie werden verbeteringen gemeld in uw energie, vermoeidheid en eetlust.\n\nControleer land en taal via de reacties·profiel‑link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "12",
@@ -2505,7 +2505,7 @@
      "language": "nl",
      "title": "EcoSense · Gecentreerde thuisreiniging",
      "text": "12:00 uur · een moment tussen het huishoudelijke werk\n\nEcoSense — Gecentreerde thuisreiniging\nÉén fles geconcentreerd reinigingsmiddel is gelijk aan 12 spuitbussen. Met plantaardige, biologisch afbreekbare ingrediënten maakt u de keuken en badkamer gemakkelijk schoon.\n\nControleer land en taal via de reacties·profiel‑link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2535,9 +2535,9 @@
      "language": "nl",
      "title": "Peak Performance Pack · 6 dagelijkse supplementen",
      "text": "12:00 uur · een moment tussen het huishoudelijke werk\n\nPeak Performance Pack — 6 dagelijkse supplementen\nEen pak naast uw ontbijt. Een dagelijkse routine gericht op vrije radicalen en uitgebalanceerde voeding.\n\nControleer land en taal via de reacties·profiel‑link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "12",
@@ -2545,9 +2545,9 @@
      "language": "nl",
      "title": "GC Control · Laag‑koolhydraat eiwitshake",
      "text": "12:00 uur · een moment tussen het huishoudelijke werk\n\nGC Control — Laag‑koolhydraat eiwitshake\nEen glas in plaats van een snack om 15.00 uur. In een 56‑daagse klinische studie werden verbeteringen gemeld in uw energie, vermoeidheid en eetlust.\n\nControleer land en taal via de reacties·profiel‑link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "15",
@@ -2565,7 +2565,7 @@
      "language": "nl",
      "title": "EcoSense · Gecentreerde thuisreiniging",
      "text": "15:00 uur · een reset voor de middag\n\nEcoSense — Gecentreerde thuisreiniging\nÉén fles geconcentreerd reinigingsmiddel is gelijk aan 12 spuitbussen. Met plantaardige, biologisch afbreekbare ingrediënten maakt u de keuken en badkamer gemakkelijk schoon.\n\nControleer land en taal via de reacties·profiel‑link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2595,9 +2595,9 @@
      "language": "nl",
      "title": "Peak Performance Pack · 6 dagelijkse supplementen",
      "text": "15:00 uur · een reset voor de middag\n\nPeak Performance Pack — 6 dagelijkse supplementen\nEen pak naast uw ontbijt. Een dagelijkse routine gericht op vrije radicalen en uitgebalanceerde voeding.\n\nControleer land en taal via de reacties·profiel‑link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "15",
@@ -2605,9 +2605,9 @@
      "language": "nl",
      "title": "GC Control · Laag‑koolhydraat eiwitshake",
      "text": "15:00 uur · een reset voor de middag\n\nGC Control — Laag‑koolhydraat eiwitshake\nEen glas in plaats van een snack om 15.00 uur. In een 56‑daagse klinische studie werden verbeteringen gemeld in uw energie, vermoeidheid en eetlust.\n\nControleer land en taal via de reacties·profiel‑link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "18",
@@ -2625,7 +2625,7 @@
      "language": "nl",
      "title": "EcoSense · Gecentreerde thuisreiniging",
      "text": "18:00 uur · de geur van een teruggekeerd huis\n\nEcoSense — Gecentreerde thuisreiniging\nÉén fles geconcentreerd reinigingsmiddel is gelijk aan 12 spuitbussen. Met plantaardige, biologisch afbreekbare ingrediënten maakt u de keuken en badkamer gemakkelijk schoon.\n\nControleer land en taal via de reacties·profiel‑link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2655,9 +2655,9 @@
      "language": "nl",
      "title": "Peak Performance Pack · 6 dagelijkse supplementen",
      "text": "18:00 uur · de geur van een teruggekeerd huis\n\nPeak Performance Pack — 6 dagelijkse supplementen\nEen pak naast uw ontbijt. Een dagelijkse routine gericht op vrije radicalen en uitgebalanceerde voeding.\n\nControleer land en taal via de reacties·profiel‑link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "18",
@@ -2665,9 +2665,9 @@
      "language": "nl",
      "title": "GC Control · Laag‑koolhydraat eiwitshake",
      "text": "18:00 uur · de geur van een teruggekeerd huis\n\nGC Control — Laag‑koolhydraat eiwitshake\nEen glas in plaats van een snack om 15.00 uur. In een 56‑daagse klinische studie werden verbeteringen gemeld in uw energie, vermoeidheid en eetlust.\n\nControleer land en taal via de reacties·profiel‑link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "21",
@@ -2685,7 +2685,7 @@
      "language": "nl",
      "title": "EcoSense · Gecentreerde thuisreiniging",
      "text": "21:00 uur · uw routine voor het slapengaan\n\nEcoSense — Gecentreerde thuisreiniging\nÉén fles geconcentreerd reinigingsmiddel is gelijk aan 12 spuitbussen. Met plantaardige, biologisch afbreekbare ingrediënten maakt u de keuken en badkamer gemakkelijk schoon.\n\nControleer land en taal via de reacties·profiel‑link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2715,9 +2715,9 @@
      "language": "nl",
      "title": "Peak Performance Pack · 6 dagelijkse supplementen",
      "text": "21:00 uur · uw routine voor het slapengaan\n\nPeak Performance Pack — 6 dagelijkse supplementen\nEen pak naast uw ontbijt. Een dagelijkse routine gericht op vrije radicalen en uitgebalanceerde voeding.\n\nControleer land en taal via de reacties·profiel‑link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "21",
@@ -2725,9 +2725,9 @@
      "language": "nl",
      "title": "GC Control · Laag‑koolhydraat eiwitshake",
      "text": "21:00 uur · uw routine voor het slapengaan\n\nGC Control — Laag‑koolhydraat eiwitshake\nEen glas in plaats van een snack om 15.00 uur. In een 56‑daagse klinische studie werden verbeteringen gemeld in uw energie, vermoeidheid en eetlust.\n\nControleer land en taal via de reacties·profiel‑link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     }
    ]
   },
@@ -2751,7 +2751,7 @@
      "language": "pl",
      "title": "EcoSense · Środek do czyszczenia domu o wysokim stężeniu",
      "text": "9 AM · the product that opens the day\n\nEcoSense — Środek do czyszczenia domu o wysokim stężeniu\nJedna butelka skoncentrowanego środka czyszczącego odpowiada objętości 12 butelek w sprayu. Składniki pochodzenia roślinnego i biodegradowalne umożliwiają delikatne czyszczenie kuchni i łazienki.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2781,9 +2781,9 @@
      "language": "pl",
      "title": "Peak Performance Pack · Six daily supplements",
      "text": "9 AM · the product that opens the day\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "09",
@@ -2791,9 +2791,9 @@
      "language": "pl",
      "title": "GC Control · Low-sugar protein shake",
      "text": "9 AM · the product that opens the day\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "12",
@@ -2811,7 +2811,7 @@
      "language": "pl",
      "title": "EcoSense · Środek do czyszczenia domu o wysokim stężeniu",
      "text": "Noon · one frame between chores\n\nEcoSense — Środek do czyszczenia domu o wysokim stężeniu\nJedna butelka skoncentrowanego środka czyszczącego odpowiada objętości 12 butelek w sprayu. Składniki pochodzenia roślinnego i biodegradowalne umożliwiają delikatne czyszczenie kuchni i łazienki.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2841,9 +2841,9 @@
      "language": "pl",
      "title": "Peak Performance Pack · Six daily supplements",
      "text": "Noon · one frame between chores\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "12",
@@ -2851,9 +2851,9 @@
      "language": "pl",
      "title": "GC Control · Low-sugar protein shake",
      "text": "Noon · one frame between chores\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "15",
@@ -2871,7 +2871,7 @@
      "language": "pl",
      "title": "EcoSense · Środek do czyszczenia domu o wysokim stężeniu",
      "text": "3 PM · the afternoon reset\n\nEcoSense — Środek do czyszczenia domu o wysokim stężeniu\nJedna butelka skoncentrowanego środka czyszczącego odpowiada objętości 12 butelek w sprayu. Składniki pochodzenia roślinnego i biodegradowalne umożliwiają delikatne czyszczenie kuchni i łazienki.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2901,9 +2901,9 @@
      "language": "pl",
      "title": "Peak Performance Pack · Six daily supplements",
      "text": "3 PM · the afternoon reset\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "15",
@@ -2911,9 +2911,9 @@
      "language": "pl",
      "title": "GC Control · Low-sugar protein shake",
      "text": "3 PM · the afternoon reset\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "18",
@@ -2931,7 +2931,7 @@
      "language": "pl",
      "title": "EcoSense · Środek do czyszczenia domu o wysokim stężeniu",
      "text": "6 PM · the smell of home again\n\nEcoSense — Środek do czyszczenia domu o wysokim stężeniu\nJedna butelka skoncentrowanego środka czyszczącego odpowiada objętości 12 butelek w sprayu. Składniki pochodzenia roślinnego i biodegradowalne umożliwiają delikatne czyszczenie kuchni i łazienki.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -2961,9 +2961,9 @@
      "language": "pl",
      "title": "Peak Performance Pack · Six daily supplements",
      "text": "6 PM · the smell of home again\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "18",
@@ -2971,9 +2971,9 @@
      "language": "pl",
      "title": "GC Control · Low-sugar protein shake",
      "text": "6 PM · the smell of home again\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "21",
@@ -2991,7 +2991,7 @@
      "language": "pl",
      "title": "EcoSense · Środek do czyszczenia domu o wysokim stężeniu",
      "text": "9 PM · the routine before sleep\n\nEcoSense — Środek do czyszczenia domu o wysokim stężeniu\nJedna butelka skoncentrowanego środka czyszczącego odpowiada objętości 12 butelek w sprayu. Składniki pochodzenia roślinnego i biodegradowalne umożliwiają delikatne czyszczenie kuchni i łazienki.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -3021,9 +3021,9 @@
      "language": "pl",
      "title": "Peak Performance Pack · Six daily supplements",
      "text": "9 PM · the routine before sleep\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "21",
@@ -3031,9 +3031,9 @@
      "language": "pl",
      "title": "GC Control · Low-sugar protein shake",
      "text": "9 PM · the routine before sleep\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     }
    ]
   },
@@ -3057,7 +3057,7 @@
      "language": "ms",
      "title": "EcoSense · Concentrated home care",
      "text": "9 AM · the product that opens the day\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -3087,9 +3087,9 @@
      "language": "ms",
      "title": "Peak Performance Pack · Six daily supplements",
      "text": "9 AM · the product that opens the day\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "09",
@@ -3097,9 +3097,9 @@
      "language": "ms",
      "title": "GC Control · Low-sugar protein shake",
      "text": "9 AM · the product that opens the day\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "12",
@@ -3117,7 +3117,7 @@
      "language": "ms",
      "title": "EcoSense · Concentrated home care",
      "text": "Noon · one frame between chores\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -3147,9 +3147,9 @@
      "language": "ms",
      "title": "Peak Performance Pack · Six daily supplements",
      "text": "Noon · one frame between chores\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "12",
@@ -3157,9 +3157,9 @@
      "language": "ms",
      "title": "GC Control · Low-sugar protein shake",
      "text": "Noon · one frame between chores\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "15",
@@ -3177,7 +3177,7 @@
      "language": "ms",
      "title": "EcoSense · Concentrated home care",
      "text": "3 PM · the afternoon reset\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -3207,9 +3207,9 @@
      "language": "ms",
      "title": "Peak Performance Pack · Six daily supplements",
      "text": "3 PM · the afternoon reset\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "15",
@@ -3217,9 +3217,9 @@
      "language": "ms",
      "title": "GC Control · Low-sugar protein shake",
      "text": "3 PM · the afternoon reset\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "18",
@@ -3237,7 +3237,7 @@
      "language": "ms",
      "title": "EcoSense · Concentrated home care",
      "text": "6 PM · the smell of home again\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -3267,9 +3267,9 @@
      "language": "ms",
      "title": "Peak Performance Pack · Six daily supplements",
      "text": "6 PM · the smell of home again\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "18",
@@ -3277,9 +3277,9 @@
      "language": "ms",
      "title": "GC Control · Low-sugar protein shake",
      "text": "6 PM · the smell of home again\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     },
     {
      "slot": "21",
@@ -3297,7 +3297,7 @@
      "language": "ms",
      "title": "EcoSense · Concentrated home care",
      "text": "9 PM · the routine before sleep\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-ecosense.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
      "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
     },
@@ -3327,9 +3327,9 @@
      "language": "ms",
      "title": "Peak Performance Pack · Six daily supplements",
      "text": "9 PM · the routine before sleep\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-europe.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/supplements/peak-performance"
     },
     {
      "slot": "21",
@@ -3337,9 +3337,9 @@
      "language": "ms",
      "title": "GC Control · Low-sugar protein shake",
      "text": "9 PM · the routine before sleep\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
-     "image": "",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/nature-oceania.jpg",
      "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
-     "official": "https://www.melaleuca.com/our-story/brands"
+     "official": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake"
     }
    ]
   }
