@@ -1,18 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://taeguad1-crypto.github.io/Mela1/</loc><priority>1.0</priority></url>
-  <url><loc>https://taeguad1-crypto.github.io/Mela1/melaleuca-overview.html</loc><priority>0.9</priority></url>
-  <url><loc>https://taeguad1-crypto.github.io/Mela1/melaleuca-product-video.html</loc><priority>0.9</priority></url>
-  <url><loc>https://taeguad1-crypto.github.io/Mela1/melaleuca-renew-video.html</loc><priority>0.9</priority></url>
-  <url><loc>https://taeguad1-crypto.github.io/Mela1/melaleuca-ai.html</loc><priority>0.9</priority></url>
-  <url><loc>https://taeguad1-crypto.github.io/Mela1/melaleuca-compensation.html</loc><priority>0.9</priority></url>
-  <url><loc>https://taeguad1-crypto.github.io/Mela1/melaleuca-business.html</loc><priority>0.8</priority></url>
-  <url><loc>https://taeguad1-crypto.github.io/Mela1/melaleuca-guide.html</loc><priority>0.8</priority></url>
-  <url><loc>https://taeguad1-crypto.github.io/Mela1/melaleuca-rooms.html</loc><priority>0.8</priority></url>
-  <url><loc>https://taeguad1-crypto.github.io/Mela1/melaleuca-subscription.html</loc><priority>0.7</priority></url>
-  <url><loc>https://taeguad1-crypto.github.io/Mela1/melaleuca-kakao.html</loc><priority>0.7</priority></url>
-  <url><loc>https://taeguad1-crypto.github.io/Mela1/melaleuca-legal.html</loc><priority>0.7</priority></url>
-  <url><loc>https://taeguad1-crypto.github.io/Mela1/melaleuca-oils.html</loc><priority>0.7</priority></url>
-  <url><loc>https://taeguad1-crypto.github.io/Mela1/melaleuca-oil-catalog.html</loc><priority>0.7</priority></url>
-  <url><loc>https://taeguad1-crypto.github.io/Mela1/melaleuca-inquiry.html</loc><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://taeguad1-crypto.github.io/Mela1/</loc>
+<changefreq>weekly</changefreq><priority>1.0</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://taeguad1-crypto.github.io/Mela1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://taeguad1-crypto.github.io/Mela1/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://taeguad1-crypto.github.io/Mela1/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://taeguad1-crypto.github.io/Mela1/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://taeguad1-crypto.github.io/Mela1/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://taeguad1-crypto.github.io/Mela1/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://taeguad1-crypto.github.io/Mela1/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://taeguad1-crypto.github.io/Mela1/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://taeguad1-crypto.github.io/Mela1/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://taeguad1-crypto.github.io/Mela1/ms/"/>
+</url>
+<url>
+<loc>https://taeguad1-crypto.github.io/Mela1/en/</loc>
+<changefreq>weekly</changefreq><priority>1.0</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://taeguad1-crypto.github.io/Mela1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://taeguad1-crypto.github.io/Mela1/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://taeguad1-crypto.github.io/Mela1/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://taeguad1-crypto.github.io/Mela1/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://taeguad1-crypto.github.io/Mela1/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://taeguad1-crypto.github.io/Mela1/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://taeguad1-crypto.github.io/Mela1/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://taeguad1-crypto.github.io/Mela1/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://taeguad1-crypto.github.io/Mela1/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://taeguad1-crypto.github.io/Mela1/ms/"/>
+</url>
+<url>
+<loc>https://taeguad1-crypto.github.io/Mela1/ja/</loc>
+<changefreq>weekly</changefreq><priority>1.0</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://taeguad1-crypto.github.io/Mela1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://taeguad1-crypto.github.io/Mela1/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://taeguad1-crypto.github.io/Mela1/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://taeguad1-crypto.github.io/Mela1/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://taeguad1-crypto.github.io/Mela1/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://taeguad1-crypto.github.io/Mela1/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://taeguad1-crypto.github.io/Mela1/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://taeguad1-crypto.github.io/Mela1/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://taeguad1-crypto.github.io/Mela1/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://taeguad1-crypto.github.io/Mela1/ms/"/>
+</url>
+<url>
+<loc>https://taeguad1-crypto.github.io/Mela1/zh-tw/</loc>
+<changefreq>weekly</changefreq><priority>1.0</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://taeguad1-crypto.github.io/Mela1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://taeguad1-crypto.github.io/Mela1/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://taeguad1-crypto.github.io/Mela1/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://taeguad1-crypto.github.io/Mela1/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://taeguad1-crypto.github.io/Mela1/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://taeguad1-crypto.github.io/Mela1/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://taeguad1-crypto.github.io/Mela1/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://taeguad1-crypto.github.io/Mela1/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://taeguad1-crypto.github.io/Mela1/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://taeguad1-crypto.github.io/Mela1/ms/"/>
+</url>
+<url>
+<loc>https://taeguad1-crypto.github.io/Mela1/zh-cn/</loc>
+<changefreq>weekly</changefreq><priority>1.0</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://taeguad1-crypto.github.io/Mela1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://taeguad1-crypto.github.io/Mela1/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://taeguad1-crypto.github.io/Mela1/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://taeguad1-crypto.github.io/Mela1/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://taeguad1-crypto.github.io/Mela1/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://taeguad1-crypto.github.io/Mela1/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://taeguad1-crypto.github.io/Mela1/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://taeguad1-crypto.github.io/Mela1/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://taeguad1-crypto.github.io/Mela1/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://taeguad1-crypto.github.io/Mela1/ms/"/>
+</url>
+<url>
+<loc>https://taeguad1-crypto.github.io/Mela1/es/</loc>
+<changefreq>weekly</changefreq><priority>1.0</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://taeguad1-crypto.github.io/Mela1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://taeguad1-crypto.github.io/Mela1/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://taeguad1-crypto.github.io/Mela1/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://taeguad1-crypto.github.io/Mela1/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://taeguad1-crypto.github.io/Mela1/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://taeguad1-crypto.github.io/Mela1/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://taeguad1-crypto.github.io/Mela1/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://taeguad1-crypto.github.io/Mela1/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://taeguad1-crypto.github.io/Mela1/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://taeguad1-crypto.github.io/Mela1/ms/"/>
+</url>
+<url>
+<loc>https://taeguad1-crypto.github.io/Mela1/de/</loc>
+<changefreq>weekly</changefreq><priority>1.0</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://taeguad1-crypto.github.io/Mela1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://taeguad1-crypto.github.io/Mela1/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://taeguad1-crypto.github.io/Mela1/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://taeguad1-crypto.github.io/Mela1/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://taeguad1-crypto.github.io/Mela1/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://taeguad1-crypto.github.io/Mela1/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://taeguad1-crypto.github.io/Mela1/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://taeguad1-crypto.github.io/Mela1/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://taeguad1-crypto.github.io/Mela1/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://taeguad1-crypto.github.io/Mela1/ms/"/>
+</url>
+<url>
+<loc>https://taeguad1-crypto.github.io/Mela1/nl/</loc>
+<changefreq>weekly</changefreq><priority>1.0</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://taeguad1-crypto.github.io/Mela1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://taeguad1-crypto.github.io/Mela1/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://taeguad1-crypto.github.io/Mela1/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://taeguad1-crypto.github.io/Mela1/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://taeguad1-crypto.github.io/Mela1/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://taeguad1-crypto.github.io/Mela1/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://taeguad1-crypto.github.io/Mela1/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://taeguad1-crypto.github.io/Mela1/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://taeguad1-crypto.github.io/Mela1/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://taeguad1-crypto.github.io/Mela1/ms/"/>
+</url>
+<url>
+<loc>https://taeguad1-crypto.github.io/Mela1/pl/</loc>
+<changefreq>weekly</changefreq><priority>1.0</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://taeguad1-crypto.github.io/Mela1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://taeguad1-crypto.github.io/Mela1/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://taeguad1-crypto.github.io/Mela1/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://taeguad1-crypto.github.io/Mela1/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://taeguad1-crypto.github.io/Mela1/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://taeguad1-crypto.github.io/Mela1/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://taeguad1-crypto.github.io/Mela1/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://taeguad1-crypto.github.io/Mela1/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://taeguad1-crypto.github.io/Mela1/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://taeguad1-crypto.github.io/Mela1/ms/"/>
+</url>
+<url>
+<loc>https://taeguad1-crypto.github.io/Mela1/ms/</loc>
+<changefreq>weekly</changefreq><priority>1.0</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://taeguad1-crypto.github.io/Mela1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://taeguad1-crypto.github.io/Mela1/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://taeguad1-crypto.github.io/Mela1/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://taeguad1-crypto.github.io/Mela1/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://taeguad1-crypto.github.io/Mela1/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://taeguad1-crypto.github.io/Mela1/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://taeguad1-crypto.github.io/Mela1/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://taeguad1-crypto.github.io/Mela1/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://taeguad1-crypto.github.io/Mela1/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://taeguad1-crypto.github.io/Mela1/ms/"/>
+</url>
 </urlset>

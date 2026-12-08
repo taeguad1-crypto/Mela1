@@ -1,0 +1,3347 @@
+{
+ "site": "https://taeguad1-crypto.github.io/Mela1/",
+ "referrer": "1611466936",
+ "timezone": "Asia/Seoul",
+ "generated": "2026-12-08T15:51:21+09:00",
+ "slots": [
+  "09",
+  "12",
+  "15",
+  "18",
+  "21"
+ ],
+ "markets": [
+  {
+   "iso": "US",
+   "name": "United States",
+   "region": "americas",
+   "site": "https://www.melaleuca.com/",
+   "portals": [
+    "facebook",
+    "youtube",
+    "reddit"
+   ],
+   "langs": [
+    "EN",
+    "ES"
+   ]
+  },
+  {
+   "iso": "CA",
+   "name": "Canada",
+   "region": "americas",
+   "site": "https://ca.melaleuca.com/",
+   "portals": [
+    "facebook",
+    "youtube",
+    "reddit"
+   ],
+   "langs": [
+    "EN",
+    "FR"
+   ]
+  },
+  {
+   "iso": "MX",
+   "name": "México",
+   "region": "americas",
+   "site": "https://mx.melaleuca.com/",
+   "portals": [
+    "facebook",
+    "whatsapp"
+   ],
+   "langs": [
+    "ES"
+   ]
+  },
+  {
+   "iso": "KR",
+   "name": "대한민국",
+   "region": "asia",
+   "site": "https://kr.melaleuca.com/",
+   "portals": [
+    "kakao",
+    "naverblog"
+   ],
+   "langs": [
+    "KO"
+   ]
+  },
+  {
+   "iso": "JP",
+   "name": "日本",
+   "region": "asia",
+   "site": "https://jp.melaleuca.com/",
+   "portals": [
+    "line",
+    "x"
+   ],
+   "langs": [
+    "JA"
+   ]
+  },
+  {
+   "iso": "CN",
+   "name": "中国",
+   "region": "asia",
+   "site": "https://www.melaleuca.com.cn/",
+   "portals": [
+    "wechat",
+    "xiaohongshu"
+   ],
+   "langs": [
+    "ZH"
+   ]
+  },
+  {
+   "iso": "TW",
+   "name": "台灣",
+   "region": "asia",
+   "site": "https://tw.melaleuca.com/home",
+   "portals": [
+    "line",
+    "facebook"
+   ],
+   "langs": [
+    "ZH-TW"
+   ]
+  },
+  {
+   "iso": "HK",
+   "name": "香港",
+   "region": "asia",
+   "site": "https://hk.melaleuca.com/home",
+   "portals": [
+    "whatsapp",
+    "facebook"
+   ],
+   "langs": [
+    "ZH-HK"
+   ]
+  },
+  {
+   "iso": "SG",
+   "name": "Singapore",
+   "region": "asia",
+   "site": "https://sg.melaleuca.com/",
+   "portals": [
+    "whatsapp",
+    "facebook"
+   ],
+   "langs": [
+    "EN",
+    "ZH"
+   ]
+  },
+  {
+   "iso": "MY",
+   "name": "Malaysia",
+   "region": "asia",
+   "site": "https://malaysia.melaleuca.com/",
+   "portals": [
+    "whatsapp",
+    "facebook",
+    "tiktok"
+   ],
+   "langs": [
+    "EN",
+    "ZH",
+    "MS"
+   ]
+  },
+  {
+   "iso": "PH",
+   "name": "Philippines",
+   "region": "asia",
+   "site": "https://ph.melaleuca.com/",
+   "portals": [
+    "facebook",
+    "tiktok"
+   ],
+   "langs": [
+    "EN"
+   ]
+  },
+  {
+   "iso": "AU",
+   "name": "Australia",
+   "region": "oceania",
+   "site": "https://australia.melaleuca.com/",
+   "portals": [
+    "facebook",
+    "youtube"
+   ],
+   "langs": [
+    "EN"
+   ]
+  },
+  {
+   "iso": "NZ",
+   "name": "New Zealand",
+   "region": "oceania",
+   "site": "https://newzealand.melaleuca.com/",
+   "portals": [
+    "facebook",
+    "youtube"
+   ],
+   "langs": [
+    "EN"
+   ]
+  },
+  {
+   "iso": "GB",
+   "name": "United Kingdom",
+   "region": "europe",
+   "site": "https://uk.melaleuca.com/",
+   "portals": [
+    "facebook",
+    "whatsapp",
+    "youtube"
+   ],
+   "langs": [
+    "EN"
+   ]
+  },
+  {
+   "iso": "IE",
+   "name": "Ireland",
+   "region": "europe",
+   "site": "https://ie.melaleuca.com/",
+   "portals": [
+    "facebook",
+    "whatsapp"
+   ],
+   "langs": [
+    "EN"
+   ]
+  },
+  {
+   "iso": "DE",
+   "name": "Deutschland",
+   "region": "europe",
+   "site": "https://de.melaleuca.com/",
+   "portals": [
+    "facebook",
+    "whatsapp",
+    "google"
+   ],
+   "langs": [
+    "DE"
+   ]
+  },
+  {
+   "iso": "AT",
+   "name": "Österreich",
+   "region": "europe",
+   "site": "https://de.melaleuca.com/",
+   "portals": [
+    "facebook",
+    "whatsapp"
+   ],
+   "langs": [
+    "DE"
+   ]
+  },
+  {
+   "iso": "NL",
+   "name": "Nederland",
+   "region": "europe",
+   "site": "https://nl.melaleuca.com/",
+   "portals": [
+    "facebook",
+    "whatsapp"
+   ],
+   "langs": [
+    "NL"
+   ]
+  },
+  {
+   "iso": "PL",
+   "name": "Polska",
+   "region": "europe",
+   "site": "https://pl.melaleuca.com/",
+   "portals": [
+    "facebook",
+    "youtube"
+   ],
+   "langs": [
+    "PL"
+   ]
+  },
+  {
+   "iso": "LT",
+   "name": "Lietuva",
+   "region": "europe",
+   "site": "https://lt.melaleuca.com/",
+   "portals": [
+    "facebook",
+    "instagram"
+   ],
+   "langs": [
+    "LT"
+   ]
+  }
+ ],
+ "languages": {
+  "ko": {
+   "label": "한국어",
+   "url": "https://taeguad1-crypto.github.io/Mela1/",
+   "items": [
+    {
+     "slot": "09",
+     "product": "p1",
+     "language": "ko",
+     "title": "EcoSense · MelaPower 9X · 9배 농축 세탁세제",
+     "text": "아침 9시 · 하루를 여는 제품\n\nEcoSense · MelaPower 9X — 9배 농축 세탁세제\n가루 대신 액체 한 캡. 단백질·전분·색바램을 각각 겨냥한 3가지 효소가 얼룩을 풀어냅니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "09",
+     "product": "p2",
+     "language": "ko",
+     "title": "EcoSense · 농축 홈클리닝",
+     "text": "아침 9시 · 하루를 여는 제품\n\nEcoSense — 농축 홈클리닝\n농축 세정제 한 병이 스프레이 12병 분량. 식물유래·생분해 성분으로 부엌과 욕실을 가볍게 닦습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "09",
+     "product": "p3",
+     "language": "ko",
+     "title": "Renew® · 인텐시브 스킨 테라피",
+     "text": "아침 9시 · 하루를 여는 제품\n\nRenew® — 인텐시브 스킨 테라피\n샤워 후 3분 안에 전신에 얇게. 임상 2회 시험에서 피부 보습 장벽을 대표 브랜드보다 17배 잘 회복한다고 보고되었습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "09",
+     "product": "p4",
+     "language": "ko",
+     "title": "Pure™ Essential Oils · 멜라루카 오일에서 시작된 향",
+     "text": "아침 9시 · 하루를 여는 제품\n\nPure™ Essential Oils — 멜라루카 오일에서 시작된 향\n1985년 첫 제품부터 이어진 티트리(멜라루카) 오일. 손바닥에 한 방울, 또는 저녁 디퓨저에 두세 방울.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "09",
+     "product": "p5",
+     "language": "ko",
+     "title": "Peak Performance Pack · 6가지 데일리 서플리먼트",
+     "text": "아침 9시 · 하루를 여는 제품\n\nPeak Performance Pack — 6가지 데일리 서플리먼트\n아침 식사 옆에 한 팩. 자유라디칼과 균형 잡힌 영양을 겨냥한 데일리 루틴입니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "09",
+     "product": "p6",
+     "language": "ko",
+     "title": "GC Control · 저당 단백질 셰이크",
+     "text": "아침 9시 · 하루를 여는 제품\n\nGC Control — 저당 단백질 셰이크\n오후 3시의 간식 대신 한 잔. 56일 임상 시험에서 에너지·피로·식욕 항목의 개선이 보고되었습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p1",
+     "language": "ko",
+     "title": "EcoSense · MelaPower 9X · 9배 농축 세탁세제",
+     "text": "낮 12시 · 집안일 사이의 한 컷\n\nEcoSense · MelaPower 9X — 9배 농축 세탁세제\n가루 대신 액체 한 캡. 단백질·전분·색바램을 각각 겨냥한 3가지 효소가 얼룩을 풀어냅니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "12",
+     "product": "p2",
+     "language": "ko",
+     "title": "EcoSense · 농축 홈클리닝",
+     "text": "낮 12시 · 집안일 사이의 한 컷\n\nEcoSense — 농축 홈클리닝\n농축 세정제 한 병이 스프레이 12병 분량. 식물유래·생분해 성분으로 부엌과 욕실을 가볍게 닦습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "12",
+     "product": "p3",
+     "language": "ko",
+     "title": "Renew® · 인텐시브 스킨 테라피",
+     "text": "낮 12시 · 집안일 사이의 한 컷\n\nRenew® — 인텐시브 스킨 테라피\n샤워 후 3분 안에 전신에 얇게. 임상 2회 시험에서 피부 보습 장벽을 대표 브랜드보다 17배 잘 회복한다고 보고되었습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "12",
+     "product": "p4",
+     "language": "ko",
+     "title": "Pure™ Essential Oils · 멜라루카 오일에서 시작된 향",
+     "text": "낮 12시 · 집안일 사이의 한 컷\n\nPure™ Essential Oils — 멜라루카 오일에서 시작된 향\n1985년 첫 제품부터 이어진 티트리(멜라루카) 오일. 손바닥에 한 방울, 또는 저녁 디퓨저에 두세 방울.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "12",
+     "product": "p5",
+     "language": "ko",
+     "title": "Peak Performance Pack · 6가지 데일리 서플리먼트",
+     "text": "낮 12시 · 집안일 사이의 한 컷\n\nPeak Performance Pack — 6가지 데일리 서플리먼트\n아침 식사 옆에 한 팩. 자유라디칼과 균형 잡힌 영양을 겨냥한 데일리 루틴입니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p6",
+     "language": "ko",
+     "title": "GC Control · 저당 단백질 셰이크",
+     "text": "낮 12시 · 집안일 사이의 한 컷\n\nGC Control — 저당 단백질 셰이크\n오후 3시의 간식 대신 한 잔. 56일 임상 시험에서 에너지·피로·식욕 항목의 개선이 보고되었습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p1",
+     "language": "ko",
+     "title": "EcoSense · MelaPower 9X · 9배 농축 세탁세제",
+     "text": "오후 3시 · 오후의 리셋\n\nEcoSense · MelaPower 9X — 9배 농축 세탁세제\n가루 대신 액체 한 캡. 단백질·전분·색바램을 각각 겨냥한 3가지 효소가 얼룩을 풀어냅니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "15",
+     "product": "p2",
+     "language": "ko",
+     "title": "EcoSense · 농축 홈클리닝",
+     "text": "오후 3시 · 오후의 리셋\n\nEcoSense — 농축 홈클리닝\n농축 세정제 한 병이 스프레이 12병 분량. 식물유래·생분해 성분으로 부엌과 욕실을 가볍게 닦습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "15",
+     "product": "p3",
+     "language": "ko",
+     "title": "Renew® · 인텐시브 스킨 테라피",
+     "text": "오후 3시 · 오후의 리셋\n\nRenew® — 인텐시브 스킨 테라피\n샤워 후 3분 안에 전신에 얇게. 임상 2회 시험에서 피부 보습 장벽을 대표 브랜드보다 17배 잘 회복한다고 보고되었습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "15",
+     "product": "p4",
+     "language": "ko",
+     "title": "Pure™ Essential Oils · 멜라루카 오일에서 시작된 향",
+     "text": "오후 3시 · 오후의 리셋\n\nPure™ Essential Oils — 멜라루카 오일에서 시작된 향\n1985년 첫 제품부터 이어진 티트리(멜라루카) 오일. 손바닥에 한 방울, 또는 저녁 디퓨저에 두세 방울.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "15",
+     "product": "p5",
+     "language": "ko",
+     "title": "Peak Performance Pack · 6가지 데일리 서플리먼트",
+     "text": "오후 3시 · 오후의 리셋\n\nPeak Performance Pack — 6가지 데일리 서플리먼트\n아침 식사 옆에 한 팩. 자유라디칼과 균형 잡힌 영양을 겨냥한 데일리 루틴입니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p6",
+     "language": "ko",
+     "title": "GC Control · 저당 단백질 셰이크",
+     "text": "오후 3시 · 오후의 리셋\n\nGC Control — 저당 단백질 셰이크\n오후 3시의 간식 대신 한 잔. 56일 임상 시험에서 에너지·피로·식욕 항목의 개선이 보고되었습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p1",
+     "language": "ko",
+     "title": "EcoSense · MelaPower 9X · 9배 농축 세탁세제",
+     "text": "저녁 6시 · 돌아온 집의 냄새\n\nEcoSense · MelaPower 9X — 9배 농축 세탁세제\n가루 대신 액체 한 캡. 단백질·전분·색바램을 각각 겨냥한 3가지 효소가 얼룩을 풀어냅니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "18",
+     "product": "p2",
+     "language": "ko",
+     "title": "EcoSense · 농축 홈클리닝",
+     "text": "저녁 6시 · 돌아온 집의 냄새\n\nEcoSense — 농축 홈클리닝\n농축 세정제 한 병이 스프레이 12병 분량. 식물유래·생분해 성분으로 부엌과 욕실을 가볍게 닦습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "18",
+     "product": "p3",
+     "language": "ko",
+     "title": "Renew® · 인텐시브 스킨 테라피",
+     "text": "저녁 6시 · 돌아온 집의 냄새\n\nRenew® — 인텐시브 스킨 테라피\n샤워 후 3분 안에 전신에 얇게. 임상 2회 시험에서 피부 보습 장벽을 대표 브랜드보다 17배 잘 회복한다고 보고되었습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "18",
+     "product": "p4",
+     "language": "ko",
+     "title": "Pure™ Essential Oils · 멜라루카 오일에서 시작된 향",
+     "text": "저녁 6시 · 돌아온 집의 냄새\n\nPure™ Essential Oils — 멜라루카 오일에서 시작된 향\n1985년 첫 제품부터 이어진 티트리(멜라루카) 오일. 손바닥에 한 방울, 또는 저녁 디퓨저에 두세 방울.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "18",
+     "product": "p5",
+     "language": "ko",
+     "title": "Peak Performance Pack · 6가지 데일리 서플리먼트",
+     "text": "저녁 6시 · 돌아온 집의 냄새\n\nPeak Performance Pack — 6가지 데일리 서플리먼트\n아침 식사 옆에 한 팩. 자유라디칼과 균형 잡힌 영양을 겨냥한 데일리 루틴입니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p6",
+     "language": "ko",
+     "title": "GC Control · 저당 단백질 셰이크",
+     "text": "저녁 6시 · 돌아온 집의 냄새\n\nGC Control — 저당 단백질 셰이크\n오후 3시의 간식 대신 한 잔. 56일 임상 시험에서 에너지·피로·식욕 항목의 개선이 보고되었습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p1",
+     "language": "ko",
+     "title": "EcoSense · MelaPower 9X · 9배 농축 세탁세제",
+     "text": "밤 9시 · 자기 전의 루틴\n\nEcoSense · MelaPower 9X — 9배 농축 세탁세제\n가루 대신 액체 한 캡. 단백질·전분·색바램을 각각 겨냥한 3가지 효소가 얼룩을 풀어냅니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "21",
+     "product": "p2",
+     "language": "ko",
+     "title": "EcoSense · 농축 홈클리닝",
+     "text": "밤 9시 · 자기 전의 루틴\n\nEcoSense — 농축 홈클리닝\n농축 세정제 한 병이 스프레이 12병 분량. 식물유래·생분해 성분으로 부엌과 욕실을 가볍게 닦습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "21",
+     "product": "p3",
+     "language": "ko",
+     "title": "Renew® · 인텐시브 스킨 테라피",
+     "text": "밤 9시 · 자기 전의 루틴\n\nRenew® — 인텐시브 스킨 테라피\n샤워 후 3분 안에 전신에 얇게. 임상 2회 시험에서 피부 보습 장벽을 대표 브랜드보다 17배 잘 회복한다고 보고되었습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "21",
+     "product": "p4",
+     "language": "ko",
+     "title": "Pure™ Essential Oils · 멜라루카 오일에서 시작된 향",
+     "text": "밤 9시 · 자기 전의 루틴\n\nPure™ Essential Oils — 멜라루카 오일에서 시작된 향\n1985년 첫 제품부터 이어진 티트리(멜라루카) 오일. 손바닥에 한 방울, 또는 저녁 디퓨저에 두세 방울.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "21",
+     "product": "p5",
+     "language": "ko",
+     "title": "Peak Performance Pack · 6가지 데일리 서플리먼트",
+     "text": "밤 9시 · 자기 전의 루틴\n\nPeak Performance Pack — 6가지 데일리 서플리먼트\n아침 식사 옆에 한 팩. 자유라디칼과 균형 잡힌 영양을 겨냥한 데일리 루틴입니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p6",
+     "language": "ko",
+     "title": "GC Control · 저당 단백질 셰이크",
+     "text": "밤 9시 · 자기 전의 루틴\n\nGC Control — 저당 단백질 셰이크\n오후 3시의 간식 대신 한 잔. 56일 임상 시험에서 에너지·피로·식욕 항목의 개선이 보고되었습니다.\n\n국가와 언어는 댓글·프로필 링크에서 확인하세요.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    }
+   ]
+  },
+  "en": {
+   "label": "English",
+   "url": "https://taeguad1-crypto.github.io/Mela1/en/",
+   "items": [
+    {
+     "slot": "09",
+     "product": "p1",
+     "language": "en",
+     "title": "EcoSense · MelaPower 9X · 9x concentrated detergent",
+     "text": "9 AM · the product that opens the day\n\nEcoSense · MelaPower 9X — 9x concentrated detergent\nOne cap instead of powder. Three enzymes, each aimed at protein, starch and dulling, lift stains into the wash water.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "09",
+     "product": "p2",
+     "language": "en",
+     "title": "EcoSense · Concentrated home care",
+     "text": "9 AM · the product that opens the day\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "09",
+     "product": "p3",
+     "language": "en",
+     "title": "Renew® · Intensive Skin Therapy",
+     "text": "9 AM · the product that opens the day\n\nRenew® — Intensive Skin Therapy\nWithin three minutes of a shower, a thin layer all over. Two clinical studies reported restoring the skin's moisture barrier 17x better than the leading brand.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "09",
+     "product": "p4",
+     "language": "en",
+     "title": "Pure™ Essential Oils · The oil that started it all",
+     "text": "9 AM · the product that opens the day\n\nPure™ Essential Oils — The oil that started it all\nTea tree — Melaleuca alternifolia — has run through the line since 1985. A drop in the palm, or two or three in the evening diffuser.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "09",
+     "product": "p5",
+     "language": "en",
+     "title": "Peak Performance Pack · Six daily supplements",
+     "text": "9 AM · the product that opens the day\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "09",
+     "product": "p6",
+     "language": "en",
+     "title": "GC Control · Low-sugar protein shake",
+     "text": "9 AM · the product that opens the day\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p1",
+     "language": "en",
+     "title": "EcoSense · MelaPower 9X · 9x concentrated detergent",
+     "text": "Noon · one frame between chores\n\nEcoSense · MelaPower 9X — 9x concentrated detergent\nOne cap instead of powder. Three enzymes, each aimed at protein, starch and dulling, lift stains into the wash water.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "12",
+     "product": "p2",
+     "language": "en",
+     "title": "EcoSense · Concentrated home care",
+     "text": "Noon · one frame between chores\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "12",
+     "product": "p3",
+     "language": "en",
+     "title": "Renew® · Intensive Skin Therapy",
+     "text": "Noon · one frame between chores\n\nRenew® — Intensive Skin Therapy\nWithin three minutes of a shower, a thin layer all over. Two clinical studies reported restoring the skin's moisture barrier 17x better than the leading brand.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "12",
+     "product": "p4",
+     "language": "en",
+     "title": "Pure™ Essential Oils · The oil that started it all",
+     "text": "Noon · one frame between chores\n\nPure™ Essential Oils — The oil that started it all\nTea tree — Melaleuca alternifolia — has run through the line since 1985. A drop in the palm, or two or three in the evening diffuser.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "12",
+     "product": "p5",
+     "language": "en",
+     "title": "Peak Performance Pack · Six daily supplements",
+     "text": "Noon · one frame between chores\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p6",
+     "language": "en",
+     "title": "GC Control · Low-sugar protein shake",
+     "text": "Noon · one frame between chores\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p1",
+     "language": "en",
+     "title": "EcoSense · MelaPower 9X · 9x concentrated detergent",
+     "text": "3 PM · the afternoon reset\n\nEcoSense · MelaPower 9X — 9x concentrated detergent\nOne cap instead of powder. Three enzymes, each aimed at protein, starch and dulling, lift stains into the wash water.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "15",
+     "product": "p2",
+     "language": "en",
+     "title": "EcoSense · Concentrated home care",
+     "text": "3 PM · the afternoon reset\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "15",
+     "product": "p3",
+     "language": "en",
+     "title": "Renew® · Intensive Skin Therapy",
+     "text": "3 PM · the afternoon reset\n\nRenew® — Intensive Skin Therapy\nWithin three minutes of a shower, a thin layer all over. Two clinical studies reported restoring the skin's moisture barrier 17x better than the leading brand.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "15",
+     "product": "p4",
+     "language": "en",
+     "title": "Pure™ Essential Oils · The oil that started it all",
+     "text": "3 PM · the afternoon reset\n\nPure™ Essential Oils — The oil that started it all\nTea tree — Melaleuca alternifolia — has run through the line since 1985. A drop in the palm, or two or three in the evening diffuser.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "15",
+     "product": "p5",
+     "language": "en",
+     "title": "Peak Performance Pack · Six daily supplements",
+     "text": "3 PM · the afternoon reset\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p6",
+     "language": "en",
+     "title": "GC Control · Low-sugar protein shake",
+     "text": "3 PM · the afternoon reset\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p1",
+     "language": "en",
+     "title": "EcoSense · MelaPower 9X · 9x concentrated detergent",
+     "text": "6 PM · the smell of home again\n\nEcoSense · MelaPower 9X — 9x concentrated detergent\nOne cap instead of powder. Three enzymes, each aimed at protein, starch and dulling, lift stains into the wash water.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "18",
+     "product": "p2",
+     "language": "en",
+     "title": "EcoSense · Concentrated home care",
+     "text": "6 PM · the smell of home again\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "18",
+     "product": "p3",
+     "language": "en",
+     "title": "Renew® · Intensive Skin Therapy",
+     "text": "6 PM · the smell of home again\n\nRenew® — Intensive Skin Therapy\nWithin three minutes of a shower, a thin layer all over. Two clinical studies reported restoring the skin's moisture barrier 17x better than the leading brand.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "18",
+     "product": "p4",
+     "language": "en",
+     "title": "Pure™ Essential Oils · The oil that started it all",
+     "text": "6 PM · the smell of home again\n\nPure™ Essential Oils — The oil that started it all\nTea tree — Melaleuca alternifolia — has run through the line since 1985. A drop in the palm, or two or three in the evening diffuser.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "18",
+     "product": "p5",
+     "language": "en",
+     "title": "Peak Performance Pack · Six daily supplements",
+     "text": "6 PM · the smell of home again\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p6",
+     "language": "en",
+     "title": "GC Control · Low-sugar protein shake",
+     "text": "6 PM · the smell of home again\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p1",
+     "language": "en",
+     "title": "EcoSense · MelaPower 9X · 9x concentrated detergent",
+     "text": "9 PM · the routine before sleep\n\nEcoSense · MelaPower 9X — 9x concentrated detergent\nOne cap instead of powder. Three enzymes, each aimed at protein, starch and dulling, lift stains into the wash water.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "21",
+     "product": "p2",
+     "language": "en",
+     "title": "EcoSense · Concentrated home care",
+     "text": "9 PM · the routine before sleep\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "21",
+     "product": "p3",
+     "language": "en",
+     "title": "Renew® · Intensive Skin Therapy",
+     "text": "9 PM · the routine before sleep\n\nRenew® — Intensive Skin Therapy\nWithin three minutes of a shower, a thin layer all over. Two clinical studies reported restoring the skin's moisture barrier 17x better than the leading brand.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "21",
+     "product": "p4",
+     "language": "en",
+     "title": "Pure™ Essential Oils · The oil that started it all",
+     "text": "9 PM · the routine before sleep\n\nPure™ Essential Oils — The oil that started it all\nTea tree — Melaleuca alternifolia — has run through the line since 1985. A drop in the palm, or two or three in the evening diffuser.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "21",
+     "product": "p5",
+     "language": "en",
+     "title": "Peak Performance Pack · Six daily supplements",
+     "text": "9 PM · the routine before sleep\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p6",
+     "language": "en",
+     "title": "GC Control · Low-sugar protein shake",
+     "text": "9 PM · the routine before sleep\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/en/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    }
+   ]
+  },
+  "ja": {
+   "label": "日本語",
+   "url": "https://taeguad1-crypto.github.io/Mela1/ja/",
+   "items": [
+    {
+     "slot": "09",
+     "product": "p1",
+     "language": "ja",
+     "title": "EcoSense · MelaPower 9X · 9倍濃縮洗濯洗剤",
+     "text": "朝9時・一日を始める製品\n\nEcoSense · MelaPower 9X — 9倍濃縮洗濯洗剤\n粉末の代わりに液体キャップ1つで、タンパク質・デンプン・色落ちそれぞれを狙った3種類の酵素が汚れを落とします。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "09",
+     "product": "p2",
+     "language": "ja",
+     "title": "EcoSense · 濃縮ホームクリーニング",
+     "text": "朝9時・一日を始める製品\n\nEcoSense — 濃縮ホームクリーニング\n濃縮洗浄剤1本でスプレー12本分です。植物由来・生分解性成分でキッチンとバスルームを軽く拭き取れます。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "09",
+     "product": "p3",
+     "language": "ja",
+     "title": "Renew® · インテンシブ スキン セラピー",
+     "text": "朝9時・一日を始める製品\n\nRenew® — インテンシブ スキン セラピー\nシャワー後3分以内に全身に薄く塗布します。臨床試験2回で、皮膚の保湿バリアが代表ブランドより17倍よく回復したと報告されています。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "09",
+     "product": "p4",
+     "language": "ja",
+     "title": "Pure™ Essential Oils · Melaleucaオイルから始まった香り",
+     "text": "朝9時・一日を始める製品\n\nPure™ Essential Oils — Melaleucaオイルから始まった香り\n1985年の最初の製品から続くティーツリー（Melaleuca）オイルです。手のひらに一滴、または夜のディフューザーに二、三滴お使いください。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "09",
+     "product": "p5",
+     "language": "ja",
+     "title": "Peak Performance Pack · 6種類のデイリーサプリメント",
+     "text": "朝9時・一日を始める製品\n\nPeak Performance Pack — 6種類のデイリーサプリメント\n朝食の横に1パック。フリーラジカルとバランスの取れた栄養を狙ったデイリールーティンです。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "09",
+     "product": "p6",
+     "language": "ja",
+     "title": "GC Control · 低糖質プロテインシェイク",
+     "text": "朝9時・一日を始める製品\n\nGC Control — 低糖質プロテインシェイク\n午後3時のおやつ代わりに1杯。56日間の臨床試験で、エネルギー・疲労・食欲の項目が改善されたと報告されています。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p1",
+     "language": "ja",
+     "title": "EcoSense · MelaPower 9X · 9倍濃縮洗濯洗剤",
+     "text": "昼12時・家事の合間のひとコマ\n\nEcoSense · MelaPower 9X — 9倍濃縮洗濯洗剤\n粉末の代わりに液体キャップ1つで、タンパク質・デンプン・色落ちそれぞれを狙った3種類の酵素が汚れを落とします。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "12",
+     "product": "p2",
+     "language": "ja",
+     "title": "EcoSense · 濃縮ホームクリーニング",
+     "text": "昼12時・家事の合間のひとコマ\n\nEcoSense — 濃縮ホームクリーニング\n濃縮洗浄剤1本でスプレー12本分です。植物由来・生分解性成分でキッチンとバスルームを軽く拭き取れます。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "12",
+     "product": "p3",
+     "language": "ja",
+     "title": "Renew® · インテンシブ スキン セラピー",
+     "text": "昼12時・家事の合間のひとコマ\n\nRenew® — インテンシブ スキン セラピー\nシャワー後3分以内に全身に薄く塗布します。臨床試験2回で、皮膚の保湿バリアが代表ブランドより17倍よく回復したと報告されています。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "12",
+     "product": "p4",
+     "language": "ja",
+     "title": "Pure™ Essential Oils · Melaleucaオイルから始まった香り",
+     "text": "昼12時・家事の合間のひとコマ\n\nPure™ Essential Oils — Melaleucaオイルから始まった香り\n1985年の最初の製品から続くティーツリー（Melaleuca）オイルです。手のひらに一滴、または夜のディフューザーに二、三滴お使いください。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "12",
+     "product": "p5",
+     "language": "ja",
+     "title": "Peak Performance Pack · 6種類のデイリーサプリメント",
+     "text": "昼12時・家事の合間のひとコマ\n\nPeak Performance Pack — 6種類のデイリーサプリメント\n朝食の横に1パック。フリーラジカルとバランスの取れた栄養を狙ったデイリールーティンです。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p6",
+     "language": "ja",
+     "title": "GC Control · 低糖質プロテインシェイク",
+     "text": "昼12時・家事の合間のひとコマ\n\nGC Control — 低糖質プロテインシェイク\n午後3時のおやつ代わりに1杯。56日間の臨床試験で、エネルギー・疲労・食欲の項目が改善されたと報告されています。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p1",
+     "language": "ja",
+     "title": "EcoSense · MelaPower 9X · 9倍濃縮洗濯洗剤",
+     "text": "午後3時・午後のリセット\n\nEcoSense · MelaPower 9X — 9倍濃縮洗濯洗剤\n粉末の代わりに液体キャップ1つで、タンパク質・デンプン・色落ちそれぞれを狙った3種類の酵素が汚れを落とします。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "15",
+     "product": "p2",
+     "language": "ja",
+     "title": "EcoSense · 濃縮ホームクリーニング",
+     "text": "午後3時・午後のリセット\n\nEcoSense — 濃縮ホームクリーニング\n濃縮洗浄剤1本でスプレー12本分です。植物由来・生分解性成分でキッチンとバスルームを軽く拭き取れます。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "15",
+     "product": "p3",
+     "language": "ja",
+     "title": "Renew® · インテンシブ スキン セラピー",
+     "text": "午後3時・午後のリセット\n\nRenew® — インテンシブ スキン セラピー\nシャワー後3分以内に全身に薄く塗布します。臨床試験2回で、皮膚の保湿バリアが代表ブランドより17倍よく回復したと報告されています。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "15",
+     "product": "p4",
+     "language": "ja",
+     "title": "Pure™ Essential Oils · Melaleucaオイルから始まった香り",
+     "text": "午後3時・午後のリセット\n\nPure™ Essential Oils — Melaleucaオイルから始まった香り\n1985年の最初の製品から続くティーツリー（Melaleuca）オイルです。手のひらに一滴、または夜のディフューザーに二、三滴お使いください。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "15",
+     "product": "p5",
+     "language": "ja",
+     "title": "Peak Performance Pack · 6種類のデイリーサプリメント",
+     "text": "午後3時・午後のリセット\n\nPeak Performance Pack — 6種類のデイリーサプリメント\n朝食の横に1パック。フリーラジカルとバランスの取れた栄養を狙ったデイリールーティンです。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p6",
+     "language": "ja",
+     "title": "GC Control · 低糖質プロテインシェイク",
+     "text": "午後3時・午後のリセット\n\nGC Control — 低糖質プロテインシェイク\n午後3時のおやつ代わりに1杯。56日間の臨床試験で、エネルギー・疲労・食欲の項目が改善されたと報告されています。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p1",
+     "language": "ja",
+     "title": "EcoSense · MelaPower 9X · 9倍濃縮洗濯洗剤",
+     "text": "夕方6時・帰宅した家の香り\n\nEcoSense · MelaPower 9X — 9倍濃縮洗濯洗剤\n粉末の代わりに液体キャップ1つで、タンパク質・デンプン・色落ちそれぞれを狙った3種類の酵素が汚れを落とします。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "18",
+     "product": "p2",
+     "language": "ja",
+     "title": "EcoSense · 濃縮ホームクリーニング",
+     "text": "夕方6時・帰宅した家の香り\n\nEcoSense — 濃縮ホームクリーニング\n濃縮洗浄剤1本でスプレー12本分です。植物由来・生分解性成分でキッチンとバスルームを軽く拭き取れます。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "18",
+     "product": "p3",
+     "language": "ja",
+     "title": "Renew® · インテンシブ スキン セラピー",
+     "text": "夕方6時・帰宅した家の香り\n\nRenew® — インテンシブ スキン セラピー\nシャワー後3分以内に全身に薄く塗布します。臨床試験2回で、皮膚の保湿バリアが代表ブランドより17倍よく回復したと報告されています。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "18",
+     "product": "p4",
+     "language": "ja",
+     "title": "Pure™ Essential Oils · Melaleucaオイルから始まった香り",
+     "text": "夕方6時・帰宅した家の香り\n\nPure™ Essential Oils — Melaleucaオイルから始まった香り\n1985年の最初の製品から続くティーツリー（Melaleuca）オイルです。手のひらに一滴、または夜のディフューザーに二、三滴お使いください。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "18",
+     "product": "p5",
+     "language": "ja",
+     "title": "Peak Performance Pack · 6種類のデイリーサプリメント",
+     "text": "夕方6時・帰宅した家の香り\n\nPeak Performance Pack — 6種類のデイリーサプリメント\n朝食の横に1パック。フリーラジカルとバランスの取れた栄養を狙ったデイリールーティンです。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p6",
+     "language": "ja",
+     "title": "GC Control · 低糖質プロテインシェイク",
+     "text": "夕方6時・帰宅した家の香り\n\nGC Control — 低糖質プロテインシェイク\n午後3時のおやつ代わりに1杯。56日間の臨床試験で、エネルギー・疲労・食欲の項目が改善されたと報告されています。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p1",
+     "language": "ja",
+     "title": "EcoSense · MelaPower 9X · 9倍濃縮洗濯洗剤",
+     "text": "夜9時・就寝前のルーティン\n\nEcoSense · MelaPower 9X — 9倍濃縮洗濯洗剤\n粉末の代わりに液体キャップ1つで、タンパク質・デンプン・色落ちそれぞれを狙った3種類の酵素が汚れを落とします。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "21",
+     "product": "p2",
+     "language": "ja",
+     "title": "EcoSense · 濃縮ホームクリーニング",
+     "text": "夜9時・就寝前のルーティン\n\nEcoSense — 濃縮ホームクリーニング\n濃縮洗浄剤1本でスプレー12本分です。植物由来・生分解性成分でキッチンとバスルームを軽く拭き取れます。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "21",
+     "product": "p3",
+     "language": "ja",
+     "title": "Renew® · インテンシブ スキン セラピー",
+     "text": "夜9時・就寝前のルーティン\n\nRenew® — インテンシブ スキン セラピー\nシャワー後3分以内に全身に薄く塗布します。臨床試験2回で、皮膚の保湿バリアが代表ブランドより17倍よく回復したと報告されています。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "21",
+     "product": "p4",
+     "language": "ja",
+     "title": "Pure™ Essential Oils · Melaleucaオイルから始まった香り",
+     "text": "夜9時・就寝前のルーティン\n\nPure™ Essential Oils — Melaleucaオイルから始まった香り\n1985年の最初の製品から続くティーツリー（Melaleuca）オイルです。手のひらに一滴、または夜のディフューザーに二、三滴お使いください。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "21",
+     "product": "p5",
+     "language": "ja",
+     "title": "Peak Performance Pack · 6種類のデイリーサプリメント",
+     "text": "夜9時・就寝前のルーティン\n\nPeak Performance Pack — 6種類のデイリーサプリメント\n朝食の横に1パック。フリーラジカルとバランスの取れた栄養を狙ったデイリールーティンです。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p6",
+     "language": "ja",
+     "title": "GC Control · 低糖質プロテインシェイク",
+     "text": "夜9時・就寝前のルーティン\n\nGC Control — 低糖質プロテインシェイク\n午後3時のおやつ代わりに1杯。56日間の臨床試験で、エネルギー・疲労・食欲の項目が改善されたと報告されています。\n\n国と言語はコメント・プロフィールリンクでご確認ください。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ja/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    }
+   ]
+  },
+  "zhHant": {
+   "label": "繁體中文",
+   "url": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+   "items": [
+    {
+     "slot": "09",
+     "product": "p1",
+     "language": "zhHant",
+     "title": "EcoSense · MelaPower 9X · 9倍濃縮洗衣精",
+     "text": "早上 9 點 · 開啟一天的產品\n\nEcoSense · MelaPower 9X — 9倍濃縮洗衣精\n一顆液體洗衣精囊，輕鬆取代洗衣粉。三重酵素精準分解蛋白質、澱粉與色素污漬，讓衣物煥然一新。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "09",
+     "product": "p2",
+     "language": "zhHant",
+     "title": "EcoSense · 濃縮家居清潔",
+     "text": "早上 9 點 · 開啟一天的產品\n\nEcoSense — 濃縮家居清潔\n一瓶濃縮清潔劑可稀釋成 12 瓶噴霧裝用量。採用植物萃取、可生物分解成分，輕鬆淨化廚房與浴室。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "09",
+     "product": "p3",
+     "language": "zhHant",
+     "title": "Renew® · 深層修護肌膚療程",
+     "text": "早上 9 點 · 開啟一天的產品\n\nRenew® — 深層修護肌膚療程\n沐浴後 3 分鐘內薄塗全身。雙重臨床測試證實，修復肌膚保濕屏障的效能較領導品牌高出 17 倍。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "09",
+     "product": "p4",
+     "language": "zhHant",
+     "title": "Pure™ Essential Oils · 源自 Melaleuca 精油的純粹香氛",
+     "text": "早上 9 點 · 開啟一天的產品\n\nPure™ Essential Oils — 源自 Melaleuca 精油的純粹香氛\n自 1985 年首款產品以來延續的茶樹（Melaleuca）精油。掌心滴一滴，或晚間在擴香器加入兩三滴。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "09",
+     "product": "p5",
+     "language": "zhHant",
+     "title": "Peak Performance Pack · 六大每日營養補給",
+     "text": "早上 9 點 · 開啟一天的產品\n\nPeak Performance Pack — 六大每日營養補給\n早餐旁放一包。針對自由基防護與均衡營養設計的每日習慣。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "09",
+     "product": "p6",
+     "language": "zhHant",
+     "title": "GC Control · 低糖蛋白奶昔",
+     "text": "早上 9 點 · 開啟一天的產品\n\nGC Control — 低糖蛋白奶昔\n以一杯取代下午三點的點心。56天臨床試驗報告能量、疲勞、食慾等項目均有改善。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p1",
+     "language": "zhHant",
+     "title": "EcoSense · MelaPower 9X · 9倍濃縮洗衣精",
+     "text": "中午 12 點 · 家務間隙的一幕\n\nEcoSense · MelaPower 9X — 9倍濃縮洗衣精\n一顆液體洗衣精囊，輕鬆取代洗衣粉。三重酵素精準分解蛋白質、澱粉與色素污漬，讓衣物煥然一新。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "12",
+     "product": "p2",
+     "language": "zhHant",
+     "title": "EcoSense · 濃縮家居清潔",
+     "text": "中午 12 點 · 家務間隙的一幕\n\nEcoSense — 濃縮家居清潔\n一瓶濃縮清潔劑可稀釋成 12 瓶噴霧裝用量。採用植物萃取、可生物分解成分，輕鬆淨化廚房與浴室。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "12",
+     "product": "p3",
+     "language": "zhHant",
+     "title": "Renew® · 深層修護肌膚療程",
+     "text": "中午 12 點 · 家務間隙的一幕\n\nRenew® — 深層修護肌膚療程\n沐浴後 3 分鐘內薄塗全身。雙重臨床測試證實，修復肌膚保濕屏障的效能較領導品牌高出 17 倍。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "12",
+     "product": "p4",
+     "language": "zhHant",
+     "title": "Pure™ Essential Oils · 源自 Melaleuca 精油的純粹香氛",
+     "text": "中午 12 點 · 家務間隙的一幕\n\nPure™ Essential Oils — 源自 Melaleuca 精油的純粹香氛\n自 1985 年首款產品以來延續的茶樹（Melaleuca）精油。掌心滴一滴，或晚間在擴香器加入兩三滴。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "12",
+     "product": "p5",
+     "language": "zhHant",
+     "title": "Peak Performance Pack · 六大每日營養補給",
+     "text": "中午 12 點 · 家務間隙的一幕\n\nPeak Performance Pack — 六大每日營養補給\n早餐旁放一包。針對自由基防護與均衡營養設計的每日習慣。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p6",
+     "language": "zhHant",
+     "title": "GC Control · 低糖蛋白奶昔",
+     "text": "中午 12 點 · 家務間隙的一幕\n\nGC Control — 低糖蛋白奶昔\n以一杯取代下午三點的點心。56天臨床試驗報告能量、疲勞、食慾等項目均有改善。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p1",
+     "language": "zhHant",
+     "title": "EcoSense · MelaPower 9X · 9倍濃縮洗衣精",
+     "text": "下午 3 點 · 午後重置\n\nEcoSense · MelaPower 9X — 9倍濃縮洗衣精\n一顆液體洗衣精囊，輕鬆取代洗衣粉。三重酵素精準分解蛋白質、澱粉與色素污漬，讓衣物煥然一新。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "15",
+     "product": "p2",
+     "language": "zhHant",
+     "title": "EcoSense · 濃縮家居清潔",
+     "text": "下午 3 點 · 午後重置\n\nEcoSense — 濃縮家居清潔\n一瓶濃縮清潔劑可稀釋成 12 瓶噴霧裝用量。採用植物萃取、可生物分解成分，輕鬆淨化廚房與浴室。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "15",
+     "product": "p3",
+     "language": "zhHant",
+     "title": "Renew® · 深層修護肌膚療程",
+     "text": "下午 3 點 · 午後重置\n\nRenew® — 深層修護肌膚療程\n沐浴後 3 分鐘內薄塗全身。雙重臨床測試證實，修復肌膚保濕屏障的效能較領導品牌高出 17 倍。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "15",
+     "product": "p4",
+     "language": "zhHant",
+     "title": "Pure™ Essential Oils · 源自 Melaleuca 精油的純粹香氛",
+     "text": "下午 3 點 · 午後重置\n\nPure™ Essential Oils — 源自 Melaleuca 精油的純粹香氛\n自 1985 年首款產品以來延續的茶樹（Melaleuca）精油。掌心滴一滴，或晚間在擴香器加入兩三滴。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "15",
+     "product": "p5",
+     "language": "zhHant",
+     "title": "Peak Performance Pack · 六大每日營養補給",
+     "text": "下午 3 點 · 午後重置\n\nPeak Performance Pack — 六大每日營養補給\n早餐旁放一包。針對自由基防護與均衡營養設計的每日習慣。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p6",
+     "language": "zhHant",
+     "title": "GC Control · 低糖蛋白奶昔",
+     "text": "下午 3 點 · 午後重置\n\nGC Control — 低糖蛋白奶昔\n以一杯取代下午三點的點心。56天臨床試驗報告能量、疲勞、食慾等項目均有改善。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p1",
+     "language": "zhHant",
+     "title": "EcoSense · MelaPower 9X · 9倍濃縮洗衣精",
+     "text": "晚上 6 點 · 回家的味道\n\nEcoSense · MelaPower 9X — 9倍濃縮洗衣精\n一顆液體洗衣精囊，輕鬆取代洗衣粉。三重酵素精準分解蛋白質、澱粉與色素污漬，讓衣物煥然一新。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "18",
+     "product": "p2",
+     "language": "zhHant",
+     "title": "EcoSense · 濃縮家居清潔",
+     "text": "晚上 6 點 · 回家的味道\n\nEcoSense — 濃縮家居清潔\n一瓶濃縮清潔劑可稀釋成 12 瓶噴霧裝用量。採用植物萃取、可生物分解成分，輕鬆淨化廚房與浴室。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "18",
+     "product": "p3",
+     "language": "zhHant",
+     "title": "Renew® · 深層修護肌膚療程",
+     "text": "晚上 6 點 · 回家的味道\n\nRenew® — 深層修護肌膚療程\n沐浴後 3 分鐘內薄塗全身。雙重臨床測試證實，修復肌膚保濕屏障的效能較領導品牌高出 17 倍。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "18",
+     "product": "p4",
+     "language": "zhHant",
+     "title": "Pure™ Essential Oils · 源自 Melaleuca 精油的純粹香氛",
+     "text": "晚上 6 點 · 回家的味道\n\nPure™ Essential Oils — 源自 Melaleuca 精油的純粹香氛\n自 1985 年首款產品以來延續的茶樹（Melaleuca）精油。掌心滴一滴，或晚間在擴香器加入兩三滴。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "18",
+     "product": "p5",
+     "language": "zhHant",
+     "title": "Peak Performance Pack · 六大每日營養補給",
+     "text": "晚上 6 點 · 回家的味道\n\nPeak Performance Pack — 六大每日營養補給\n早餐旁放一包。針對自由基防護與均衡營養設計的每日習慣。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p6",
+     "language": "zhHant",
+     "title": "GC Control · 低糖蛋白奶昔",
+     "text": "晚上 6 點 · 回家的味道\n\nGC Control — 低糖蛋白奶昔\n以一杯取代下午三點的點心。56天臨床試驗報告能量、疲勞、食慾等項目均有改善。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p1",
+     "language": "zhHant",
+     "title": "EcoSense · MelaPower 9X · 9倍濃縮洗衣精",
+     "text": "晚上 9 點 · 睡前例行程序\n\nEcoSense · MelaPower 9X — 9倍濃縮洗衣精\n一顆液體洗衣精囊，輕鬆取代洗衣粉。三重酵素精準分解蛋白質、澱粉與色素污漬，讓衣物煥然一新。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "21",
+     "product": "p2",
+     "language": "zhHant",
+     "title": "EcoSense · 濃縮家居清潔",
+     "text": "晚上 9 點 · 睡前例行程序\n\nEcoSense — 濃縮家居清潔\n一瓶濃縮清潔劑可稀釋成 12 瓶噴霧裝用量。採用植物萃取、可生物分解成分，輕鬆淨化廚房與浴室。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "21",
+     "product": "p3",
+     "language": "zhHant",
+     "title": "Renew® · 深層修護肌膚療程",
+     "text": "晚上 9 點 · 睡前例行程序\n\nRenew® — 深層修護肌膚療程\n沐浴後 3 分鐘內薄塗全身。雙重臨床測試證實，修復肌膚保濕屏障的效能較領導品牌高出 17 倍。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "21",
+     "product": "p4",
+     "language": "zhHant",
+     "title": "Pure™ Essential Oils · 源自 Melaleuca 精油的純粹香氛",
+     "text": "晚上 9 點 · 睡前例行程序\n\nPure™ Essential Oils — 源自 Melaleuca 精油的純粹香氛\n自 1985 年首款產品以來延續的茶樹（Melaleuca）精油。掌心滴一滴，或晚間在擴香器加入兩三滴。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "21",
+     "product": "p5",
+     "language": "zhHant",
+     "title": "Peak Performance Pack · 六大每日營養補給",
+     "text": "晚上 9 點 · 睡前例行程序\n\nPeak Performance Pack — 六大每日營養補給\n早餐旁放一包。針對自由基防護與均衡營養設計的每日習慣。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p6",
+     "language": "zhHant",
+     "title": "GC Control · 低糖蛋白奶昔",
+     "text": "晚上 9 點 · 睡前例行程序\n\nGC Control — 低糖蛋白奶昔\n以一杯取代下午三點的點心。56天臨床試驗報告能量、疲勞、食慾等項目均有改善。\n\n請在留言或個人檔案連結查看國家與語言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-tw/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    }
+   ]
+  },
+  "zhHans": {
+   "label": "简体中文",
+   "url": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+   "items": [
+    {
+     "slot": "09",
+     "product": "p1",
+     "language": "zhHans",
+     "title": "EcoSense · MelaPower 9X · 9倍浓缩洗衣液",
+     "text": "上午 9 点 · 开启一天的产品\n\nEcoSense · MelaPower 9X — 9倍浓缩洗衣液\n一盖液体代替粉末。三种分别针对蛋白质、淀粉、褪色的酶分解污渍。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "09",
+     "product": "p2",
+     "language": "zhHans",
+     "title": "EcoSense · 浓缩家居清洁",
+     "text": "上午 9 点 · 开启一天的产品\n\nEcoSense — 浓缩家居清洁\n一瓶浓缩清洁剂相当于12瓶喷雾用量。采用植物源、可生物降解成分，轻松清洁厨房和浴室。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "09",
+     "product": "p3",
+     "language": "zhHans",
+     "title": "Renew® · 强效肌肤疗法",
+     "text": "上午 9 点 · 开启一天的产品\n\nRenew® — 强效肌肤疗法\n淋浴后3分钟内薄涂全身。两次临床测试显示，其修复皮肤保湿屏障的效果是代表品牌的17倍。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "09",
+     "product": "p4",
+     "language": "zhHans",
+     "title": "Pure™ Essential Oils · 源自Melaleuca油的香气",
+     "text": "上午 9 点 · 开启一天的产品\n\nPure™ Essential Oils — 源自Melaleuca油的香气\n自1985年首款产品以来延续的茶树(Melaleuca)油。手心一滴，或晚间香薰机两三滴。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "09",
+     "product": "p5",
+     "language": "zhHans",
+     "title": "Peak Performance Pack · 6种每日营养补充剂",
+     "text": "上午 9 点 · 开启一天的产品\n\nPeak Performance Pack — 6种每日营养补充剂\n早餐时一包。针对自由基与均衡营养的每日常规。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "09",
+     "product": "p6",
+     "language": "zhHans",
+     "title": "GC Control · 低糖蛋白奶昔",
+     "text": "上午 9 点 · 开启一天的产品\n\nGC Control — 低糖蛋白奶昔\n用一杯代替下午3点的加餐。56天临床试验报告显示精力、疲劳感、食欲等指标均有改善。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p1",
+     "language": "zhHans",
+     "title": "EcoSense · MelaPower 9X · 9倍浓缩洗衣液",
+     "text": "中午 12 点 · 家务间的瞬间\n\nEcoSense · MelaPower 9X — 9倍浓缩洗衣液\n一盖液体代替粉末。三种分别针对蛋白质、淀粉、褪色的酶分解污渍。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "12",
+     "product": "p2",
+     "language": "zhHans",
+     "title": "EcoSense · 浓缩家居清洁",
+     "text": "中午 12 点 · 家务间的瞬间\n\nEcoSense — 浓缩家居清洁\n一瓶浓缩清洁剂相当于12瓶喷雾用量。采用植物源、可生物降解成分，轻松清洁厨房和浴室。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "12",
+     "product": "p3",
+     "language": "zhHans",
+     "title": "Renew® · 强效肌肤疗法",
+     "text": "中午 12 点 · 家务间的瞬间\n\nRenew® — 强效肌肤疗法\n淋浴后3分钟内薄涂全身。两次临床测试显示，其修复皮肤保湿屏障的效果是代表品牌的17倍。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "12",
+     "product": "p4",
+     "language": "zhHans",
+     "title": "Pure™ Essential Oils · 源自Melaleuca油的香气",
+     "text": "中午 12 点 · 家务间的瞬间\n\nPure™ Essential Oils — 源自Melaleuca油的香气\n自1985年首款产品以来延续的茶树(Melaleuca)油。手心一滴，或晚间香薰机两三滴。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "12",
+     "product": "p5",
+     "language": "zhHans",
+     "title": "Peak Performance Pack · 6种每日营养补充剂",
+     "text": "中午 12 点 · 家务间的瞬间\n\nPeak Performance Pack — 6种每日营养补充剂\n早餐时一包。针对自由基与均衡营养的每日常规。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p6",
+     "language": "zhHans",
+     "title": "GC Control · 低糖蛋白奶昔",
+     "text": "中午 12 点 · 家务间的瞬间\n\nGC Control — 低糖蛋白奶昔\n用一杯代替下午3点的加餐。56天临床试验报告显示精力、疲劳感、食欲等指标均有改善。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p1",
+     "language": "zhHans",
+     "title": "EcoSense · MelaPower 9X · 9倍浓缩洗衣液",
+     "text": "下午 3 点 · 下午的重置\n\nEcoSense · MelaPower 9X — 9倍浓缩洗衣液\n一盖液体代替粉末。三种分别针对蛋白质、淀粉、褪色的酶分解污渍。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "15",
+     "product": "p2",
+     "language": "zhHans",
+     "title": "EcoSense · 浓缩家居清洁",
+     "text": "下午 3 点 · 下午的重置\n\nEcoSense — 浓缩家居清洁\n一瓶浓缩清洁剂相当于12瓶喷雾用量。采用植物源、可生物降解成分，轻松清洁厨房和浴室。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "15",
+     "product": "p3",
+     "language": "zhHans",
+     "title": "Renew® · 强效肌肤疗法",
+     "text": "下午 3 点 · 下午的重置\n\nRenew® — 强效肌肤疗法\n淋浴后3分钟内薄涂全身。两次临床测试显示，其修复皮肤保湿屏障的效果是代表品牌的17倍。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "15",
+     "product": "p4",
+     "language": "zhHans",
+     "title": "Pure™ Essential Oils · 源自Melaleuca油的香气",
+     "text": "下午 3 点 · 下午的重置\n\nPure™ Essential Oils — 源自Melaleuca油的香气\n自1985年首款产品以来延续的茶树(Melaleuca)油。手心一滴，或晚间香薰机两三滴。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "15",
+     "product": "p5",
+     "language": "zhHans",
+     "title": "Peak Performance Pack · 6种每日营养补充剂",
+     "text": "下午 3 点 · 下午的重置\n\nPeak Performance Pack — 6种每日营养补充剂\n早餐时一包。针对自由基与均衡营养的每日常规。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p6",
+     "language": "zhHans",
+     "title": "GC Control · 低糖蛋白奶昔",
+     "text": "下午 3 点 · 下午的重置\n\nGC Control — 低糖蛋白奶昔\n用一杯代替下午3点的加餐。56天临床试验报告显示精力、疲劳感、食欲等指标均有改善。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p1",
+     "language": "zhHans",
+     "title": "EcoSense · MelaPower 9X · 9倍浓缩洗衣液",
+     "text": "晚上 6 点 · 回家的味道\n\nEcoSense · MelaPower 9X — 9倍浓缩洗衣液\n一盖液体代替粉末。三种分别针对蛋白质、淀粉、褪色的酶分解污渍。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "18",
+     "product": "p2",
+     "language": "zhHans",
+     "title": "EcoSense · 浓缩家居清洁",
+     "text": "晚上 6 点 · 回家的味道\n\nEcoSense — 浓缩家居清洁\n一瓶浓缩清洁剂相当于12瓶喷雾用量。采用植物源、可生物降解成分，轻松清洁厨房和浴室。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "18",
+     "product": "p3",
+     "language": "zhHans",
+     "title": "Renew® · 强效肌肤疗法",
+     "text": "晚上 6 点 · 回家的味道\n\nRenew® — 强效肌肤疗法\n淋浴后3分钟内薄涂全身。两次临床测试显示，其修复皮肤保湿屏障的效果是代表品牌的17倍。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "18",
+     "product": "p4",
+     "language": "zhHans",
+     "title": "Pure™ Essential Oils · 源自Melaleuca油的香气",
+     "text": "晚上 6 点 · 回家的味道\n\nPure™ Essential Oils — 源自Melaleuca油的香气\n自1985年首款产品以来延续的茶树(Melaleuca)油。手心一滴，或晚间香薰机两三滴。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "18",
+     "product": "p5",
+     "language": "zhHans",
+     "title": "Peak Performance Pack · 6种每日营养补充剂",
+     "text": "晚上 6 点 · 回家的味道\n\nPeak Performance Pack — 6种每日营养补充剂\n早餐时一包。针对自由基与均衡营养的每日常规。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p6",
+     "language": "zhHans",
+     "title": "GC Control · 低糖蛋白奶昔",
+     "text": "晚上 6 点 · 回家的味道\n\nGC Control — 低糖蛋白奶昔\n用一杯代替下午3点的加餐。56天临床试验报告显示精力、疲劳感、食欲等指标均有改善。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p1",
+     "language": "zhHans",
+     "title": "EcoSense · MelaPower 9X · 9倍浓缩洗衣液",
+     "text": "晚上 9 点 · 睡前的例行\n\nEcoSense · MelaPower 9X — 9倍浓缩洗衣液\n一盖液体代替粉末。三种分别针对蛋白质、淀粉、褪色的酶分解污渍。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "21",
+     "product": "p2",
+     "language": "zhHans",
+     "title": "EcoSense · 浓缩家居清洁",
+     "text": "晚上 9 点 · 睡前的例行\n\nEcoSense — 浓缩家居清洁\n一瓶浓缩清洁剂相当于12瓶喷雾用量。采用植物源、可生物降解成分，轻松清洁厨房和浴室。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "21",
+     "product": "p3",
+     "language": "zhHans",
+     "title": "Renew® · 强效肌肤疗法",
+     "text": "晚上 9 点 · 睡前的例行\n\nRenew® — 强效肌肤疗法\n淋浴后3分钟内薄涂全身。两次临床测试显示，其修复皮肤保湿屏障的效果是代表品牌的17倍。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "21",
+     "product": "p4",
+     "language": "zhHans",
+     "title": "Pure™ Essential Oils · 源自Melaleuca油的香气",
+     "text": "晚上 9 点 · 睡前的例行\n\nPure™ Essential Oils — 源自Melaleuca油的香气\n自1985年首款产品以来延续的茶树(Melaleuca)油。手心一滴，或晚间香薰机两三滴。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "21",
+     "product": "p5",
+     "language": "zhHans",
+     "title": "Peak Performance Pack · 6种每日营养补充剂",
+     "text": "晚上 9 点 · 睡前的例行\n\nPeak Performance Pack — 6种每日营养补充剂\n早餐时一包。针对自由基与均衡营养的每日常规。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p6",
+     "language": "zhHans",
+     "title": "GC Control · 低糖蛋白奶昔",
+     "text": "晚上 9 点 · 睡前的例行\n\nGC Control — 低糖蛋白奶昔\n用一杯代替下午3点的加餐。56天临床试验报告显示精力、疲劳感、食欲等指标均有改善。\n\n请在评论或个人资料链接中查看国家和语言。",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/zh-cn/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    }
+   ]
+  },
+  "es": {
+   "label": "Español",
+   "url": "https://taeguad1-crypto.github.io/Mela1/es/",
+   "items": [
+    {
+     "slot": "09",
+     "product": "p1",
+     "language": "es",
+     "title": "EcoSense · MelaPower 9X · Detergente concentrado 9 veces",
+     "text": "9 a.m. · Producto que abre el día\n\nEcoSense · MelaPower 9X — Detergente concentrado 9 veces\nUna cápsula líquida en lugar de polvo. Tres enzimas, cada una dirigida a proteínas, almidón y coloración, eliminan las manchas.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "09",
+     "product": "p2",
+     "language": "es",
+     "title": "EcoSense · Limpieza del hogar concentrada",
+     "text": "9 a.m. · Producto que abre el día\n\nEcoSense — Limpieza del hogar concentrada\nUna botella de limpiador concentrado equivale a 12 botellas de spray. Con ingredientes de origen vegetal y biodegradables, limpia suavemente la cocina y el baño.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "09",
+     "product": "p3",
+     "language": "es",
+     "title": "Renew® · Terapia intensiva para la piel",
+     "text": "9 a.m. · Producto que abre el día\n\nRenew® — Terapia intensiva para la piel\nAplica una capa ligera en todo tu cuerpo en los tres minutos posteriores a la ducha. En dos estudios clínicos se reportó que la barrera de hidratación de la piel se recupera 17 veces mejor que la de la marca líder.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "09",
+     "product": "p4",
+     "language": "es",
+     "title": "Pure™ Aceites esenciales · Fragancia que nace del aceite de Melaleuca",
+     "text": "9 a.m. · Producto que abre el día\n\nPure™ Aceites esenciales — Fragancia que nace del aceite de Melaleuca\nAceite de árbol de té (Melaleuca) que ha estado presente desde nuestro primer producto en 1985. Una gota en la palma de la mano, o dos o tres gotas en el difusor nocturno.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "09",
+     "product": "p5",
+     "language": "es",
+     "title": "Peak Performance Pack · Seis suplementos diarios",
+     "text": "9 a.m. · Producto que abre el día\n\nPeak Performance Pack — Seis suplementos diarios\nUn paquete junto al desayuno. Es una rutina diaria enfocada en los radicales libres y una nutrición equilibrada.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "09",
+     "product": "p6",
+     "language": "es",
+     "title": "GC Control · Batido de proteína bajo en azúcar",
+     "text": "9 a.m. · Producto que abre el día\n\nGC Control — Batido de proteína bajo en azúcar\nUna taza en lugar del tentempié de las 3 p.m. En un estudio clínico de 56 días se observó una mejora en energía, fatiga y apetito.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p1",
+     "language": "es",
+     "title": "EcoSense · MelaPower 9X · Detergente concentrado 9 veces",
+     "text": "12 p.m. · Un momento entre las tareas del hogar\n\nEcoSense · MelaPower 9X — Detergente concentrado 9 veces\nUna cápsula líquida en lugar de polvo. Tres enzimas, cada una dirigida a proteínas, almidón y coloración, eliminan las manchas.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "12",
+     "product": "p2",
+     "language": "es",
+     "title": "EcoSense · Limpieza del hogar concentrada",
+     "text": "12 p.m. · Un momento entre las tareas del hogar\n\nEcoSense — Limpieza del hogar concentrada\nUna botella de limpiador concentrado equivale a 12 botellas de spray. Con ingredientes de origen vegetal y biodegradables, limpia suavemente la cocina y el baño.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "12",
+     "product": "p3",
+     "language": "es",
+     "title": "Renew® · Terapia intensiva para la piel",
+     "text": "12 p.m. · Un momento entre las tareas del hogar\n\nRenew® — Terapia intensiva para la piel\nAplica una capa ligera en todo tu cuerpo en los tres minutos posteriores a la ducha. En dos estudios clínicos se reportó que la barrera de hidratación de la piel se recupera 17 veces mejor que la de la marca líder.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "12",
+     "product": "p4",
+     "language": "es",
+     "title": "Pure™ Aceites esenciales · Fragancia que nace del aceite de Melaleuca",
+     "text": "12 p.m. · Un momento entre las tareas del hogar\n\nPure™ Aceites esenciales — Fragancia que nace del aceite de Melaleuca\nAceite de árbol de té (Melaleuca) que ha estado presente desde nuestro primer producto en 1985. Una gota en la palma de la mano, o dos o tres gotas en el difusor nocturno.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "12",
+     "product": "p5",
+     "language": "es",
+     "title": "Peak Performance Pack · Seis suplementos diarios",
+     "text": "12 p.m. · Un momento entre las tareas del hogar\n\nPeak Performance Pack — Seis suplementos diarios\nUn paquete junto al desayuno. Es una rutina diaria enfocada en los radicales libres y una nutrición equilibrada.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p6",
+     "language": "es",
+     "title": "GC Control · Batido de proteína bajo en azúcar",
+     "text": "12 p.m. · Un momento entre las tareas del hogar\n\nGC Control — Batido de proteína bajo en azúcar\nUna taza en lugar del tentempié de las 3 p.m. En un estudio clínico de 56 días se observó una mejora en energía, fatiga y apetito.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p1",
+     "language": "es",
+     "title": "EcoSense · MelaPower 9X · Detergente concentrado 9 veces",
+     "text": "3 p.m. · Reinicio de la tarde\n\nEcoSense · MelaPower 9X — Detergente concentrado 9 veces\nUna cápsula líquida en lugar de polvo. Tres enzimas, cada una dirigida a proteínas, almidón y coloración, eliminan las manchas.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "15",
+     "product": "p2",
+     "language": "es",
+     "title": "EcoSense · Limpieza del hogar concentrada",
+     "text": "3 p.m. · Reinicio de la tarde\n\nEcoSense — Limpieza del hogar concentrada\nUna botella de limpiador concentrado equivale a 12 botellas de spray. Con ingredientes de origen vegetal y biodegradables, limpia suavemente la cocina y el baño.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "15",
+     "product": "p3",
+     "language": "es",
+     "title": "Renew® · Terapia intensiva para la piel",
+     "text": "3 p.m. · Reinicio de la tarde\n\nRenew® — Terapia intensiva para la piel\nAplica una capa ligera en todo tu cuerpo en los tres minutos posteriores a la ducha. En dos estudios clínicos se reportó que la barrera de hidratación de la piel se recupera 17 veces mejor que la de la marca líder.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "15",
+     "product": "p4",
+     "language": "es",
+     "title": "Pure™ Aceites esenciales · Fragancia que nace del aceite de Melaleuca",
+     "text": "3 p.m. · Reinicio de la tarde\n\nPure™ Aceites esenciales — Fragancia que nace del aceite de Melaleuca\nAceite de árbol de té (Melaleuca) que ha estado presente desde nuestro primer producto en 1985. Una gota en la palma de la mano, o dos o tres gotas en el difusor nocturno.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "15",
+     "product": "p5",
+     "language": "es",
+     "title": "Peak Performance Pack · Seis suplementos diarios",
+     "text": "3 p.m. · Reinicio de la tarde\n\nPeak Performance Pack — Seis suplementos diarios\nUn paquete junto al desayuno. Es una rutina diaria enfocada en los radicales libres y una nutrición equilibrada.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p6",
+     "language": "es",
+     "title": "GC Control · Batido de proteína bajo en azúcar",
+     "text": "3 p.m. · Reinicio de la tarde\n\nGC Control — Batido de proteína bajo en azúcar\nUna taza en lugar del tentempié de las 3 p.m. En un estudio clínico de 56 días se observó una mejora en energía, fatiga y apetito.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p1",
+     "language": "es",
+     "title": "EcoSense · MelaPower 9X · Detergente concentrado 9 veces",
+     "text": "6 p.m. · El aroma del hogar al volver\n\nEcoSense · MelaPower 9X — Detergente concentrado 9 veces\nUna cápsula líquida en lugar de polvo. Tres enzimas, cada una dirigida a proteínas, almidón y coloración, eliminan las manchas.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "18",
+     "product": "p2",
+     "language": "es",
+     "title": "EcoSense · Limpieza del hogar concentrada",
+     "text": "6 p.m. · El aroma del hogar al volver\n\nEcoSense — Limpieza del hogar concentrada\nUna botella de limpiador concentrado equivale a 12 botellas de spray. Con ingredientes de origen vegetal y biodegradables, limpia suavemente la cocina y el baño.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "18",
+     "product": "p3",
+     "language": "es",
+     "title": "Renew® · Terapia intensiva para la piel",
+     "text": "6 p.m. · El aroma del hogar al volver\n\nRenew® — Terapia intensiva para la piel\nAplica una capa ligera en todo tu cuerpo en los tres minutos posteriores a la ducha. En dos estudios clínicos se reportó que la barrera de hidratación de la piel se recupera 17 veces mejor que la de la marca líder.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "18",
+     "product": "p4",
+     "language": "es",
+     "title": "Pure™ Aceites esenciales · Fragancia que nace del aceite de Melaleuca",
+     "text": "6 p.m. · El aroma del hogar al volver\n\nPure™ Aceites esenciales — Fragancia que nace del aceite de Melaleuca\nAceite de árbol de té (Melaleuca) que ha estado presente desde nuestro primer producto en 1985. Una gota en la palma de la mano, o dos o tres gotas en el difusor nocturno.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "18",
+     "product": "p5",
+     "language": "es",
+     "title": "Peak Performance Pack · Seis suplementos diarios",
+     "text": "6 p.m. · El aroma del hogar al volver\n\nPeak Performance Pack — Seis suplementos diarios\nUn paquete junto al desayuno. Es una rutina diaria enfocada en los radicales libres y una nutrición equilibrada.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p6",
+     "language": "es",
+     "title": "GC Control · Batido de proteína bajo en azúcar",
+     "text": "6 p.m. · El aroma del hogar al volver\n\nGC Control — Batido de proteína bajo en azúcar\nUna taza en lugar del tentempié de las 3 p.m. En un estudio clínico de 56 días se observó una mejora en energía, fatiga y apetito.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p1",
+     "language": "es",
+     "title": "EcoSense · MelaPower 9X · Detergente concentrado 9 veces",
+     "text": "9 p.m. · Rutina antes de dormir\n\nEcoSense · MelaPower 9X — Detergente concentrado 9 veces\nUna cápsula líquida en lugar de polvo. Tres enzimas, cada una dirigida a proteínas, almidón y coloración, eliminan las manchas.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "21",
+     "product": "p2",
+     "language": "es",
+     "title": "EcoSense · Limpieza del hogar concentrada",
+     "text": "9 p.m. · Rutina antes de dormir\n\nEcoSense — Limpieza del hogar concentrada\nUna botella de limpiador concentrado equivale a 12 botellas de spray. Con ingredientes de origen vegetal y biodegradables, limpia suavemente la cocina y el baño.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "21",
+     "product": "p3",
+     "language": "es",
+     "title": "Renew® · Terapia intensiva para la piel",
+     "text": "9 p.m. · Rutina antes de dormir\n\nRenew® — Terapia intensiva para la piel\nAplica una capa ligera en todo tu cuerpo en los tres minutos posteriores a la ducha. En dos estudios clínicos se reportó que la barrera de hidratación de la piel se recupera 17 veces mejor que la de la marca líder.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "21",
+     "product": "p4",
+     "language": "es",
+     "title": "Pure™ Aceites esenciales · Fragancia que nace del aceite de Melaleuca",
+     "text": "9 p.m. · Rutina antes de dormir\n\nPure™ Aceites esenciales — Fragancia que nace del aceite de Melaleuca\nAceite de árbol de té (Melaleuca) que ha estado presente desde nuestro primer producto en 1985. Una gota en la palma de la mano, o dos o tres gotas en el difusor nocturno.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "21",
+     "product": "p5",
+     "language": "es",
+     "title": "Peak Performance Pack · Seis suplementos diarios",
+     "text": "9 p.m. · Rutina antes de dormir\n\nPeak Performance Pack — Seis suplementos diarios\nUn paquete junto al desayuno. Es una rutina diaria enfocada en los radicales libres y una nutrición equilibrada.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p6",
+     "language": "es",
+     "title": "GC Control · Batido de proteína bajo en azúcar",
+     "text": "9 p.m. · Rutina antes de dormir\n\nGC Control — Batido de proteína bajo en azúcar\nUna taza en lugar del tentempié de las 3 p.m. En un estudio clínico de 56 días se observó una mejora en energía, fatiga y apetito.\n\nVerifica el país y el idioma en los comentarios o en el enlace del perfil.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/es/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    }
+   ]
+  },
+  "de": {
+   "label": "Deutsch",
+   "url": "https://taeguad1-crypto.github.io/Mela1/de/",
+   "items": [
+    {
+     "slot": "09",
+     "product": "p1",
+     "language": "de",
+     "title": "EcoSense · MelaPower 9X · 9‑fach konzentriertes Waschmittel",
+     "text": "9 AM · the product that opens the day\n\nEcoSense · MelaPower 9X — 9‑fach konzentriertes Waschmittel\nEin einziger Flüssigkeitskapsel ersetzt das Pulver. Drei Enzyme, jeweils auf Protein‑, Stärke‑ und Farbstoffflecken ausgerichtet, lösen die Verschmutzungen.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "09",
+     "product": "p2",
+     "language": "de",
+     "title": "EcoSense · Konzentrationsreiniger für den Haushalt",
+     "text": "9 AM · the product that opens the day\n\nEcoSense — Konzentrationsreiniger für den Haushalt\nEine Flasche des konzentrierten Reinigers entspricht 12 Sprühflaschen. Pflanzliche, biologisch abbaubare Inhaltsstoffe ermöglichen eine leichte Reinigung von Küche und Bad.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "09",
+     "product": "p3",
+     "language": "de",
+     "title": "Renew® · Intensive Hauttherapie",
+     "text": "9 AM · the product that opens the day\n\nRenew® — Intensive Hauttherapie\nInnerhalb von 3 Minuten nach dem Duschen dünn auf den gesamten Körper auftragen. In zwei klinischen Studien wurde berichtet, dass die Hautfeuchtigkeitsbarriere 17‑mal besser wiederhergestellt wird als bei führenden Marken.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "09",
+     "product": "p4",
+     "language": "de",
+     "title": "Pure™ Essential Oils · Ein Duft, der mit Melaleuca‑Ölen beginnt",
+     "text": "9 AM · the product that opens the day\n\nPure™ Essential Oils — Ein Duft, der mit Melaleuca‑Ölen beginnt\nSeit dem ersten Produkt im Jahr 1985 das Teebaum‑ (Melaleuca‑) Öl. Ein Tropfen auf die Handfläche oder zwei bis drei Tropfen im Abenddiffusor.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "09",
+     "product": "p5",
+     "language": "de",
+     "title": "Peak Performance Pack · 6 tägliche Nahrungsergänzungsmittel",
+     "text": "9 AM · the product that opens the day\n\nPeak Performance Pack — 6 tägliche Nahrungsergänzungsmittel\nEin Päckchen neben dem Frühstück. Eine tägliche Routine, die freie Radikale und ausgewogene Ernährung gezielt anspricht.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "09",
+     "product": "p6",
+     "language": "de",
+     "title": "GC Control · Proteinshake mit niedrigem Zuckergehalt",
+     "text": "9 AM · the product that opens the day\n\nGC Control — Proteinshake mit niedrigem Zuckergehalt\nEin Glas anstelle des Nachmittags‑Snacks um 15 Uhr. In einer 56‑tägigen klinischen Studie wurden Verbesserungen bei Energie, Müdigkeit und Appetit festgestellt.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p1",
+     "language": "de",
+     "title": "EcoSense · MelaPower 9X · 9‑fach konzentriertes Waschmittel",
+     "text": "Noon · one frame between chores\n\nEcoSense · MelaPower 9X — 9‑fach konzentriertes Waschmittel\nEin einziger Flüssigkeitskapsel ersetzt das Pulver. Drei Enzyme, jeweils auf Protein‑, Stärke‑ und Farbstoffflecken ausgerichtet, lösen die Verschmutzungen.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "12",
+     "product": "p2",
+     "language": "de",
+     "title": "EcoSense · Konzentrationsreiniger für den Haushalt",
+     "text": "Noon · one frame between chores\n\nEcoSense — Konzentrationsreiniger für den Haushalt\nEine Flasche des konzentrierten Reinigers entspricht 12 Sprühflaschen. Pflanzliche, biologisch abbaubare Inhaltsstoffe ermöglichen eine leichte Reinigung von Küche und Bad.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "12",
+     "product": "p3",
+     "language": "de",
+     "title": "Renew® · Intensive Hauttherapie",
+     "text": "Noon · one frame between chores\n\nRenew® — Intensive Hauttherapie\nInnerhalb von 3 Minuten nach dem Duschen dünn auf den gesamten Körper auftragen. In zwei klinischen Studien wurde berichtet, dass die Hautfeuchtigkeitsbarriere 17‑mal besser wiederhergestellt wird als bei führenden Marken.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "12",
+     "product": "p4",
+     "language": "de",
+     "title": "Pure™ Essential Oils · Ein Duft, der mit Melaleuca‑Ölen beginnt",
+     "text": "Noon · one frame between chores\n\nPure™ Essential Oils — Ein Duft, der mit Melaleuca‑Ölen beginnt\nSeit dem ersten Produkt im Jahr 1985 das Teebaum‑ (Melaleuca‑) Öl. Ein Tropfen auf die Handfläche oder zwei bis drei Tropfen im Abenddiffusor.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "12",
+     "product": "p5",
+     "language": "de",
+     "title": "Peak Performance Pack · 6 tägliche Nahrungsergänzungsmittel",
+     "text": "Noon · one frame between chores\n\nPeak Performance Pack — 6 tägliche Nahrungsergänzungsmittel\nEin Päckchen neben dem Frühstück. Eine tägliche Routine, die freie Radikale und ausgewogene Ernährung gezielt anspricht.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p6",
+     "language": "de",
+     "title": "GC Control · Proteinshake mit niedrigem Zuckergehalt",
+     "text": "Noon · one frame between chores\n\nGC Control — Proteinshake mit niedrigem Zuckergehalt\nEin Glas anstelle des Nachmittags‑Snacks um 15 Uhr. In einer 56‑tägigen klinischen Studie wurden Verbesserungen bei Energie, Müdigkeit und Appetit festgestellt.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p1",
+     "language": "de",
+     "title": "EcoSense · MelaPower 9X · 9‑fach konzentriertes Waschmittel",
+     "text": "3 PM · the afternoon reset\n\nEcoSense · MelaPower 9X — 9‑fach konzentriertes Waschmittel\nEin einziger Flüssigkeitskapsel ersetzt das Pulver. Drei Enzyme, jeweils auf Protein‑, Stärke‑ und Farbstoffflecken ausgerichtet, lösen die Verschmutzungen.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "15",
+     "product": "p2",
+     "language": "de",
+     "title": "EcoSense · Konzentrationsreiniger für den Haushalt",
+     "text": "3 PM · the afternoon reset\n\nEcoSense — Konzentrationsreiniger für den Haushalt\nEine Flasche des konzentrierten Reinigers entspricht 12 Sprühflaschen. Pflanzliche, biologisch abbaubare Inhaltsstoffe ermöglichen eine leichte Reinigung von Küche und Bad.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "15",
+     "product": "p3",
+     "language": "de",
+     "title": "Renew® · Intensive Hauttherapie",
+     "text": "3 PM · the afternoon reset\n\nRenew® — Intensive Hauttherapie\nInnerhalb von 3 Minuten nach dem Duschen dünn auf den gesamten Körper auftragen. In zwei klinischen Studien wurde berichtet, dass die Hautfeuchtigkeitsbarriere 17‑mal besser wiederhergestellt wird als bei führenden Marken.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "15",
+     "product": "p4",
+     "language": "de",
+     "title": "Pure™ Essential Oils · Ein Duft, der mit Melaleuca‑Ölen beginnt",
+     "text": "3 PM · the afternoon reset\n\nPure™ Essential Oils — Ein Duft, der mit Melaleuca‑Ölen beginnt\nSeit dem ersten Produkt im Jahr 1985 das Teebaum‑ (Melaleuca‑) Öl. Ein Tropfen auf die Handfläche oder zwei bis drei Tropfen im Abenddiffusor.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "15",
+     "product": "p5",
+     "language": "de",
+     "title": "Peak Performance Pack · 6 tägliche Nahrungsergänzungsmittel",
+     "text": "3 PM · the afternoon reset\n\nPeak Performance Pack — 6 tägliche Nahrungsergänzungsmittel\nEin Päckchen neben dem Frühstück. Eine tägliche Routine, die freie Radikale und ausgewogene Ernährung gezielt anspricht.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p6",
+     "language": "de",
+     "title": "GC Control · Proteinshake mit niedrigem Zuckergehalt",
+     "text": "3 PM · the afternoon reset\n\nGC Control — Proteinshake mit niedrigem Zuckergehalt\nEin Glas anstelle des Nachmittags‑Snacks um 15 Uhr. In einer 56‑tägigen klinischen Studie wurden Verbesserungen bei Energie, Müdigkeit und Appetit festgestellt.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p1",
+     "language": "de",
+     "title": "EcoSense · MelaPower 9X · 9‑fach konzentriertes Waschmittel",
+     "text": "6 PM · the smell of home again\n\nEcoSense · MelaPower 9X — 9‑fach konzentriertes Waschmittel\nEin einziger Flüssigkeitskapsel ersetzt das Pulver. Drei Enzyme, jeweils auf Protein‑, Stärke‑ und Farbstoffflecken ausgerichtet, lösen die Verschmutzungen.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "18",
+     "product": "p2",
+     "language": "de",
+     "title": "EcoSense · Konzentrationsreiniger für den Haushalt",
+     "text": "6 PM · the smell of home again\n\nEcoSense — Konzentrationsreiniger für den Haushalt\nEine Flasche des konzentrierten Reinigers entspricht 12 Sprühflaschen. Pflanzliche, biologisch abbaubare Inhaltsstoffe ermöglichen eine leichte Reinigung von Küche und Bad.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "18",
+     "product": "p3",
+     "language": "de",
+     "title": "Renew® · Intensive Hauttherapie",
+     "text": "6 PM · the smell of home again\n\nRenew® — Intensive Hauttherapie\nInnerhalb von 3 Minuten nach dem Duschen dünn auf den gesamten Körper auftragen. In zwei klinischen Studien wurde berichtet, dass die Hautfeuchtigkeitsbarriere 17‑mal besser wiederhergestellt wird als bei führenden Marken.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "18",
+     "product": "p4",
+     "language": "de",
+     "title": "Pure™ Essential Oils · Ein Duft, der mit Melaleuca‑Ölen beginnt",
+     "text": "6 PM · the smell of home again\n\nPure™ Essential Oils — Ein Duft, der mit Melaleuca‑Ölen beginnt\nSeit dem ersten Produkt im Jahr 1985 das Teebaum‑ (Melaleuca‑) Öl. Ein Tropfen auf die Handfläche oder zwei bis drei Tropfen im Abenddiffusor.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "18",
+     "product": "p5",
+     "language": "de",
+     "title": "Peak Performance Pack · 6 tägliche Nahrungsergänzungsmittel",
+     "text": "6 PM · the smell of home again\n\nPeak Performance Pack — 6 tägliche Nahrungsergänzungsmittel\nEin Päckchen neben dem Frühstück. Eine tägliche Routine, die freie Radikale und ausgewogene Ernährung gezielt anspricht.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p6",
+     "language": "de",
+     "title": "GC Control · Proteinshake mit niedrigem Zuckergehalt",
+     "text": "6 PM · the smell of home again\n\nGC Control — Proteinshake mit niedrigem Zuckergehalt\nEin Glas anstelle des Nachmittags‑Snacks um 15 Uhr. In einer 56‑tägigen klinischen Studie wurden Verbesserungen bei Energie, Müdigkeit und Appetit festgestellt.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p1",
+     "language": "de",
+     "title": "EcoSense · MelaPower 9X · 9‑fach konzentriertes Waschmittel",
+     "text": "9 PM · the routine before sleep\n\nEcoSense · MelaPower 9X — 9‑fach konzentriertes Waschmittel\nEin einziger Flüssigkeitskapsel ersetzt das Pulver. Drei Enzyme, jeweils auf Protein‑, Stärke‑ und Farbstoffflecken ausgerichtet, lösen die Verschmutzungen.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "21",
+     "product": "p2",
+     "language": "de",
+     "title": "EcoSense · Konzentrationsreiniger für den Haushalt",
+     "text": "9 PM · the routine before sleep\n\nEcoSense — Konzentrationsreiniger für den Haushalt\nEine Flasche des konzentrierten Reinigers entspricht 12 Sprühflaschen. Pflanzliche, biologisch abbaubare Inhaltsstoffe ermöglichen eine leichte Reinigung von Küche und Bad.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "21",
+     "product": "p3",
+     "language": "de",
+     "title": "Renew® · Intensive Hauttherapie",
+     "text": "9 PM · the routine before sleep\n\nRenew® — Intensive Hauttherapie\nInnerhalb von 3 Minuten nach dem Duschen dünn auf den gesamten Körper auftragen. In zwei klinischen Studien wurde berichtet, dass die Hautfeuchtigkeitsbarriere 17‑mal besser wiederhergestellt wird als bei führenden Marken.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "21",
+     "product": "p4",
+     "language": "de",
+     "title": "Pure™ Essential Oils · Ein Duft, der mit Melaleuca‑Ölen beginnt",
+     "text": "9 PM · the routine before sleep\n\nPure™ Essential Oils — Ein Duft, der mit Melaleuca‑Ölen beginnt\nSeit dem ersten Produkt im Jahr 1985 das Teebaum‑ (Melaleuca‑) Öl. Ein Tropfen auf die Handfläche oder zwei bis drei Tropfen im Abenddiffusor.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "21",
+     "product": "p5",
+     "language": "de",
+     "title": "Peak Performance Pack · 6 tägliche Nahrungsergänzungsmittel",
+     "text": "9 PM · the routine before sleep\n\nPeak Performance Pack — 6 tägliche Nahrungsergänzungsmittel\nEin Päckchen neben dem Frühstück. Eine tägliche Routine, die freie Radikale und ausgewogene Ernährung gezielt anspricht.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p6",
+     "language": "de",
+     "title": "GC Control · Proteinshake mit niedrigem Zuckergehalt",
+     "text": "9 PM · the routine before sleep\n\nGC Control — Proteinshake mit niedrigem Zuckergehalt\nEin Glas anstelle des Nachmittags‑Snacks um 15 Uhr. In einer 56‑tägigen klinischen Studie wurden Verbesserungen bei Energie, Müdigkeit und Appetit festgestellt.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/de/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    }
+   ]
+  },
+  "nl": {
+   "label": "Nederlands",
+   "url": "https://taeguad1-crypto.github.io/Mela1/nl/",
+   "items": [
+    {
+     "slot": "09",
+     "product": "p1",
+     "language": "nl",
+     "title": "EcoSense · MelaPower 9X · 9‑voudig geconcentreerd wasmiddel",
+     "text": "09:00 uur · product dat de dag opent\n\nEcoSense · MelaPower 9X — 9‑voudig geconcentreerd wasmiddel\nIn plaats van poeder één vloeibare capsule. Drie enzymen, elk gericht op eiwitten, zetmeel en kleurvervaging, verwijderen vlekken.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "09",
+     "product": "p2",
+     "language": "nl",
+     "title": "EcoSense · Gecentreerde thuisreiniging",
+     "text": "09:00 uur · product dat de dag opent\n\nEcoSense — Gecentreerde thuisreiniging\nÉén fles geconcentreerd reinigingsmiddel is gelijk aan 12 spuitbussen. Met plantaardige, biologisch afbreekbare ingrediënten maakt u de keuken en badkamer gemakkelijk schoon.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "09",
+     "product": "p3",
+     "language": "nl",
+     "title": "Renew® · Intensieve huidtherapie",
+     "text": "09:00 uur · product dat de dag opent\n\nRenew® — Intensieve huidtherapie\nBinnen drie minuten na het douchen dun over uw hele lichaam. In twee klinische onderzoeken bleek dat de huidvochtbarrière 17 keer beter herstelt dan bij toonaangevende merken.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "09",
+     "product": "p4",
+     "language": "nl",
+     "title": "Pure™ Essential Oils · Een geur geïnspireerd op Melaleuca‑olie",
+     "text": "09:00 uur · product dat de dag opent\n\nPure™ Essential Oils — Een geur geïnspireerd op Melaleuca‑olie\nSinds ons eerste product in 1985 is tea tree (Melaleuca) olie een constante. Eén druppel op uw handpalm, of twee‑drie druppels in de avonddiffuser.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "09",
+     "product": "p5",
+     "language": "nl",
+     "title": "Peak Performance Pack · 6 dagelijkse supplementen",
+     "text": "09:00 uur · product dat de dag opent\n\nPeak Performance Pack — 6 dagelijkse supplementen\nEen pak naast uw ontbijt. Een dagelijkse routine gericht op vrije radicalen en uitgebalanceerde voeding.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "09",
+     "product": "p6",
+     "language": "nl",
+     "title": "GC Control · Laag‑koolhydraat eiwitshake",
+     "text": "09:00 uur · product dat de dag opent\n\nGC Control — Laag‑koolhydraat eiwitshake\nEen glas in plaats van een snack om 15.00 uur. In een 56‑daagse klinische studie werden verbeteringen gemeld in uw energie, vermoeidheid en eetlust.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p1",
+     "language": "nl",
+     "title": "EcoSense · MelaPower 9X · 9‑voudig geconcentreerd wasmiddel",
+     "text": "12:00 uur · een moment tussen het huishoudelijke werk\n\nEcoSense · MelaPower 9X — 9‑voudig geconcentreerd wasmiddel\nIn plaats van poeder één vloeibare capsule. Drie enzymen, elk gericht op eiwitten, zetmeel en kleurvervaging, verwijderen vlekken.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "12",
+     "product": "p2",
+     "language": "nl",
+     "title": "EcoSense · Gecentreerde thuisreiniging",
+     "text": "12:00 uur · een moment tussen het huishoudelijke werk\n\nEcoSense — Gecentreerde thuisreiniging\nÉén fles geconcentreerd reinigingsmiddel is gelijk aan 12 spuitbussen. Met plantaardige, biologisch afbreekbare ingrediënten maakt u de keuken en badkamer gemakkelijk schoon.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "12",
+     "product": "p3",
+     "language": "nl",
+     "title": "Renew® · Intensieve huidtherapie",
+     "text": "12:00 uur · een moment tussen het huishoudelijke werk\n\nRenew® — Intensieve huidtherapie\nBinnen drie minuten na het douchen dun over uw hele lichaam. In twee klinische onderzoeken bleek dat de huidvochtbarrière 17 keer beter herstelt dan bij toonaangevende merken.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "12",
+     "product": "p4",
+     "language": "nl",
+     "title": "Pure™ Essential Oils · Een geur geïnspireerd op Melaleuca‑olie",
+     "text": "12:00 uur · een moment tussen het huishoudelijke werk\n\nPure™ Essential Oils — Een geur geïnspireerd op Melaleuca‑olie\nSinds ons eerste product in 1985 is tea tree (Melaleuca) olie een constante. Eén druppel op uw handpalm, of twee‑drie druppels in de avonddiffuser.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "12",
+     "product": "p5",
+     "language": "nl",
+     "title": "Peak Performance Pack · 6 dagelijkse supplementen",
+     "text": "12:00 uur · een moment tussen het huishoudelijke werk\n\nPeak Performance Pack — 6 dagelijkse supplementen\nEen pak naast uw ontbijt. Een dagelijkse routine gericht op vrije radicalen en uitgebalanceerde voeding.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p6",
+     "language": "nl",
+     "title": "GC Control · Laag‑koolhydraat eiwitshake",
+     "text": "12:00 uur · een moment tussen het huishoudelijke werk\n\nGC Control — Laag‑koolhydraat eiwitshake\nEen glas in plaats van een snack om 15.00 uur. In een 56‑daagse klinische studie werden verbeteringen gemeld in uw energie, vermoeidheid en eetlust.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p1",
+     "language": "nl",
+     "title": "EcoSense · MelaPower 9X · 9‑voudig geconcentreerd wasmiddel",
+     "text": "15:00 uur · een reset voor de middag\n\nEcoSense · MelaPower 9X — 9‑voudig geconcentreerd wasmiddel\nIn plaats van poeder één vloeibare capsule. Drie enzymen, elk gericht op eiwitten, zetmeel en kleurvervaging, verwijderen vlekken.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "15",
+     "product": "p2",
+     "language": "nl",
+     "title": "EcoSense · Gecentreerde thuisreiniging",
+     "text": "15:00 uur · een reset voor de middag\n\nEcoSense — Gecentreerde thuisreiniging\nÉén fles geconcentreerd reinigingsmiddel is gelijk aan 12 spuitbussen. Met plantaardige, biologisch afbreekbare ingrediënten maakt u de keuken en badkamer gemakkelijk schoon.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "15",
+     "product": "p3",
+     "language": "nl",
+     "title": "Renew® · Intensieve huidtherapie",
+     "text": "15:00 uur · een reset voor de middag\n\nRenew® — Intensieve huidtherapie\nBinnen drie minuten na het douchen dun over uw hele lichaam. In twee klinische onderzoeken bleek dat de huidvochtbarrière 17 keer beter herstelt dan bij toonaangevende merken.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "15",
+     "product": "p4",
+     "language": "nl",
+     "title": "Pure™ Essential Oils · Een geur geïnspireerd op Melaleuca‑olie",
+     "text": "15:00 uur · een reset voor de middag\n\nPure™ Essential Oils — Een geur geïnspireerd op Melaleuca‑olie\nSinds ons eerste product in 1985 is tea tree (Melaleuca) olie een constante. Eén druppel op uw handpalm, of twee‑drie druppels in de avonddiffuser.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "15",
+     "product": "p5",
+     "language": "nl",
+     "title": "Peak Performance Pack · 6 dagelijkse supplementen",
+     "text": "15:00 uur · een reset voor de middag\n\nPeak Performance Pack — 6 dagelijkse supplementen\nEen pak naast uw ontbijt. Een dagelijkse routine gericht op vrije radicalen en uitgebalanceerde voeding.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p6",
+     "language": "nl",
+     "title": "GC Control · Laag‑koolhydraat eiwitshake",
+     "text": "15:00 uur · een reset voor de middag\n\nGC Control — Laag‑koolhydraat eiwitshake\nEen glas in plaats van een snack om 15.00 uur. In een 56‑daagse klinische studie werden verbeteringen gemeld in uw energie, vermoeidheid en eetlust.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p1",
+     "language": "nl",
+     "title": "EcoSense · MelaPower 9X · 9‑voudig geconcentreerd wasmiddel",
+     "text": "18:00 uur · de geur van een teruggekeerd huis\n\nEcoSense · MelaPower 9X — 9‑voudig geconcentreerd wasmiddel\nIn plaats van poeder één vloeibare capsule. Drie enzymen, elk gericht op eiwitten, zetmeel en kleurvervaging, verwijderen vlekken.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "18",
+     "product": "p2",
+     "language": "nl",
+     "title": "EcoSense · Gecentreerde thuisreiniging",
+     "text": "18:00 uur · de geur van een teruggekeerd huis\n\nEcoSense — Gecentreerde thuisreiniging\nÉén fles geconcentreerd reinigingsmiddel is gelijk aan 12 spuitbussen. Met plantaardige, biologisch afbreekbare ingrediënten maakt u de keuken en badkamer gemakkelijk schoon.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "18",
+     "product": "p3",
+     "language": "nl",
+     "title": "Renew® · Intensieve huidtherapie",
+     "text": "18:00 uur · de geur van een teruggekeerd huis\n\nRenew® — Intensieve huidtherapie\nBinnen drie minuten na het douchen dun over uw hele lichaam. In twee klinische onderzoeken bleek dat de huidvochtbarrière 17 keer beter herstelt dan bij toonaangevende merken.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "18",
+     "product": "p4",
+     "language": "nl",
+     "title": "Pure™ Essential Oils · Een geur geïnspireerd op Melaleuca‑olie",
+     "text": "18:00 uur · de geur van een teruggekeerd huis\n\nPure™ Essential Oils — Een geur geïnspireerd op Melaleuca‑olie\nSinds ons eerste product in 1985 is tea tree (Melaleuca) olie een constante. Eén druppel op uw handpalm, of twee‑drie druppels in de avonddiffuser.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "18",
+     "product": "p5",
+     "language": "nl",
+     "title": "Peak Performance Pack · 6 dagelijkse supplementen",
+     "text": "18:00 uur · de geur van een teruggekeerd huis\n\nPeak Performance Pack — 6 dagelijkse supplementen\nEen pak naast uw ontbijt. Een dagelijkse routine gericht op vrije radicalen en uitgebalanceerde voeding.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p6",
+     "language": "nl",
+     "title": "GC Control · Laag‑koolhydraat eiwitshake",
+     "text": "18:00 uur · de geur van een teruggekeerd huis\n\nGC Control — Laag‑koolhydraat eiwitshake\nEen glas in plaats van een snack om 15.00 uur. In een 56‑daagse klinische studie werden verbeteringen gemeld in uw energie, vermoeidheid en eetlust.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p1",
+     "language": "nl",
+     "title": "EcoSense · MelaPower 9X · 9‑voudig geconcentreerd wasmiddel",
+     "text": "21:00 uur · uw routine voor het slapengaan\n\nEcoSense · MelaPower 9X — 9‑voudig geconcentreerd wasmiddel\nIn plaats van poeder één vloeibare capsule. Drie enzymen, elk gericht op eiwitten, zetmeel en kleurvervaging, verwijderen vlekken.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "21",
+     "product": "p2",
+     "language": "nl",
+     "title": "EcoSense · Gecentreerde thuisreiniging",
+     "text": "21:00 uur · uw routine voor het slapengaan\n\nEcoSense — Gecentreerde thuisreiniging\nÉén fles geconcentreerd reinigingsmiddel is gelijk aan 12 spuitbussen. Met plantaardige, biologisch afbreekbare ingrediënten maakt u de keuken en badkamer gemakkelijk schoon.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "21",
+     "product": "p3",
+     "language": "nl",
+     "title": "Renew® · Intensieve huidtherapie",
+     "text": "21:00 uur · uw routine voor het slapengaan\n\nRenew® — Intensieve huidtherapie\nBinnen drie minuten na het douchen dun over uw hele lichaam. In twee klinische onderzoeken bleek dat de huidvochtbarrière 17 keer beter herstelt dan bij toonaangevende merken.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "21",
+     "product": "p4",
+     "language": "nl",
+     "title": "Pure™ Essential Oils · Een geur geïnspireerd op Melaleuca‑olie",
+     "text": "21:00 uur · uw routine voor het slapengaan\n\nPure™ Essential Oils — Een geur geïnspireerd op Melaleuca‑olie\nSinds ons eerste product in 1985 is tea tree (Melaleuca) olie een constante. Eén druppel op uw handpalm, of twee‑drie druppels in de avonddiffuser.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "21",
+     "product": "p5",
+     "language": "nl",
+     "title": "Peak Performance Pack · 6 dagelijkse supplementen",
+     "text": "21:00 uur · uw routine voor het slapengaan\n\nPeak Performance Pack — 6 dagelijkse supplementen\nEen pak naast uw ontbijt. Een dagelijkse routine gericht op vrije radicalen en uitgebalanceerde voeding.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p6",
+     "language": "nl",
+     "title": "GC Control · Laag‑koolhydraat eiwitshake",
+     "text": "21:00 uur · uw routine voor het slapengaan\n\nGC Control — Laag‑koolhydraat eiwitshake\nEen glas in plaats van een snack om 15.00 uur. In een 56‑daagse klinische studie werden verbeteringen gemeld in uw energie, vermoeidheid en eetlust.\n\nControleer land en taal via de reacties·profiel‑link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/nl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    }
+   ]
+  },
+  "pl": {
+   "label": "Polski",
+   "url": "https://taeguad1-crypto.github.io/Mela1/pl/",
+   "items": [
+    {
+     "slot": "09",
+     "product": "p1",
+     "language": "pl",
+     "title": "EcoSense · MelaPower 9X · Detergent do prania o 9‑krotnym stężeniu",
+     "text": "9 AM · the product that opens the day\n\nEcoSense · MelaPower 9X — Detergent do prania o 9‑krotnym stężeniu\nJedna kapsułka płynu zamiast proszku. Trzy enzymy, skierowane odpowiednio przeciwko białkom, skrobi i barwnikom, skutecznie usuwają plamy.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "09",
+     "product": "p2",
+     "language": "pl",
+     "title": "EcoSense · Środek do czyszczenia domu o wysokim stężeniu",
+     "text": "9 AM · the product that opens the day\n\nEcoSense — Środek do czyszczenia domu o wysokim stężeniu\nJedna butelka skoncentrowanego środka czyszczącego odpowiada objętości 12 butelek w sprayu. Składniki pochodzenia roślinnego i biodegradowalne umożliwiają delikatne czyszczenie kuchni i łazienki.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "09",
+     "product": "p3",
+     "language": "pl",
+     "title": "Renew® · Intensive Skin Therapy",
+     "text": "9 AM · the product that opens the day\n\nRenew® — Intensive Skin Therapy\nWithin three minutes of a shower, a thin layer all over. Two clinical studies reported restoring the skin's moisture barrier 17x better than the leading brand.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "09",
+     "product": "p4",
+     "language": "pl",
+     "title": "Pure™ Essential Oils · The oil that started it all",
+     "text": "9 AM · the product that opens the day\n\nPure™ Essential Oils — The oil that started it all\nTea tree — Melaleuca alternifolia — has run through the line since 1985. A drop in the palm, or two or three in the evening diffuser.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "09",
+     "product": "p5",
+     "language": "pl",
+     "title": "Peak Performance Pack · Six daily supplements",
+     "text": "9 AM · the product that opens the day\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "09",
+     "product": "p6",
+     "language": "pl",
+     "title": "GC Control · Low-sugar protein shake",
+     "text": "9 AM · the product that opens the day\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p1",
+     "language": "pl",
+     "title": "EcoSense · MelaPower 9X · Detergent do prania o 9‑krotnym stężeniu",
+     "text": "Noon · one frame between chores\n\nEcoSense · MelaPower 9X — Detergent do prania o 9‑krotnym stężeniu\nJedna kapsułka płynu zamiast proszku. Trzy enzymy, skierowane odpowiednio przeciwko białkom, skrobi i barwnikom, skutecznie usuwają plamy.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "12",
+     "product": "p2",
+     "language": "pl",
+     "title": "EcoSense · Środek do czyszczenia domu o wysokim stężeniu",
+     "text": "Noon · one frame between chores\n\nEcoSense — Środek do czyszczenia domu o wysokim stężeniu\nJedna butelka skoncentrowanego środka czyszczącego odpowiada objętości 12 butelek w sprayu. Składniki pochodzenia roślinnego i biodegradowalne umożliwiają delikatne czyszczenie kuchni i łazienki.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "12",
+     "product": "p3",
+     "language": "pl",
+     "title": "Renew® · Intensive Skin Therapy",
+     "text": "Noon · one frame between chores\n\nRenew® — Intensive Skin Therapy\nWithin three minutes of a shower, a thin layer all over. Two clinical studies reported restoring the skin's moisture barrier 17x better than the leading brand.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "12",
+     "product": "p4",
+     "language": "pl",
+     "title": "Pure™ Essential Oils · The oil that started it all",
+     "text": "Noon · one frame between chores\n\nPure™ Essential Oils — The oil that started it all\nTea tree — Melaleuca alternifolia — has run through the line since 1985. A drop in the palm, or two or three in the evening diffuser.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "12",
+     "product": "p5",
+     "language": "pl",
+     "title": "Peak Performance Pack · Six daily supplements",
+     "text": "Noon · one frame between chores\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p6",
+     "language": "pl",
+     "title": "GC Control · Low-sugar protein shake",
+     "text": "Noon · one frame between chores\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p1",
+     "language": "pl",
+     "title": "EcoSense · MelaPower 9X · Detergent do prania o 9‑krotnym stężeniu",
+     "text": "3 PM · the afternoon reset\n\nEcoSense · MelaPower 9X — Detergent do prania o 9‑krotnym stężeniu\nJedna kapsułka płynu zamiast proszku. Trzy enzymy, skierowane odpowiednio przeciwko białkom, skrobi i barwnikom, skutecznie usuwają plamy.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "15",
+     "product": "p2",
+     "language": "pl",
+     "title": "EcoSense · Środek do czyszczenia domu o wysokim stężeniu",
+     "text": "3 PM · the afternoon reset\n\nEcoSense — Środek do czyszczenia domu o wysokim stężeniu\nJedna butelka skoncentrowanego środka czyszczącego odpowiada objętości 12 butelek w sprayu. Składniki pochodzenia roślinnego i biodegradowalne umożliwiają delikatne czyszczenie kuchni i łazienki.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "15",
+     "product": "p3",
+     "language": "pl",
+     "title": "Renew® · Intensive Skin Therapy",
+     "text": "3 PM · the afternoon reset\n\nRenew® — Intensive Skin Therapy\nWithin three minutes of a shower, a thin layer all over. Two clinical studies reported restoring the skin's moisture barrier 17x better than the leading brand.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "15",
+     "product": "p4",
+     "language": "pl",
+     "title": "Pure™ Essential Oils · The oil that started it all",
+     "text": "3 PM · the afternoon reset\n\nPure™ Essential Oils — The oil that started it all\nTea tree — Melaleuca alternifolia — has run through the line since 1985. A drop in the palm, or two or three in the evening diffuser.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "15",
+     "product": "p5",
+     "language": "pl",
+     "title": "Peak Performance Pack · Six daily supplements",
+     "text": "3 PM · the afternoon reset\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p6",
+     "language": "pl",
+     "title": "GC Control · Low-sugar protein shake",
+     "text": "3 PM · the afternoon reset\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p1",
+     "language": "pl",
+     "title": "EcoSense · MelaPower 9X · Detergent do prania o 9‑krotnym stężeniu",
+     "text": "6 PM · the smell of home again\n\nEcoSense · MelaPower 9X — Detergent do prania o 9‑krotnym stężeniu\nJedna kapsułka płynu zamiast proszku. Trzy enzymy, skierowane odpowiednio przeciwko białkom, skrobi i barwnikom, skutecznie usuwają plamy.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "18",
+     "product": "p2",
+     "language": "pl",
+     "title": "EcoSense · Środek do czyszczenia domu o wysokim stężeniu",
+     "text": "6 PM · the smell of home again\n\nEcoSense — Środek do czyszczenia domu o wysokim stężeniu\nJedna butelka skoncentrowanego środka czyszczącego odpowiada objętości 12 butelek w sprayu. Składniki pochodzenia roślinnego i biodegradowalne umożliwiają delikatne czyszczenie kuchni i łazienki.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "18",
+     "product": "p3",
+     "language": "pl",
+     "title": "Renew® · Intensive Skin Therapy",
+     "text": "6 PM · the smell of home again\n\nRenew® — Intensive Skin Therapy\nWithin three minutes of a shower, a thin layer all over. Two clinical studies reported restoring the skin's moisture barrier 17x better than the leading brand.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "18",
+     "product": "p4",
+     "language": "pl",
+     "title": "Pure™ Essential Oils · The oil that started it all",
+     "text": "6 PM · the smell of home again\n\nPure™ Essential Oils — The oil that started it all\nTea tree — Melaleuca alternifolia — has run through the line since 1985. A drop in the palm, or two or three in the evening diffuser.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "18",
+     "product": "p5",
+     "language": "pl",
+     "title": "Peak Performance Pack · Six daily supplements",
+     "text": "6 PM · the smell of home again\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p6",
+     "language": "pl",
+     "title": "GC Control · Low-sugar protein shake",
+     "text": "6 PM · the smell of home again\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p1",
+     "language": "pl",
+     "title": "EcoSense · MelaPower 9X · Detergent do prania o 9‑krotnym stężeniu",
+     "text": "9 PM · the routine before sleep\n\nEcoSense · MelaPower 9X — Detergent do prania o 9‑krotnym stężeniu\nJedna kapsułka płynu zamiast proszku. Trzy enzymy, skierowane odpowiednio przeciwko białkom, skrobi i barwnikom, skutecznie usuwają plamy.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "21",
+     "product": "p2",
+     "language": "pl",
+     "title": "EcoSense · Środek do czyszczenia domu o wysokim stężeniu",
+     "text": "9 PM · the routine before sleep\n\nEcoSense — Środek do czyszczenia domu o wysokim stężeniu\nJedna butelka skoncentrowanego środka czyszczącego odpowiada objętości 12 butelek w sprayu. Składniki pochodzenia roślinnego i biodegradowalne umożliwiają delikatne czyszczenie kuchni i łazienki.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "21",
+     "product": "p3",
+     "language": "pl",
+     "title": "Renew® · Intensive Skin Therapy",
+     "text": "9 PM · the routine before sleep\n\nRenew® — Intensive Skin Therapy\nWithin three minutes of a shower, a thin layer all over. Two clinical studies reported restoring the skin's moisture barrier 17x better than the leading brand.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "21",
+     "product": "p4",
+     "language": "pl",
+     "title": "Pure™ Essential Oils · The oil that started it all",
+     "text": "9 PM · the routine before sleep\n\nPure™ Essential Oils — The oil that started it all\nTea tree — Melaleuca alternifolia — has run through the line since 1985. A drop in the palm, or two or three in the evening diffuser.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "21",
+     "product": "p5",
+     "language": "pl",
+     "title": "Peak Performance Pack · Six daily supplements",
+     "text": "9 PM · the routine before sleep\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p6",
+     "language": "pl",
+     "title": "GC Control · Low-sugar protein shake",
+     "text": "9 PM · the routine before sleep\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/pl/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    }
+   ]
+  },
+  "ms": {
+   "label": "Bahasa Melayu",
+   "url": "https://taeguad1-crypto.github.io/Mela1/ms/",
+   "items": [
+    {
+     "slot": "09",
+     "product": "p1",
+     "language": "ms",
+     "title": "EcoSense · MelaPower 9X · 9x concentrated detergent",
+     "text": "9 AM · the product that opens the day\n\nEcoSense · MelaPower 9X — 9x concentrated detergent\nOne cap instead of powder. Three enzymes, each aimed at protein, starch and dulling, lift stains into the wash water.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "09",
+     "product": "p2",
+     "language": "ms",
+     "title": "EcoSense · Concentrated home care",
+     "text": "9 AM · the product that opens the day\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "09",
+     "product": "p3",
+     "language": "ms",
+     "title": "Renew® · Intensive Skin Therapy",
+     "text": "9 AM · the product that opens the day\n\nRenew® — Intensive Skin Therapy\nWithin three minutes of a shower, a thin layer all over. Two clinical studies reported restoring the skin's moisture barrier 17x better than the leading brand.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "09",
+     "product": "p4",
+     "language": "ms",
+     "title": "Pure™ Essential Oils · The oil that started it all",
+     "text": "9 AM · the product that opens the day\n\nPure™ Essential Oils — The oil that started it all\nTea tree — Melaleuca alternifolia — has run through the line since 1985. A drop in the palm, or two or three in the evening diffuser.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "09",
+     "product": "p5",
+     "language": "ms",
+     "title": "Peak Performance Pack · Six daily supplements",
+     "text": "9 AM · the product that opens the day\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "09",
+     "product": "p6",
+     "language": "ms",
+     "title": "GC Control · Low-sugar protein shake",
+     "text": "9 AM · the product that opens the day\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p1",
+     "language": "ms",
+     "title": "EcoSense · MelaPower 9X · 9x concentrated detergent",
+     "text": "Noon · one frame between chores\n\nEcoSense · MelaPower 9X — 9x concentrated detergent\nOne cap instead of powder. Three enzymes, each aimed at protein, starch and dulling, lift stains into the wash water.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "12",
+     "product": "p2",
+     "language": "ms",
+     "title": "EcoSense · Concentrated home care",
+     "text": "Noon · one frame between chores\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "12",
+     "product": "p3",
+     "language": "ms",
+     "title": "Renew® · Intensive Skin Therapy",
+     "text": "Noon · one frame between chores\n\nRenew® — Intensive Skin Therapy\nWithin three minutes of a shower, a thin layer all over. Two clinical studies reported restoring the skin's moisture barrier 17x better than the leading brand.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "12",
+     "product": "p4",
+     "language": "ms",
+     "title": "Pure™ Essential Oils · The oil that started it all",
+     "text": "Noon · one frame between chores\n\nPure™ Essential Oils — The oil that started it all\nTea tree — Melaleuca alternifolia — has run through the line since 1985. A drop in the palm, or two or three in the evening diffuser.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "12",
+     "product": "p5",
+     "language": "ms",
+     "title": "Peak Performance Pack · Six daily supplements",
+     "text": "Noon · one frame between chores\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "12",
+     "product": "p6",
+     "language": "ms",
+     "title": "GC Control · Low-sugar protein shake",
+     "text": "Noon · one frame between chores\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p1",
+     "language": "ms",
+     "title": "EcoSense · MelaPower 9X · 9x concentrated detergent",
+     "text": "3 PM · the afternoon reset\n\nEcoSense · MelaPower 9X — 9x concentrated detergent\nOne cap instead of powder. Three enzymes, each aimed at protein, starch and dulling, lift stains into the wash water.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "15",
+     "product": "p2",
+     "language": "ms",
+     "title": "EcoSense · Concentrated home care",
+     "text": "3 PM · the afternoon reset\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "15",
+     "product": "p3",
+     "language": "ms",
+     "title": "Renew® · Intensive Skin Therapy",
+     "text": "3 PM · the afternoon reset\n\nRenew® — Intensive Skin Therapy\nWithin three minutes of a shower, a thin layer all over. Two clinical studies reported restoring the skin's moisture barrier 17x better than the leading brand.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "15",
+     "product": "p4",
+     "language": "ms",
+     "title": "Pure™ Essential Oils · The oil that started it all",
+     "text": "3 PM · the afternoon reset\n\nPure™ Essential Oils — The oil that started it all\nTea tree — Melaleuca alternifolia — has run through the line since 1985. A drop in the palm, or two or three in the evening diffuser.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "15",
+     "product": "p5",
+     "language": "ms",
+     "title": "Peak Performance Pack · Six daily supplements",
+     "text": "3 PM · the afternoon reset\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "15",
+     "product": "p6",
+     "language": "ms",
+     "title": "GC Control · Low-sugar protein shake",
+     "text": "3 PM · the afternoon reset\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p1",
+     "language": "ms",
+     "title": "EcoSense · MelaPower 9X · 9x concentrated detergent",
+     "text": "6 PM · the smell of home again\n\nEcoSense · MelaPower 9X — 9x concentrated detergent\nOne cap instead of powder. Three enzymes, each aimed at protein, starch and dulling, lift stains into the wash water.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "18",
+     "product": "p2",
+     "language": "ms",
+     "title": "EcoSense · Concentrated home care",
+     "text": "6 PM · the smell of home again\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "18",
+     "product": "p3",
+     "language": "ms",
+     "title": "Renew® · Intensive Skin Therapy",
+     "text": "6 PM · the smell of home again\n\nRenew® — Intensive Skin Therapy\nWithin three minutes of a shower, a thin layer all over. Two clinical studies reported restoring the skin's moisture barrier 17x better than the leading brand.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "18",
+     "product": "p4",
+     "language": "ms",
+     "title": "Pure™ Essential Oils · The oil that started it all",
+     "text": "6 PM · the smell of home again\n\nPure™ Essential Oils — The oil that started it all\nTea tree — Melaleuca alternifolia — has run through the line since 1985. A drop in the palm, or two or three in the evening diffuser.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "18",
+     "product": "p5",
+     "language": "ms",
+     "title": "Peak Performance Pack · Six daily supplements",
+     "text": "6 PM · the smell of home again\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "18",
+     "product": "p6",
+     "language": "ms",
+     "title": "GC Control · Low-sugar protein shake",
+     "text": "6 PM · the smell of home again\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p1",
+     "language": "ms",
+     "title": "EcoSense · MelaPower 9X · 9x concentrated detergent",
+     "text": "9 PM · the routine before sleep\n\nEcoSense · MelaPower 9X — 9x concentrated detergent\nOne cap instead of powder. Three enzymes, each aimed at protein, starch and dulling, lift stains into the wash water.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-melapower.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent"
+    },
+    {
+     "slot": "21",
+     "product": "p2",
+     "language": "ms",
+     "title": "EcoSense · Concentrated home care",
+     "text": "9 PM · the routine before sleep\n\nEcoSense — Concentrated home care\nOne bottle of concentrate makes twelve spray bottles. Plant-derived, biodegradable ingredients for kitchens and baths.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning"
+    },
+    {
+     "slot": "21",
+     "product": "p3",
+     "language": "ms",
+     "title": "Renew® · Intensive Skin Therapy",
+     "text": "9 PM · the routine before sleep\n\nRenew® — Intensive Skin Therapy\nWithin three minutes of a shower, a thin layer all over. Two clinical studies reported restoring the skin's moisture barrier 17x better than the leading brand.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-renew.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy"
+    },
+    {
+     "slot": "21",
+     "product": "p4",
+     "language": "ms",
+     "title": "Pure™ Essential Oils · The oil that started it all",
+     "text": "9 PM · the routine before sleep\n\nPure™ Essential Oils — The oil that started it all\nTea tree — Melaleuca alternifolia — has run through the line since 1985. A drop in the palm, or two or three in the evening diffuser.\n\nCountry and language details are in the profile link.",
+     "image": "https://taeguad1-crypto.github.io/Mela1/assets/global/product-oils.png",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://australia.melaleuca.com/productstore/essential-oils"
+    },
+    {
+     "slot": "21",
+     "product": "p5",
+     "language": "ms",
+     "title": "Peak Performance Pack · Six daily supplements",
+     "text": "9 PM · the routine before sleep\n\nPeak Performance Pack — Six daily supplements\nOne pack beside breakfast. A daily routine aimed at free radicals and balanced nutrition.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    },
+    {
+     "slot": "21",
+     "product": "p6",
+     "language": "ms",
+     "title": "GC Control · Low-sugar protein shake",
+     "text": "9 PM · the routine before sleep\n\nGC Control — Low-sugar protein shake\nInstead of the three o'clock snack. In a 56-day study, participants reported better energy, less fatigue and reduced appetite.\n\nCountry and language details are in the profile link.",
+     "image": "",
+     "link": "https://taeguad1-crypto.github.io/Mela1/ms/",
+     "official": "https://www.melaleuca.com/our-story/brands"
+    }
+   ]
+  }
+ }
+}
