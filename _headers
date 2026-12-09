@@ -1,0 +1,22 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(self), camera=(), payment=()
+  X-Frame-Options: SAMEORIGIN
+
+/assets/app/*.apk
+  Content-Type: application/vnd.android.package-archive
+  Content-Disposition: attachment; filename="Mela-Sarangbang-1.1.3.apk"
+  Cache-Control: public, max-age=3600
+
+/admin
+  X-Robots-Tag: noindex, nofollow
+
+/admin/*
+  X-Robots-Tag: noindex, nofollow
+
+/assets/global/*.mp4
+  Cache-Control: public, max-age=604800
+
+/assets/products/*.mp4
+  Cache-Control: public, max-age=604800
