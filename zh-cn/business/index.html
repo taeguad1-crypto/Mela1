@@ -40,7 +40,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.62;overflow-x:hidden}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.62;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer}
@@ -70,7 +70,7 @@ section{position:relative}
 .chip:active{transform:scale(.97)}
 
 /* top bar */
-.top{position:sticky;top:0;z-index:60;background:rgba(253,251,244,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:60;background:#FDFBF4;border-bottom:1px solid var(--line)}
 .top-in{display:flex;align-items:center;gap:10px;height:62px}
 .home{width:38px;height:38px;border-radius:11px;border:1px solid var(--line);display:grid;place-items:center;color:var(--forest);flex:0 0 auto}
 .brand{display:flex;align-items:center;gap:9px;min-width:0}
@@ -197,8 +197,11 @@ video::cue{background:rgba(6,24,17,.74);color:#FDFBF2;font-size:15px;line-height
 .subchips{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:16px}
 .subchips button{padding:7px 11px;border-radius:999px;border:1px solid rgba(231,213,172,.34);background:transparent;color:#DDE4D8;font-size:11.5px}
 .subchips button.on{background:var(--gold);border-color:var(--gold);color:#20180A;font-weight:800}
-/* 자막 언어 carousel — the chip row sits above the film (2026-12-09) */
-.subcar{width:100%;max-width:420px;margin:0 auto;min-width:0}
+/* 자막 언어 carousel — the chip row sits above the film and docks under the sticky header (2026-12-09) */
+.subcar{position:sticky;top:var(--hd,62px);z-index:45;width:100%;max-width:420px;margin:0 auto;min-width:0;padding:6px 2px 4px;border-radius:0 0 14px 14px}
+.dark .subcar.stuck{background:rgba(15,33,24,.95);box-shadow:0 10px 22px rgba(0,0,0,.32);backdrop-filter:blur(8px)}
+.subcar.stuck{background:rgba(253,251,244,.97);box-shadow:0 10px 22px rgba(10,33,24,.16)}
+.dark .subcar.stuck{background:rgba(15,33,24,.95)}
 .subcar-top{display:flex;align-items:center;gap:8px;margin:0 2px 6px}
 .subcar-lbl{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold3);font-weight:800}
 .dark .subcar-lbl{color:var(--gold2)}
@@ -218,6 +221,10 @@ video::cue{background:rgba(6,24,17,.74);color:#FDFBF2;font-size:15px;line-height
 .dark .subdots .sdot::before{background:rgba(231,213,172,.32)}
 .dark .subdots .sdot.on::before{background:var(--gold2)}
 .subcar.fits .arw{visibility:hidden}
+/* 히어로 자동 슬라이드 영상 (예시 캐러셀, 소리 없음) */
+.ovslide{width:100%;max-width:360px;margin:0 auto 14px;border-radius:22px;overflow:hidden;background:#0A2118;box-shadow:0 22px 48px rgba(0,0,0,.42)}
+.ovslide video{width:100%;display:block;aspect-ratio:1080/1258;object-fit:cover;background:#0A2118}
+@media(max-width:960px){.ovslide{max-width:340px;border-radius:18px;margin-bottom:12px}}
 .subcar .subchips button{color:var(--forest);border-color:rgba(28,59,43,.22)}
 .dark .subcar .subchips button{color:#DDE4D8;border-color:rgba(231,213,172,.34)}
 .filmsubcar{max-width:760px;margin:0 0 12px}
@@ -250,6 +257,8 @@ video::cue{background:rgba(6,24,17,.74);color:#FDFBF2;font-size:15px;line-height
   .ov-grid .ov-video{grid-column:1;grid-row:1}
   .ov-grid .ov-info{grid-column:1;grid-row:2}
   .ovsec .player{width:min(100%,270px);padding:7px}
+  .ovsec .filmp{width:100%;max-width:100%;padding:5px}
+  .ovsec .filmp .player-in{border-radius:15px}
   .ovsec .player-in{border-radius:23px}
 }
 /* subtitles drawn at the top of the picture (native ::cue is hidden) */
@@ -271,7 +280,7 @@ video::cue{background:rgba(6,24,17,.74);color:#FDFBF2;font-size:15px;line-height
 video:fullscreen::cue,:fullscreen video::cue{background:rgba(4,16,11,.74);color:#FDFBF2;font-size:clamp(10px,2.6vmin,16px);line-height:1.4;font-family:var(--sans)}
 video:fullscreen::-webkit-media-text-track-container,:fullscreen video::-webkit-media-text-track-container{transform:translateY(-56px)}
 @media(min-width:700px){.subov span{font-size:14px}}
-section[id],div[id],article[id]{scroll-margin-top:74px}
+section[id],div[id],article[id],video[id]{scroll-margin-top:78px}
 
 /* steps strip */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:clamp(28px,4vw,44px)}
@@ -2097,6 +2106,24 @@ window.SB = {
   $$("[data-copy-text]").forEach(function (b) {
     b.addEventListener("click", function () { copy(b.getAttribute("data-copy-text")); });
   });
+
+  /* --- hero slide: the shop-carousel sample plays silently above the films, and stops
+     as soon as it leaves the screen (mobile data) or the tab is hidden --- */
+  (function () {
+    var hs = document.getElementById("heroSlide");
+    if (!hs) return;
+    var reduce = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    function stop() { try { hs.pause(); } catch (e) {} }
+    function play() { if (!reduce && hs.paused) { var p = hs.play(); if (p && p.catch) p.catch(function () {}); } }
+    if (reduce) { hs.removeAttribute("autoplay"); stop(); }
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (es) {
+        for (var i = 0; i < es.length; i++) { if (es[i].isIntersecting) play(); else stop(); }
+      }, { threshold: 0.1 }).observe(hs);
+    }
+    document.addEventListener("visibilitychange", function () { if (document.hidden) stop(); else play(); });
+    play();
+  })();
 })();
 
 /* 2026-12-08 additions: five-film player, country shortcuts, team access, leader seats. */
@@ -2575,6 +2602,18 @@ window.SB = {
 (function () {
   "use strict";
 
+  /* the sticky header's height, so a docked chip row sits right under it */
+  function headerH() {
+    var h = document.querySelector("header.top");
+    return h ? Math.round(h.getBoundingClientRect().height) : 62;
+  }
+  function setHd() {
+    document.documentElement.style.setProperty("--hd", headerH() + "px");
+  }
+  setHd();
+  window.addEventListener("resize", setHd);
+  window.addEventListener("load", setHd);
+
   function init(root) {
     if (!root || root.__lc) return;
     var track = root.querySelector("[data-sub-track]");
@@ -2634,6 +2673,8 @@ window.SB = {
     function paint() {
       var fits = maxLeft() < 4;
       root.classList.toggle("fits", fits);
+      /* docked under the header? keep it opaque so nothing shows through it */
+      root.classList.toggle("stuck", root.getBoundingClientRect().top <= headerH() + 1.5);
       if (dotBox) dotBox.hidden = fits || chips.length < 2;
       if (prev) { prev.hidden = fits; prev.disabled = track.scrollLeft <= 3; }
       if (next) { next.hidden = fits; next.disabled = track.scrollLeft >= maxLeft() - 3; }
@@ -2647,7 +2688,7 @@ window.SB = {
     }
 
     function step(dir) {
-      var w = Math.max(90, Math.round(track.clientWidth * 0.8));
+      var w = Math.max(90, Math.round(track.clientWidth * 0.66));
       scrollToLeft(track.scrollLeft + dir * w, true);
     }
 
@@ -2655,10 +2696,12 @@ window.SB = {
     if (next) next.addEventListener("click", function () { step(1); });
 
     var raf = 0;
-    track.addEventListener("scroll", function () {
+    var onScroll = function () {
       if (raf) return;
       raf = requestAnimationFrame(function () { raf = 0; paint(); });
-    }, { passive: true });
+    };
+    track.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("scroll", onScroll, { passive: true });
 
     track.addEventListener("keydown", function (e) {
       if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
