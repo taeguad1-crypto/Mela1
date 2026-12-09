@@ -1180,6 +1180,7 @@ h2{line-height:1.17}
   border-radius:9px;font-size:10.5px;font-weight:800;padding:6px 8px;line-height:1}
 .c2-hact button:hover{background:rgba(235,217,174,.2)}
 .c2-x{font-size:13px !important;padding:6px 9px !important}
+.c2-p{font-size:12px !important;padding:6px 8px !important;color:#E3C685 !important}
 .c2-chips{display:flex;gap:6px;overflow-x:auto;padding:9px 12px;background:#12352A;border-bottom:1px solid rgba(235,217,174,.2);scrollbar-width:none}
 .c2-chips::-webkit-scrollbar{display:none}
 .c2-chip{flex:0 0 auto;border:1px solid rgba(235,217,174,.4);background:rgba(255,255,255,.06);color:#F3E7CB;
@@ -5037,6 +5038,7 @@ window.SBP_I18N={"close": "关闭", "download": "下载", "copy": "复制链接"
       '<div class="c2-head">' +
         '<div class="c2-t"><b>' + esc(t.name) + "</b><small>" + esc(t.sub) + "</small></div>" +
         '<div class="c2-hact">' +
+          '<button type="button" class="c2-p" data-sample aria-label="voice sample">♪</button>' +
           '<button type="button" class="c2-g" data-g>' + esc(state.gender === "male" ? t.male : t.female) + "</button>" +
           '<button type="button" class="c2-v" data-v aria-label="' + esc(state.ttsOn ? t.mute : t.unmute) + '">' + (state.ttsOn ? "🔊" : "🔇") + "</button>" +
           '<button type="button" class="c2-n" data-new>' + esc(t.neu) + "</button>" +
@@ -5080,7 +5082,8 @@ window.SBP_I18N={"close": "关闭", "download": "下载", "copy": "复制链接"
       state.gender = state.gender === "male" ? "female" : "male";
       localStorage.setItem(VKEY, state.gender);
       this.textContent = state.gender === "male" ? t.male : t.female;
-      addBot(state.gender === "male" ? "남성 목소리로 읽어 드릴게요." : "여성 목소리로 읽어 드릴게요.", [], true);
+      playSample();
+      addBot(state.gender === "male" ? "남성 목소리입니다. 이 목소리로 안내해 드릴게요." : "여성 목소리입니다. 이 목소리로 안내해 드릴게요.", [], false);
     });
     wrap.querySelector("[data-v]").addEventListener("click", function () {
       state.ttsOn = !state.ttsOn;
@@ -5089,6 +5092,7 @@ window.SBP_I18N={"close": "关闭", "download": "下载", "copy": "复制链接"
       if (!state.ttsOn) stopAudio();
     });
     wrap.querySelector("[data-mic]").addEventListener("click", micToggle);
+    wrap.querySelector("[data-sample]").addEventListener("click", playSample);
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && !el.wrap.hidden) open(false);
     });
@@ -5248,6 +5252,14 @@ window.SBP_I18N={"close": "关闭", "download": "下载", "copy": "复制链接"
       audio = new Audio(URL.createObjectURL(b));
       audio.play().catch(function () { });
     }).catch(function () { /* browser voice fallback */ });
+  }
+
+  function playSample() {
+    stopAudio();
+    try {
+      audio = new Audio(BASE + "assets/global/voice-" + (state.gender === "female" ? "female" : "male") + "-15s.mp3");
+      audio.play().catch(function () { });
+    } catch (e) { }
   }
 
   /* ---------- voice in (push to talk) ---------- */

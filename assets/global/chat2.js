@@ -109,6 +109,7 @@
       '<div class="c2-head">' +
         '<div class="c2-t"><b>' + esc(t.name) + "</b><small>" + esc(t.sub) + "</small></div>" +
         '<div class="c2-hact">' +
+          '<button type="button" class="c2-p" data-sample aria-label="voice sample">♪</button>' +
           '<button type="button" class="c2-g" data-g>' + esc(state.gender === "male" ? t.male : t.female) + "</button>" +
           '<button type="button" class="c2-v" data-v aria-label="' + esc(state.ttsOn ? t.mute : t.unmute) + '">' + (state.ttsOn ? "🔊" : "🔇") + "</button>" +
           '<button type="button" class="c2-n" data-new>' + esc(t.neu) + "</button>" +
@@ -152,7 +153,8 @@
       state.gender = state.gender === "male" ? "female" : "male";
       localStorage.setItem(VKEY, state.gender);
       this.textContent = state.gender === "male" ? t.male : t.female;
-      addBot(state.gender === "male" ? "남성 목소리로 읽어 드릴게요." : "여성 목소리로 읽어 드릴게요.", [], true);
+      playSample();
+      addBot(state.gender === "male" ? "남성 목소리입니다. 이 목소리로 안내해 드릴게요." : "여성 목소리입니다. 이 목소리로 안내해 드릴게요.", [], false);
     });
     wrap.querySelector("[data-v]").addEventListener("click", function () {
       state.ttsOn = !state.ttsOn;
@@ -161,6 +163,7 @@
       if (!state.ttsOn) stopAudio();
     });
     wrap.querySelector("[data-mic]").addEventListener("click", micToggle);
+    wrap.querySelector("[data-sample]").addEventListener("click", playSample);
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && !el.wrap.hidden) open(false);
     });
@@ -320,6 +323,14 @@
       audio = new Audio(URL.createObjectURL(b));
       audio.play().catch(function () { });
     }).catch(function () { /* browser voice fallback */ });
+  }
+
+  function playSample() {
+    stopAudio();
+    try {
+      audio = new Audio(BASE + "assets/global/voice-" + (state.gender === "female" ? "female" : "male") + "-15s.mp3");
+      audio.play().catch(function () { });
+    } catch (e) { }
   }
 
   /* ---------- voice in (push to talk) ---------- */
