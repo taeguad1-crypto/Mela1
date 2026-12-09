@@ -1,4 +1,13 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /admin
+
+# 네이버 검색 로봇(Yeti) — 수집 허용
+User-agent: Yeti
+Allow: /
+
+User-agent: NaverBot
+Allow: /
 
 Sitemap: https://melasarang.com/sitemap.xml

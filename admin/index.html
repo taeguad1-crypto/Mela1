@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>사랑방 관리자</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#12352A">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{--forest:#12352A;--forest2:#17482F;--gold:#C9A45C;--gold2:#EBD9AE;--ink:#1D2620;--muted:#5C6A60;
+ --line:rgba(18,53,42,.14);--sand:#F3F1E7;--ivory:#FFFDF7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.6;-webkit-text-size-adjust:100%}
+button,input,select,textarea{font:inherit}
+.hide{display:none !important}
+a{color:inherit}
+/* login */
+#login{min-height:100dvh;display:grid;place-items:center;padding:22px;
+ background:radial-gradient(circle at 20% 10%,#1B4A39,#0B241B 60%)}
+.card{width:min(100%,420px);background:var(--ivory);border:1px solid rgba(201,164,92,.5);border-radius:22px;
+ padding:clamp(20px,4vw,30px);box-shadow:0 30px 70px rgba(3,16,10,.45)}
+.card h1{font-family:Georgia,serif;font-size:23px;margin:0 0 4px;color:var(--forest)}
+.card p.s{font-size:12px;color:var(--muted);margin:0 0 18px}
+.f{margin:0 0 12px}
+.f label{display:block;font-size:11.5px;font-weight:800;letter-spacing:.03em;color:#8A6A2F;margin-bottom:5px}
+.f input{width:100%;border:1px solid var(--line);border-radius:11px;padding:12px 13px;font-size:14px;background:#fff}
+.f input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.b{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:1px solid var(--gold);
+ background:linear-gradient(180deg,#E3C685,#C9A45C);color:#1B1305;border-radius:999px;padding:13px;font-weight:800;cursor:pointer}
+.b.ghost{background:#fff;color:var(--forest);border-color:var(--line);margin-top:8px}
+.b:disabled{opacity:.55;cursor:default}
+.msg{font-size:12px;border-radius:10px;padding:9px 11px;margin:10px 0 0;display:none}
+.msg.err{display:block;background:#FBEAEA;color:#8A2222}
+.msg.ok{display:block;background:#E7F2E7;color:#1E5B24}
+.note{font-size:11px;color:var(--muted);line-height:1.55;margin:14px 0 0}
+/* app */
+header{position:sticky;top:0;z-index:20;background:linear-gradient(180deg,#17482F,#12352A);color:#F7F3E6;
+ border-bottom:1px solid rgba(235,217,174,.3);box-shadow:0 6px 18px rgba(5,22,15,.2)}
+.hin{width:min(100% - 24px,1100px);margin:0 auto;display:flex;align-items:center;gap:10px;height:56px}
+.hin b{font-family:Georgia,serif;font-size:15px}
+.hin small{font-size:10px;color:#C9D6C9;display:block}
+.hin .sp{margin-left:auto;display:flex;gap:6px;align-items:center}
+.hin button{border:1px solid rgba(235,217,174,.35);background:rgba(255,255,255,.08);color:#F6EEDC;border-radius:999px;font-size:11px;font-weight:700;padding:7px 10px}
+nav{background:#12352A;border-bottom:1px solid rgba(235,217,174,.2);overflow-x:auto;scrollbar-width:none}
+nav .nin{width:min(100% - 24px,1100px);margin:0 auto;display:flex;gap:0}
+nav button{border:0;background:transparent;color:#D9E3D9;padding:12px 14px;font-size:12.5px;font-weight:800;white-space:nowrap;border-bottom:2px solid transparent}
+nav button.on{color:#F3E3BC;border-bottom-color:var(--gold)}
+main{width:min(100% - 24px,1100px);margin:0 auto;padding:16px 0 50px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:9px}
+.kpi{background:var(--ivory);border:1px solid var(--line);border-radius:14px;padding:12px 13px}
+.kpi span{display:block;font-size:10.5px;letter-spacing:.04em;color:var(--muted);font-weight:800;text-transform:uppercase}
+.kpi b{font-size:22px;color:var(--forest);letter-spacing:-.02em}
+.kpi small{font-size:10.5px;color:var(--muted)}
+.panel{background:var(--ivory);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:12px}
+.panel h2{font-size:13px;margin:0 0 10px;color:var(--forest);letter-spacing:.02em}
+.row{display:flex;align-items:center;gap:8px;font-size:12px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border:0}
+.row .g{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row b{font-variant-numeric:tabular-nums}
+.bar{height:6px;border-radius:6px;background:linear-gradient(90deg,#C9A45C,#EBD9AE);min-width:2px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.q{border:1px solid var(--line);border-radius:13px;background:#fff;padding:12px;margin-bottom:9px}
+.q .m{display:flex;gap:8px;align-items:center;font-size:10.5px;color:var(--muted);margin-bottom:6px;flex-wrap:wrap}
+.q .m .badge{background:#FBEAEA;color:#8A2222;border-radius:999px;padding:2px 8px;font-weight:800}
+.q .m .badge.ok{background:#E7F2E7;color:#1E5B24}
+.q p.t{font-size:13px;margin:0 0 8px;white-space:pre-wrap}
+.q textarea{width:100%;min-height:74px;border:1px solid var(--line);border-radius:10px;padding:9px 10px;font-size:12.5px;background:#FCFBF6}
+.q .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px;align-items:center}
+.q .acts button{border:1px solid var(--line);background:#fff;border-radius:999px;font-size:11px;font-weight:800;padding:7px 11px;color:var(--forest)}
+.q .acts button.pri{background:var(--forest);color:var(--gold2);border-color:var(--forest)}
+.q .acts button.del{color:#8A2222;border-color:#E7C9C9}
+.q .acts label{font-size:11px;display:flex;gap:5px;align-items:center}
+.field{margin-bottom:11px}
+.field label{display:block;font-size:11.5px;font-weight:800;color:#8A6A2F;margin-bottom:4px}
+.field textarea,.field input{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px;background:#fff}
+.field textarea{min-height:70px}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line)}
+th{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.dev{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:11px;padding:9px 11px;background:#fff;margin-bottom:7px;font-size:12px}
+.dev button{margin-left:auto;border:1px solid #E7C9C9;color:#8A2222;background:#fff;border-radius:999px;font-size:11px;padding:5px 9px}
+svg.chart{width:100%;height:110px;display:block}
+</style>
+</head>
+<body>
+
+<div id="login">
+  <div class="card">
+    <h1>사랑방 관리자</h1>
+    <p class="s">대표 전용 · 등록된 3개 계정만 들어올 수 있습니다.</p>
+    <div class="f"><label for="em">이메일</label>
+      <input id="em" type="email" list="eml" autocomplete="username" placeholder="ccn21@naver.com">
+      <datalist id="eml"><option value="ccn21@naver.com"><option value="taeguad1@gmail.com"><option value="taeguad1@naver.com"></datalist>
+    </div>
+    <div class="f"><label for="pw">비밀번호</label>
+      <input id="pw" type="password" autocomplete="current-password" placeholder="비밀번호">
+    </div>
+    <button class="b" id="loginBtn">로그인</button>
+    <button class="b ghost" id="waBtn">이 기기 지문·얼굴로 로그인</button>
+    <div class="msg" id="loginMsg"></div>
+    <p class="note">비밀번호는 대표가 설정하기 전까지 잠겨 있습니다. 설정은 Netlify 환경변수 <b>ADMIN_PASSWORD</b> 또는 함수 설정 파일에 넣으면 즉시 적용됩니다.
+    5회 틀리면 15분 동안 잠깁니다.</p>
+  </div>
+</div>
+
+<div id="app" class="hide">
+  <header><div class="hin">
+    <div><b>사랑방 관리자</b><small id="who">—</small></div>
+    <div class="sp"><button id="logout">로그아웃</button></div>
+  </div></header>
+  <nav><div class="nin">
+    <button data-t="dash" class="on">대시보드</button>
+    <button data-t="qna">Q&amp;A</button>
+    <button data-t="subs">구독</button>
+    <button data-t="cms">콘텐츠</button>
+    <button data-t="keys">기기·보안</button>
+  </div></nav>
+  <main>
+    <section id="t-dash">
+      <div class="kpis">
+        <div class="kpi"><span>실시간 접속</span><b id="k-now">0</b><small>최근 5분</small></div>
+        <div class="kpi"><span>오늘 방문</span><b id="k-today">0</b><small id="k-todayuv">고유 0</small></div>
+        <div class="kpi"><span>어제</span><b id="k-yest">0</b><small>페이지뷰</small></div>
+        <div class="kpi"><span>이번 달</span><b id="k-month">0</b><small>페이지뷰</small></div>
+      </div>
+      <div class="panel"><h2>최근 28일</h2><svg class="chart" id="chart" viewBox="0 0 560 110" preserveAspectRatio="none"></svg></div>
+      <div class="two">
+        <div class="panel"><h2>국가</h2><div id="c-country"></div></div>
+        <div class="panel"><h2>유입 경로</h2><div id="c-ref"></div></div>
+      </div>
+      <div class="two">
+        <div class="panel"><h2>페이지</h2><div id="c-page"></div></div>
+        <div class="panel"><h2>기기 · 언어</h2><div id="c-dev"></div></div>
+      </div>
+      <p class="note">IP 원문은 저장하지 않습니다. Netlify가 주는 국가 코드와 집계값만 남깁니다. 봇·크롤러는 제외합니다.</p>
+    </section>
+
+    <section id="t-qna" class="hide"><div id="qlist"></div></section>
+
+    <section id="t-subs" class="hide">
+      <div class="panel">
+        <h2>소식 구독자 <span id="subn" style="color:#8A6A2F"></span></h2>
+        <div style="display:flex;gap:6px;margin-bottom:9px"><button class="b" style="width:auto;padding:8px 14px" id="csv">CSV 내려받기</button></div>
+        <table><thead><tr><th>이메일</th><th>신청</th><th>언어</th><th>상태</th><th></th></tr></thead><tbody id="subrows"></tbody></table>
+      </div>
+    </section>
+
+    <section id="t-cms" class="hide">
+      <div class="panel">
+        <h2>홈 문구·혜택·자료실 (한국어 페이지)</h2>
+        <div id="fields"></div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px">
+          <button class="b" style="width:auto;padding:9px 14px" id="cmsLoad">현재 사이트 문구 불러오기</button>
+          <button class="b ghost" style="width:auto;padding:9px 14px;margin:0" id="cmsSave">미리보기 저장</button>
+          <a class="b ghost" style="width:auto;padding:9px 14px;margin:0;text-decoration:none" href="https://melasarang.com/?cms=preview" target="_blank">미리보기 열기 ↗</a>
+          <button class="b" style="width:auto;padding:9px 14px" id="cmsPub">배포</button>
+        </div>
+        <div id="cmsMsg" class="msg"></div>
+        <div id="hist" style="margin-top:12px"></div>
+      </div>
+    </section>
+
+    <section id="t-keys" class="hide">
+      <div class="panel">
+        <h2>지문·얼굴 로그인 기기 (최대 3대)</h2>
+        <div id="devs"></div>
+        <button class="b" style="width:auto;padding:9px 14px;margin-top:8px" id="regKey">이 기기를 지문으로 등록</button>
+        <div id="keyMsg" class="msg"></div>
+        <p class="note">패스키는 기기 안에만 저장되고, 서버에는 공개키만 둡니다. 등록·로그인 모두 12시간 세션을 씁니다.
+        실패하면 비밀번호로 다시 들어올 수 있습니다.</p>
+      </div>
+      <div class="panel"><h2>세션</h2><p style="font-size:12px;color:#5C6A60">쿠키 HttpOnly · Secure · SameSite=Lax · 12시간. 로그아웃하면 즉시 만료됩니다.</p></div>
+    </section>
+  </main>
+</div>
+
+<script>
+(function(){
+"use strict";
+var FN=(location.hostname==="localhost"||location.hostname==="127.0.0.1"?"http://"+location.host:"")+"/.netlify/functions/api";
+function $(s){return document.querySelector(s);}
+function api(path,body){
+  return fetch(FN+path,{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json"},body:JSON.stringify(body||{})})
+    .then(function(r){return r.json().then(function(j){j.__status=r.status;return j;});});
+}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function msg(el,txt,cls){el.textContent=txt;el.className="msg "+(cls||"");}
+function b64uToBuf(s){s=String(s).replace(/-/g,"+").replace(/_/g,"/");var p=s+"===".slice((s.length+3)%4);var bin=atob(p);var u=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u.buffer;}
+function bufToB64u(b){var u=new Uint8Array(b),s="";for(var i=0;i<u.length;i++)s+=String.fromCharCode(u[i]);return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");}
+function show(id){["dash","qna","subs","cms","keys"].forEach(function(k){$("#t-"+k).classList.toggle("hide",k!==id);});
+  document.querySelectorAll("nav button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-t")===id);});}
+
+/* ---------- login ---------- */
+var loginMsg=$("#loginMsg");
+function enter(email){
+  $("#login").classList.add("hide");$("#app").classList.remove("hide");$("#who").textContent=email;
+  loadStats();loadQna();loadSubs();loadKeys();loadCms();
+}
+$("#loginBtn").addEventListener("click",function(){
+  var em=$("#em").value.trim().toLowerCase(),pw=$("#pw").value;
+  if(!em||!pw){msg(loginMsg,"이메일과 비밀번호를 입력해 주세요.","err");return;}
+  var b=this;b.disabled=true;
+  api("/admin",{op:"login",email:em,password:pw}).then(function(j){
+    b.disabled=false;
+    if(j.ok)enter(em);
+    else if(j.error==="not_configured")msg(loginMsg,"아직 비밀번호가 설정되지 않았습니다. 대표가 ADMIN_PASSWORD를 설정하면 켜집니다.","err");
+    else if(j.error==="locked")msg(loginMsg,"5회 틀려 15분 잠겼습니다. 나중에 다시 시도해 주세요.","err");
+    else msg(loginMsg,"이메일 또는 비밀번호가 맞지 않습니다."+(j.left!=null?" (남은 시도 "+j.left+"회)":""),"err");
+  }).catch(function(){b.disabled=false;msg(loginMsg,"서버에 연결하지 못했습니다.","err");});
+});
+$("#pw").addEventListener("keydown",function(e){if(e.key==="Enter")$("#loginBtn").click();});
+async function waLogin(){
+  var em=$("#em").value.trim().toLowerCase();
+  if(!em){msg(loginMsg,"이메일을 먼저 입력해 주세요.","err");return;}
+  if(!window.PublicKeyCredential){msg(loginMsg,"이 브라우저는 지문 로그인을 지원하지 않습니다.","err");return;}
+  var b=this;b.disabled=true;
+  try{
+    var ch=await api("/wa-login",{op:"wa_auth_chal",email:em});
+    if(!ch.ok){b.disabled=false;msg(loginMsg,ch.error==="no_passkey"?"이 계정에 등록된 기기가 없습니다. 비밀번호로 로그인한 뒤 등록해 주세요.":"지문 로그인을 시작할 수 없습니다.","err");return;}
+    var allow=(ch.allow||[]).map(function(id){return {type:"public-key",id:b64uToBuf(id)};});
+    var cred=await navigator.credentials.get({publicKey:{challenge:b64uToBuf(ch.challenge),rpId:ch.rpId,allowCredentials:allow,timeout:60000,userVerification:"preferred"}});
+    var ad=cred.response.authenticatorData, cd=cred.response.clientDataJSON, sig=cred.response.signature;
+    var res=await api("/wa-login",{op:"wa_auth",sid:ch.sid,rawId:cred.id,authenticatorData:bufToB64u(ad),clientDataJSON:bufToB64u(cd),signature:bufToB64u(sig)});
+    b.disabled=false;
+    if(res.ok)enter(res.email||em); else msg(loginMsg,"지문 확인에 실패했습니다. 비밀번호로 시도해 주세요.","err");
+  }catch(e){b.disabled=false;msg(loginMsg,"지문 로그인이 취소되었거나 실패했습니다.","err");}
+}
+$("#waBtn").addEventListener("click",waLogin);
+$("#logout").addEventListener("click",function(){api("/admin",{op:"logout"}).then(function(){location.reload();});});
+
+/* ---------- dashboard ---------- */
+var FLAG={KR:"🇰🇷",US:"🇺🇸",JP:"🇯🇵",CN:"🇨🇳",TW:"🇹🇼",HK:"🇭🇰",SG:"🇸🇬",AU:"🇦🇺",NZ:"🇳🇿",GB:"🇬🇧",DE:"🇩🇪",FR:"🇫🇷",NL:"🇳🇱",PL:"🇵🇱",LT:"🇱🇹",PH:"🇵🇭",MY:"🇲🇾",CA:"🇨🇦",ES:"🇪🇸",IT:"🇮🇹","??":"🌐"};
+function rows(el,arr){
+  if(!arr||!arr.length){el.innerHTML='<p style="font-size:12px;color:#5C6A60">아직 없습니다.</p>';return;}
+  var max=Math.max.apply(null,arr.map(function(x){return x.n;}));
+  el.innerHTML=arr.map(function(x){
+    var nm=x.k||"direct";
+    if(el.id==="c-country")nm=(FLAG[nm]||"🌐")+" "+nm;
+    return '<div class="row"><span class="g">'+esc(nm)+'</span><span class="bar" style="width:'+Math.max(4,Math.round(70*x.n/max))+'px"></span><b>'+x.n+'</b></div>';
+  }).join("");
+}
+function loadStats(){
+  api("/admin",{op:"stats"}).then(function(j){
+    if(!j.ok)return;
+    $("#k-now").textContent=j.now||0;
+    $("#k-today").textContent=(j.today&&j.today.pv)||0;
+    $("#k-todayuv").textContent="고유 "+(j.uvToday||0);
+    $("#k-yest").textContent=(j.yesterday&&j.yesterday.pv)||0;
+    $("#k-month").textContent=j.monthPv||0;
+    rows($("#c-country"),j.countries);rows($("#c-ref"),j.refs);rows($("#c-page"),j.pages);
+    rows($("#c-dev"),j.devs);rows($("#c-dev"),j.devs);
+    var dev=($("#c-dev").innerHTML||"");
+    $("#c-dev").innerHTML=dev+'<div style="height:8px"></div>'+(j.langs||[]).map(function(x){return '<div class="row"><span class="g">'+esc(x.k)+'</span><b>'+x.n+'</b></div>';}).join("");
+    var d=j.days||[],max=Math.max(1,Math.max.apply(null,d.map(function(x){return x.pv;})));
+    var pts=d.map(function(x,i){return (i*(560/(d.length-1||1))).toFixed(1)+","+(105-100*x.pv/max).toFixed(1);}).join(" ");
+    $("#chart").innerHTML='<polyline fill="none" stroke="#C9A45C" stroke-width="2.5" points="'+pts+'"/>'+
+      '<polyline fill="rgba(201,164,92,.15)" stroke="none" points="0,110 '+pts+' 560,110"/>';
+  });
+}
+
+/* ---------- qna ---------- */
+function loadQna(){
+  api("/admin",{op:"qna_list"}).then(function(j){
+    if(!j.ok)return;
+    var el=$("#qlist");
+    if(!j.items.length){el.innerHTML='<p class="note">아직 접수된 질문이 없습니다.</p>';return;}
+    el.innerHTML=j.items.map(function(x){
+      return '<div class="q" data-id="'+esc(x.id)+'">'+
+        '<div class="m"><span>'+(x.at||"").slice(0,16).replace("T"," ")+'</span><span>'+esc(x.name||"")+'</span>'+
+        '<span>'+(x.lang||"ko")+'</span><span>'+(x.pub?'공개':'비공개')+'</span>'+
+        '<span class="badge '+(x.answered?'ok':'')+'">'+(x.answered?'답변 완료':'미답변')+'</span></div>'+
+        '<p class="t">'+esc(x.q)+'</p>'+
+        (x.contact?'<p style="font-size:11px;color:#5C6A60">연락처: '+esc(x.contact)+'</p>':'')+
+        '<textarea placeholder="답변을 씁니다">'+esc(x.a||"")+'</textarea>'+
+        '<div class="acts"><label><input type="checkbox" class="pub" '+(x.pub?'checked':'')+'> 공개</label>'+
+        '<button class="pri save">답변 저장·게시</button><button class="del">삭제</button></div></div>';
+    }).join("");
+    el.querySelectorAll(".q").forEach(function(card){
+      var id=card.getAttribute("data-id");
+      card.querySelector(".save").addEventListener("click",function(){
+        var a=card.querySelector("textarea").value.trim(),pub=card.querySelector(".pub").checked;
+        api("/admin",{op:"qna_answer",id:id,a:a,publish:pub}).then(function(r){
+          if(r.ok)loadQna(); else alert(r.error==="warn_phrase"?"수입 보장·치료 같은 표현이 들어 있습니다. 문장을 고쳐 주세요.":"저장하지 못했습니다.");
+        });
+      });
+      card.querySelector(".del").addEventListener("click",function(){
+        if(confirm("이 질문을 삭제할까요?"))api("/admin",{op:"qna_delete",id:id}).then(loadQna);
+      });
+    });
+  });
+}
+
+/* ---------- subs ---------- */
+var SUBS=[];
+function loadSubs(){
+  api("/admin",{op:"subs"}).then(function(j){
+    if(!j.ok)return;SUBS=j.items||[];
+    var act=SUBS.filter(function(x){return x.active;}).length;
+    $("#subn").textContent="· 전체 "+SUBS.length+"명 (수신 "+act+")";
+    $("#subrows").innerHTML=SUBS.map(function(x){
+      return '<tr><td>'+esc(x.email)+'</td><td>'+(x.at||"").slice(0,10)+'</td><td>'+esc(x.lang||"")+'</td><td>'+(x.active?"수신":"해지")+'</td>'+
+        '<td><button data-e="'+esc(x.email)+'" style="border:1px solid #E7C9C9;color:#8A2222;background:#fff;border-radius:999px;font-size:10.5px;padding:4px 8px">삭제</button></td></tr>';
+    }).join("");
+    $("#subrows").querySelectorAll("button[data-e]").forEach(function(b){
+      b.addEventListener("click",function(){ if(confirm("구독자에서 삭제할까요?")) api("/admin",{op:"sub_del",email:b.getAttribute("data-e")}).then(loadSubs); });
+    });
+  });
+}
+$("#csv").addEventListener("click",function(){
+  var rows=[["email","subscribed_at","lang","active"]].concat(SUBS.map(function(x){return [x.email,x.at||"",x.lang||"",x.active?"1":"0"];}));
+  var csv=rows.map(function(r){return r.map(function(c){return '"'+String(c).replace(/"/g,'""')+'"';}).join(",");}).join("\r\n");
+  var blob=new Blob(["\ufeff"+csv],{type:"text/csv;charset=utf-8"});
+  var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="sarangbang-subscribers.csv";a.click();
+});
+
+/* ---------- cms ---------- */
+var FIELDS=[["hero.h1a","히어로 제목 1"],["hero.h1b","히어로 제목 2 (강조)"],["hero.lead","히어로 설명"],
+  ["ol5.title","한 줄로 보는 사랑방 제목"],["ol5.sub","한 줄 요약 부제"],["dec.title","12월 행사 제목"],["lib.lead","자료실 설명"]];
+var DRAFT={};
+function loadCms(){
+  api("/admin",{op:"content_get"}).then(function(j){
+    if(!j.ok)return;
+    DRAFT=j.live.fields||{};
+    $("#fields").innerHTML=FIELDS.map(function(f){
+      return '<div class="field"><label>'+esc(f[1])+' <code style="font-weight:400;color:#8A6A2F">'+f[0]+'</code></label>'+
+        '<textarea data-k="'+f[0]+'">'+esc(DRAFT[f[0]]||"")+'</textarea></div>';
+    }).join("");
+    $("#hist").innerHTML='<h2 style="font-size:12px;margin:6px 0">배포 이력</h2>'+
+      '<div style="font-size:12px">현재 '+((j.live&&j.live.rev)||0)+'판'+(j.live&&j.live.at?' · '+(j.live.at||"").slice(0,16).replace("T"," "):"")+'</div>'+
+      '<div id="histList">'+((j.live&&j.live.history)||[]).map(function(h){
+        return '<div class="row"><span class="g">'+(h.rev||0)+'판 · '+esc((h.at||"").slice(0,16))+'</span><button data-r="'+h.rev+'">되돌리기</button></div>';
+      }).join("")+'</div>';
+    $("#histList").querySelectorAll("button[data-r]").forEach(function(b){
+      b.addEventListener("click",function(){ if(confirm("이 판으로 되돌릴까요?"))
+        api("/admin",{op:"content_revert",rev:b.getAttribute("data-r")}).then(function(r){ if(r.ok){alert("되돌렸습니다.");loadCms();} }); });
+    });
+  });
+}
+function collect(){var o={};document.querySelectorAll("#fields textarea").forEach(function(t){o[t.getAttribute("data-k")]=t.value;});return o;}
+$("#cmsSave").addEventListener("click",function(){
+  api("/admin",{op:"content_save",fields:collect()}).then(function(j){msg($("#cmsMsg"),j.ok?"미리보기로 저장했습니다. '미리보기 열기'로 확인하세요.":"저장하지 못했습니다.",j.ok?"ok":"err");});
+});
+$("#cmsPub").addEventListener("click",function(){
+  if(!confirm("지금 문구로 사이트에 배포할까요?"))return;
+  api("/admin",{op:"content_save",fields:collect()}).then(function(){return api("/admin",{op:"content_publish"});})
+    .then(function(j){msg($("#cmsMsg"),j.ok?"배포했습니다. 방문자 화면에 반영됩니다.":"배포하지 못했습니다.",j.ok?"ok":"err");loadCms();});
+});
+$("#cmsLoad").addEventListener("click",function(){
+  fetch("https://melasarang.com/?nocache="+Date.now(),{cache:"no-store"}).then(function(r){return r.text();}).then(function(h){
+    var doc=new DOMParser().parseFromString(h,"text/html");
+    document.querySelectorAll("#fields textarea").forEach(function(t){
+      var k=t.getAttribute("data-k"),n=doc.querySelector('[data-cms="'+k+'"]');
+      if(n)t.value=(n.textContent||"").trim();
+    });
+    msg($("#cmsMsg"),"현재 사이트 문구를 불러왔습니다.","ok");
+  }).catch(function(){msg($("#cmsMsg"),"사이트 문구를 불러오지 못했습니다.","err");});
+});
+
+/* ---------- passkeys ---------- */
+function loadKeys(){
+  api("/admin",{op:"wa_list"}).then(function(j){
+    if(!j.ok)return;
+    $("#devs").innerHTML=(j.items||[]).length?j.items.map(function(x){
+      return '<div class="dev"><span>🔑 '+(x.name||"기기")+'</span><span style="color:#5C6A60">'+(x.at||"").slice(0,10)+'</span><button data-i="'+esc(x.id)+'">삭제</button></div>';
+    }).join(""):'<p class="note">등록된 기기가 없습니다.</p>';
+    querySelectorAllDel();
+  });
+}
+function querySelectorAllDel(){
+  $("#devs").querySelectorAll("button[data-i]").forEach(function(b){
+    b.addEventListener("click",function(){ if(confirm("이 기기의 지문 로그인을 삭제할까요?"))
+      api("/admin",{op:"wa_del",id:b.getAttribute("data-i")}).then(loadKeys); });
+  });
+}
+$("#regKey").addEventListener("click",async function(){
+  var b=this;b.disabled=true;
+  try{
+    if(!window.PublicKeyCredential){msg($("#keyMsg"),"이 브라우저는 지문 등록을 지원하지 않습니다.","err");b.disabled=false;return;}
+    var ch=await api("/admin",{op:"wa_chal",kind:"reg"});
+    if(!ch.ok){msg($("#keyMsg"),"등록을 시작할 수 없습니다.","err");b.disabled=false;return;}
+    var cred=await navigator.credentials.create({publicKey:{
+      challenge:b64uToBuf(ch.challenge),
+      rp:{id:ch.rpId,name:"멜라루카 사랑방"},
+      user:{id:b64uToBuf(ch.user.id),name:ch.user.name,displayName:ch.user.displayName},
+      pubKeyCredParams:[{type:"public-key",alg:-7},{type:"public-key",alg:-257}],
+      authenticatorSelection:{residentKey:"preferred",userVerification:"preferred"},
+      timeout:60000,attestation:"none"}});
+    var res=await api("/admin",{op:"wa_reg",sid:ch.sid,clientDataJSON:bufToB64u(cred.response.clientDataJSON),
+      attestationObject:bufToB64u(cred.response.attestationObject),name:(navigator.platform||"기기")});
+    b.disabled=false;
+    if(res.ok){msg($("#keyMsg"),"이 기기를 등록했습니다. 다음부터 지문으로 로그인할 수 있습니다.","ok");loadKeys();}
+    else msg($("#keyMsg"),res.error==="max_devices"?"기기는 최대 3대까지 등록됩니다.":"등록하지 못했습니다.","err");
+  }catch(e){b.disabled=false;msg($("#keyMsg"),"등록이 취소되었거나 실패했습니다.","err");}
+});
+
+/* nav */
+document.querySelectorAll("nav button").forEach(function(b){b.addEventListener("click",function(){show(b.getAttribute("data-t"));});});
+/* resume session */
+api("/admin",{op:"me"}).then(function(j){ if(j.ok)enter(j.email); });
+})();
+</script>
+<script>if("serviceWorker" in navigator){addEventListener("load",function(){navigator.serviceWorker.register("/admin/sw.js",{scope:"/admin/"}).catch(function(){});});}</script>
+</body>
+</html>
