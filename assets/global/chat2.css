@@ -68,6 +68,12 @@ html.c2-open,html.c2-open body{overflow:hidden}
   .c2-t small{font-size:9.5px}
   .c2-log{padding:12px 11px 6px}
   .c2-msg{font-size:13.5px}
-  .c2-hact button{font-size:10px;padding:6px 7px}
+  .c2-hact button{font-size:10px;padding:6px 7px;white-space:nowrap}
+  .c2-t{min-width:0;flex:1}
+  .c2-t b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:15px}
+  .c2-t small{display:none}
+  .c2-hact{gap:4px;flex:0 0 auto}
+  .c2-n{font-size:0 !important;width:32px;height:30px;padding:0 !important;display:grid;place-items:center}
+  .c2-n:before{content:"↺";font-size:15px}
 }
 @media(max-height:520px){.c2{height:100%;bottom:0;border-radius:0}}
