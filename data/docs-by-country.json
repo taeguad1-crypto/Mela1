@@ -1,0 +1,202 @@
+{
+ "US": {
+  "name": "미국",
+  "official": "https://www.melaleuca.com/",
+  "catalog": "https://www.melaleuca.com/productstore",
+  "price": "https://www.melaleuca.com/productstore",
+  "join": "https://www.melaleuca.com/account/create-account",
+  "plan": "https://www.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://www.melaleuca.com/productstore/extra-savings/monthly-specials",
+  "verified": ""
+ },
+ "CA": {
+  "name": "캐나다",
+  "official": "https://ca.melaleuca.com/",
+  "catalog": "https://ca.melaleuca.com/productstore",
+  "price": "https://ca.melaleuca.com/productstore",
+  "join": "https://ca.melaleuca.com/account/create-account",
+  "plan": "https://ca.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://ca.melaleuca.com/productstore/extra-savings/monthly-specials",
+  "verified": ""
+ },
+ "MX": {
+  "name": "멕시코",
+  "official": "https://mx.melaleuca.com/",
+  "catalog": "https://mx.melaleuca.com/productstore",
+  "price": "https://mx.melaleuca.com/productstore",
+  "join": "https://mx.melaleuca.com/account/create-account",
+  "plan": "https://mx.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://mx.melaleuca.com/productstore",
+  "verified": ""
+ },
+ "KR": {
+  "name": "대한민국",
+  "official": "https://kr.melaleuca.com/",
+  "catalog": "https://kr.melaleuca.com/help-center/resources",
+  "price": "assets/catalogs/멜라루카-가격표-202612-web.pdf",
+  "join": "https://kr.melaleuca.com/account/create-account",
+  "plan": "assets/catalogs/멜라루카-보상플랜-web.pdf",
+  "promo": "https://kr.melaleuca.com/productstore/announcements",
+  "verified": "2026-12-09"
+ },
+ "JP": {
+  "name": "일본",
+  "official": "https://jp.melaleuca.com/",
+  "catalog": "https://jp.melaleuca.com/productstore",
+  "price": "https://jp.melaleuca.com/productstore",
+  "join": "https://jp.melaleuca.com/account/create-account",
+  "plan": "https://jp.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://jp.melaleuca.com/productstore/extra-savings",
+  "verified": ""
+ },
+ "CN": {
+  "name": "중국",
+  "official": "https://www.melaleuca.com.cn/",
+  "catalog": "https://www.melaleuca.com.cn/productstore",
+  "price": "https://www.melaleuca.com.cn/productstore",
+  "join": "https://www.melaleuca.com.cn/account/create-account",
+  "plan": "https://www.melaleuca.com.cn/our-story/become-a-member",
+  "promo": "https://www.melaleuca.com.cn/productstore",
+  "verified": ""
+ },
+ "TW": {
+  "name": "대만",
+  "official": "https://tw.melaleuca.com/home",
+  "catalog": "https://tw.melaleuca.com/productstore",
+  "price": "https://tw.melaleuca.com/productstore",
+  "join": "https://tw.melaleuca.com/account/create-account",
+  "plan": "https://tw.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://tw.melaleuca.com/home/productstore/extra-savings/monthly-specials",
+  "verified": ""
+ },
+ "HK": {
+  "name": "홍콩",
+  "official": "https://hk.melaleuca.com/home",
+  "catalog": "https://hk.melaleuca.com/productstore",
+  "price": "https://hk.melaleuca.com/productstore",
+  "join": "https://hk.melaleuca.com/account/create-account",
+  "plan": "https://hk.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://hk.melaleuca.com/home/productstore/extra-savings/monthly-specials",
+  "verified": ""
+ },
+ "SG": {
+  "name": "싱가포르",
+  "official": "https://sg.melaleuca.com/",
+  "catalog": "https://sg.melaleuca.com/productstore",
+  "price": "https://sg.melaleuca.com/productstore",
+  "join": "https://sg.melaleuca.com/account/create-account",
+  "plan": "https://sg.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://sg.melaleuca.com/productstore/extra-savings",
+  "verified": ""
+ },
+ "MY": {
+  "name": "말레이시아",
+  "official": "https://malaysia.melaleuca.com/",
+  "catalog": "https://malaysia.melaleuca.com/productstore",
+  "price": "https://malaysia.melaleuca.com/productstore",
+  "join": "https://malaysia.melaleuca.com/account/create-account",
+  "plan": "https://malaysia.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://malaysia.melaleuca.com/productstore/extra-savings",
+  "verified": ""
+ },
+ "PH": {
+  "name": "필리핀",
+  "official": "https://ph.melaleuca.com/",
+  "catalog": "https://ph.melaleuca.com/productstore",
+  "price": "https://ph.melaleuca.com/productstore",
+  "join": "https://ph.melaleuca.com/account/create-account",
+  "plan": "https://ph.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://ph.melaleuca.com/productstore/extra-savings",
+  "verified": ""
+ },
+ "AU": {
+  "name": "호주",
+  "official": "https://australia.melaleuca.com/",
+  "catalog": "https://australia.melaleuca.com/productstore",
+  "price": "https://australia.melaleuca.com/productstore",
+  "join": "https://australia.melaleuca.com/account/create-account",
+  "plan": "https://australia.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://australia.melaleuca.com/productstore/extra-savings",
+  "verified": ""
+ },
+ "NZ": {
+  "name": "뉴질랜드",
+  "official": "https://newzealand.melaleuca.com/",
+  "catalog": "https://newzealand.melaleuca.com/productstore",
+  "price": "https://newzealand.melaleuca.com/productstore",
+  "join": "https://newzealand.melaleuca.com/account/create-account",
+  "plan": "https://newzealand.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://newzealand.melaleuca.com/productstore/extra-savings",
+  "verified": ""
+ },
+ "GB": {
+  "name": "영국",
+  "official": "https://uk.melaleuca.com/",
+  "catalog": "https://uk.melaleuca.com/productstore",
+  "price": "https://uk.melaleuca.com/productstore",
+  "join": "https://uk.melaleuca.com/account/create-account",
+  "plan": "https://uk.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://uk.melaleuca.com/productstore/extra-savings",
+  "verified": ""
+ },
+ "IE": {
+  "name": "아일랜드",
+  "official": "https://ie.melaleuca.com/",
+  "catalog": "https://ie.melaleuca.com/productstore",
+  "price": "https://ie.melaleuca.com/productstore",
+  "join": "https://ie.melaleuca.com/account/create-account",
+  "plan": "https://ie.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://ie.melaleuca.com/productstore/extra-savings",
+  "verified": ""
+ },
+ "DE": {
+  "name": "독일",
+  "official": "https://de.melaleuca.com/",
+  "catalog": "https://de.melaleuca.com/productstore",
+  "price": "https://de.melaleuca.com/productstore",
+  "join": "https://de.melaleuca.com/account/create-account",
+  "plan": "https://de.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://de.melaleuca.com/productstore/extra-savings",
+  "verified": ""
+ },
+ "AT": {
+  "name": "오스트리아",
+  "official": "https://de.melaleuca.com/",
+  "catalog": "https://de.melaleuca.com/productstore",
+  "price": "https://de.melaleuca.com/productstore",
+  "join": "https://de.melaleuca.com/account/create-account",
+  "plan": "https://de.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://de.melaleuca.com/productstore/extra-savings",
+  "verified": ""
+ },
+ "NL": {
+  "name": "네덜란드",
+  "official": "https://nl.melaleuca.com/",
+  "catalog": "https://nl.melaleuca.com/productstore",
+  "price": "https://nl.melaleuca.com/productstore",
+  "join": "https://nl.melaleuca.com/account/create-account",
+  "plan": "https://nl.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://nl.melaleuca.com/productstore/extra-savings",
+  "verified": ""
+ },
+ "PL": {
+  "name": "폴란드",
+  "official": "https://pl.melaleuca.com/",
+  "catalog": "https://pl.melaleuca.com/productstore",
+  "price": "https://pl.melaleuca.com/productstore",
+  "join": "https://pl.melaleuca.com/account/create-account",
+  "plan": "https://pl.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://pl.melaleuca.com/productstore/extra-savings",
+  "verified": ""
+ },
+ "LT": {
+  "name": "리투아니아",
+  "official": "https://lt.melaleuca.com/",
+  "catalog": "https://lt.melaleuca.com/productstore",
+  "price": "https://lt.melaleuca.com/productstore",
+  "join": "https://lt.melaleuca.com/account/create-account",
+  "plan": "https://lt.melaleuca.com/help-center/incomestatistics",
+  "promo": "https://lt.melaleuca.com/productstore/extra-savings",
+  "verified": ""
+ }
+}

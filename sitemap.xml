@@ -1,303 +1,476 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/</loc>
+<loc>https://melasarang.com/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>1.0</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/business/</loc>
+<loc>https://melasarang.com/business/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>0.9</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/business/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/business/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/business/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/business/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/business/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/business/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/business/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/business/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/business/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/business/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/business/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/business/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/business/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/business/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/business/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/business/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/business/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/en/</loc>
+<loc>https://melasarang.com/en/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>1.0</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/en/business/</loc>
+<loc>https://melasarang.com/en/business/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>0.9</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/business/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/business/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/business/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/business/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/business/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/business/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/business/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/business/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/business/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/business/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/business/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/business/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/business/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/business/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/business/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/business/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/business/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/ja/</loc>
+<loc>https://melasarang.com/ja/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>1.0</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/ja/business/</loc>
+<loc>https://melasarang.com/ja/business/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>0.9</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/business/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/business/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/business/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/business/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/business/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/business/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/business/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/business/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/business/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/business/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/business/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/business/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/business/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/business/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/business/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/business/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/business/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/zh-tw/</loc>
+<loc>https://melasarang.com/zh-tw/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>1.0</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/zh-tw/business/</loc>
+<loc>https://melasarang.com/zh-tw/business/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>0.9</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/business/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/business/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/business/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/business/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/business/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/business/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/business/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/business/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/business/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/business/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/business/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/business/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/business/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/business/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/business/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/business/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/business/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/zh-cn/</loc>
+<loc>https://melasarang.com/zh-cn/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>1.0</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/zh-cn/business/</loc>
+<loc>https://melasarang.com/zh-cn/business/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>0.9</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/business/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/business/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/business/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/business/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/business/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/business/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/business/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/business/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/business/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/business/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/business/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/business/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/business/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/business/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/business/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/business/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/business/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/es/</loc>
+<loc>https://melasarang.com/es/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>1.0</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/es/business/</loc>
+<loc>https://melasarang.com/es/business/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>0.9</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/business/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/business/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/business/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/business/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/business/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/business/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/business/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/business/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/business/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/business/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/business/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/business/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/business/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/business/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/business/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/business/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/business/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/de/</loc>
+<loc>https://melasarang.com/de/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>1.0</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/de/business/</loc>
+<loc>https://melasarang.com/de/business/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>0.9</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/business/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/business/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/business/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/business/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/business/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/business/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/business/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/business/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/business/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/business/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/business/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/business/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/business/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/business/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/business/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/business/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/business/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/nl/</loc>
+<loc>https://melasarang.com/nl/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>1.0</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/nl/business/</loc>
+<loc>https://melasarang.com/nl/business/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>0.9</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/business/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/business/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/business/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/business/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/business/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/business/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/business/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/business/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/business/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/business/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/business/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/business/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/business/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/business/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/business/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/business/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/business/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/pl/</loc>
+<loc>https://melasarang.com/pl/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>1.0</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/pl/business/</loc>
+<loc>https://melasarang.com/pl/business/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>0.9</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/business/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/business/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/business/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/business/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/business/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/business/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/business/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/business/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/business/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/business/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/business/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/business/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/business/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/business/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/business/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/business/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/business/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/ms/</loc>
+<loc>https://melasarang.com/ms/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>1.0</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/"/>
 </url>
 <url>
-<loc>https://melaleuca-sarangbang.netlify.app/ms/business/</loc>
+<loc>https://melasarang.com/ms/business/</loc>
 <lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq><priority>0.9</priority>
-<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melaleuca-sarangbang.netlify.app/business/"/>
-<xhtml:link rel="alternate" hreflang="en" href="https://melaleuca-sarangbang.netlify.app/en/business/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://melaleuca-sarangbang.netlify.app/ja/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melaleuca-sarangbang.netlify.app/zh-tw/business/"/>
-<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melaleuca-sarangbang.netlify.app/zh-cn/business/"/>
-<xhtml:link rel="alternate" hreflang="es" href="https://melaleuca-sarangbang.netlify.app/es/business/"/>
-<xhtml:link rel="alternate" hreflang="de" href="https://melaleuca-sarangbang.netlify.app/de/business/"/>
-<xhtml:link rel="alternate" hreflang="nl" href="https://melaleuca-sarangbang.netlify.app/nl/business/"/>
-<xhtml:link rel="alternate" hreflang="pl" href="https://melaleuca-sarangbang.netlify.app/pl/business/"/>
-<xhtml:link rel="alternate" hreflang="ms" href="https://melaleuca-sarangbang.netlify.app/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/business/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/business/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/business/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/business/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/business/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/business/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/business/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/business/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/business/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/business/"/>
+</url>
+<url>
+<loc>https://melasarang.com/fr/</loc>
+<lastmod>2026-12-09</lastmod>
+<changefreq>weekly</changefreq><priority>1.0</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/"/>
+</url>
+<url>
+<loc>https://melasarang.com/fr/business/</loc>
+<lastmod>2026-12-09</lastmod>
+<changefreq>weekly</changefreq><priority>0.9</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/business/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/business/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/business/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/business/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/business/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/business/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/business/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/business/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/business/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/business/"/>
+</url>
+<url>
+<loc>https://melasarang.com/lt/</loc>
+<lastmod>2026-12-09</lastmod>
+<changefreq>weekly</changefreq><priority>1.0</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/"/>
+</url>
+<url>
+<loc>https://melasarang.com/lt/business/</loc>
+<lastmod>2026-12-09</lastmod>
+<changefreq>weekly</changefreq><priority>0.9</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/business/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/business/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/business/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/business/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/business/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/business/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/business/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/business/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/business/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/business/"/>
+</url>
+<url>
+<loc>https://melasarang.com/tl/</loc>
+<lastmod>2026-12-09</lastmod>
+<changefreq>weekly</changefreq><priority>1.0</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/"/>
+</url>
+<url>
+<loc>https://melasarang.com/tl/business/</loc>
+<lastmod>2026-12-09</lastmod>
+<changefreq>weekly</changefreq><priority>0.9</priority>
+<xhtml:link rel="alternate" hreflang="ko-KR" href="https://melasarang.com/business/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://melasarang.com/en/business/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://melasarang.com/ja/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://melasarang.com/zh-tw/business/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://melasarang.com/zh-cn/business/"/>
+<xhtml:link rel="alternate" hreflang="es" href="https://melasarang.com/es/business/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://melasarang.com/de/business/"/>
+<xhtml:link rel="alternate" hreflang="nl" href="https://melasarang.com/nl/business/"/>
+<xhtml:link rel="alternate" hreflang="pl" href="https://melasarang.com/pl/business/"/>
+<xhtml:link rel="alternate" hreflang="ms" href="https://melasarang.com/ms/business/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://melasarang.com/fr/business/"/>
+<xhtml:link rel="alternate" hreflang="lt" href="https://melasarang.com/lt/business/"/>
+<xhtml:link rel="alternate" hreflang="tl" href="https://melasarang.com/tl/business/"/>
+</url>
+<url>
+<loc>https://melasarang.com/melaleuca-products.html</loc>
+<lastmod>2026-12-09</lastmod>
+<changefreq>weekly</changefreq><priority>0.9</priority>
 </url>
 </urlset>

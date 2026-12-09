@@ -1,140 +1,209 @@
-<!doctype html>
-<html lang="ko">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#073b33">
-  <meta name="robots" content="noindex,nofollow">
-  <title>개인 고객 정보관리 | 멜라루카 사랑방</title>
-  <style>
-    :root{--green:#08745f;--navy:#092d4b;--ink:#153a33;--muted:#617b73;--line:#c7e2d9;--danger:#a33a49}*{box-sizing:border-box}html{font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif;background:#edf8f4;color:var(--ink)}body{margin:0;overflow-x:hidden}button,input,select{font:inherit}.top{position:sticky;top:0;z-index:20;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:9px;align-items:center;padding:calc(9px + env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 9px max(12px,env(safe-area-inset-left));background:#fffffff2;border-bottom:1px solid var(--line)}.top a,.top button{height:44px;border:0;border-radius:13px;padding:0 12px;background:#e0f2eb;color:#174b40;text-decoration:none;display:grid;place-items:center;font-weight:900}.brand{min-width:0}.brand b,.brand small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.brand small{font-size:11px;color:var(--muted)}.wrap{width:min(100%,1100px);margin:auto;padding:20px max(14px,env(safe-area-inset-right)) calc(120px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}.login{width:min(100%,520px);margin:28px auto;padding:24px;border-radius:26px;background:#fff;border:1px solid var(--line);box-shadow:0 18px 48px #173f321d}.login-photo{height:180px;margin:-24px -24px 21px;border-radius:26px 26px 0 0;background:linear-gradient(180deg,#052f2920,#052f29bd),url('https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1100&q=86') center/cover;display:grid;align-content:end;padding:20px;color:#fff}.login-photo h1{margin:5px 0;font-size:30px}.login-photo p{margin:0;color:#e3fff5;font-size:13px}.form{display:grid;gap:12px}.field{display:grid;gap:6px}.field label{font-weight:850}.field input,.field select{width:100%;min-width:0;padding:13px;border:1px solid #b8d8cd;border-radius:13px;background:#f9fffc;color:var(--ink)}.form button,.primary{min-height:52px;border:0;border-radius:14px;background:linear-gradient(135deg,#13a17f,#086551);color:#fff;font-weight:900}.note{margin:13px 0 0;padding:12px;border-radius:13px;background:#fff8df;border:1px solid #efd383;color:#634d12;font-size:12px;line-height:1.55}.status{min-height:20px;margin:7px 0;color:var(--danger);font-weight:800;font-size:13px}.dashboard[hidden],.login[hidden],.modal[hidden]{display:none}.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:19px;border-radius:24px;background:linear-gradient(135deg,#073c33,#08785f);color:#fff}.hero h1{margin:3px 0;font-size:clamp(25px,6vw,38px)}.hero p{margin:0;color:#d8fff1}.hero button{min-height:44px;border:1px solid #ffffff66;border-radius:13px;background:#ffffff18;color:#fff;padding:8px 13px;font-weight:850}.summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}.stat{padding:15px;border-radius:18px;background:#fff;border:1px solid var(--line);min-width:0}.stat span,.stat b{display:block}.stat span{color:var(--muted);font-size:12px}.stat b{margin-top:5px;font-size:23px;overflow-wrap:anywhere}.toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:9px;margin-bottom:12px}.toolbar input{min-width:0;padding:12px;border-radius:13px;border:1px solid #b8d8cd}.toolbar button{min-height:46px;border:0;border-radius:13px;padding:8px 14px;background:var(--green);color:#fff;font-weight:900}.toolbar .soft{background:#dfeee9;color:#174b40}.panel{overflow:hidden;border:1px solid var(--line);border-radius:21px;background:#fff;margin:12px 0}.panel h2{margin:0;padding:16px 17px;border-bottom:1px solid #e0eee9;font-size:19px}.scroll{overflow:auto}.table{width:100%;border-collapse:collapse;min-width:760px}.table th,.table td{text-align:left;padding:12px;border-bottom:1px solid #e3eee9;font-size:13px}.table th{color:#537168;background:#f6fcf9}.table button{border:0;border-radius:9px;padding:7px 9px;font-size:12px;font-weight:850}.edit{background:#e1f3ed;color:#125344}.delete{background:#fdecef;color:#973245}.empty{padding:30px;text-align:center;color:var(--muted)}.modal{position:fixed;inset:0;z-index:50;background:#04201cc7;padding:calc(18px + env(safe-area-inset-top)) 14px calc(18px + env(safe-area-inset-bottom));overflow:auto}.dialog{width:min(100%,560px);margin:auto;padding:21px;border-radius:24px;background:#fff}.dialog h2{margin-top:0}.dialog-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}.dialog-actions button{min-height:48px;border:0;border-radius:13px;font-weight:900}.cancel{background:#e7f0ed;color:#254c43}.save{background:var(--green);color:#fff}.privacy{font-size:12px;color:var(--muted);line-height:1.55}.voice-help{margin-top:13px;padding:13px;border-radius:16px;background:#e8f7f1;color:#245a4e;font-size:13px}.foot{text-align:center;color:#71867f;font-size:11px;margin-top:17px}
-    @media(max-width:720px){.summary{grid-template-columns:repeat(2,minmax(0,1fr))}.toolbar{grid-template-columns:minmax(0,1fr) auto}.toolbar .soft{grid-column:1/-1}.hero{grid-template-columns:1fr}.hero button{justify-self:start}}
-    @media(max-width:380px){.summary{gap:7px}.stat{padding:12px}.stat b{font-size:19px}.login{padding:18px}.login-photo{margin:-18px -18px 18px}.top{grid-template-columns:44px minmax(0,1fr) auto}.top button{padding:0 9px}}
-  </style>
-  <style>
-    .form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field.wide{grid-column:1/-1}.field textarea{width:100%;min-height:100px;padding:13px;border:1px solid #b8d8cd;border-radius:13px;background:#f9fffc;color:var(--ink);font:inherit;resize:vertical}.check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.safe-box{padding:12px;border-radius:13px;border:1px solid #e5c76e;background:#fff8df;color:#634d12;font-size:12px;line-height:1.55}.table{min-width:1580px}.memo-preview{max-width:220px;white-space:normal;line-height:1.45}.stage{display:inline-block;padding:5px 8px;border-radius:999px;background:#e4f4ee;color:#145442;font-size:12px;font-weight:900}.toolbar select{min-width:0;padding:12px;border-radius:13px;border:1px solid #b8d8cd;background:#fff}.detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.detail-item{padding:11px;border-radius:13px;background:#f3faf6}.detail-item span,.detail-item b{display:block}.detail-item span{font-size:12px;color:var(--muted)}.detail-item b{margin-top:4px;overflow-wrap:anywhere}.detail-item.wide{grid-column:1/-1}.detail-note{white-space:pre-wrap;line-height:1.5}
-    @media(max-width:760px){.form-grid,.check-grid,.detail-grid{grid-template-columns:1fr}.field.wide,.detail-item.wide{grid-column:auto}.toolbar{grid-template-columns:1fr 1fr}.toolbar input,.toolbar select{grid-column:1/-1}}
-  </style>
-  <style>
-    .summary.auto{grid-template-columns:repeat(5,minmax(0,1fr))}
-    .task-panel{padding:16px 17px}.campaign{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px;border-radius:15px;background:#fff7d8;border:1px solid #ead072;color:#604b0d}.campaign b,.campaign span{display:block}.campaign span{margin-top:4px;font-size:12px}.campaign a{min-height:44px;padding:9px 13px;border-radius:12px;display:grid;place-items:center;text-align:center;text-decoration:none;background:#4a3210;color:#fff;font-weight:900}.task-list{display:grid;gap:8px;margin-top:11px}.task{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px;border-radius:14px;background:#f3faf6}.task b,.task span{display:block}.task span{font-size:12px;color:var(--muted);margin-top:3px}.task button{border:0;border-radius:10px;padding:8px 10px;background:var(--green);color:#fff;font-weight:850}.contact-actions{display:flex;gap:5px;flex-wrap:wrap}.contact-actions button{white-space:nowrap}.consent{display:flex;gap:8px;align-items:flex-start;padding:11px;border-radius:12px;background:#eff8f3;font-size:12px;line-height:1.45}.consent input{margin-top:3px}
-    @media(max-width:820px){.summary.auto{grid-template-columns:repeat(2,minmax(0,1fr))}.summary.auto .stat:last-child{grid-column:1/-1}.campaign{grid-template-columns:1fr}.campaign a{justify-self:start}}
-  </style>
-</head>
-<body>
-  <header class="top"><a href="melaleuca-hub.html" aria-label="사랑방 홈">←</a><div class="brand"><b>멜라루카 사랑방 · 개인 고객관리</b><small>기기 안 암호화 저장 · 민감정보 저장 금지</small></div><button onclick="window.__SARANGBANG_LISTEN__?.()">◉</button></header>
-  <main class="wrap">
-    <section class="login" id="setupBox" hidden>
-      <div class="login-photo"><b>FIRST SETUP</b><h1>관리자 계정 만들기</h1><p>이 기기에서 사용할 관리자 정보를 설정하세요.</p></div>
-      <form class="form" id="setupForm">
-        <div class="field"><label for="setupId">관리자 아이디</label><input id="setupId" required maxlength="40" autocomplete="username"></div>
-        <div class="field"><label for="setupPhone">관리자 전화번호</label><input id="setupPhone" required maxlength="20" inputmode="tel" autocomplete="tel"></div>
-        <div class="field"><label for="setupPassword">로그인 암호</label><input id="setupPassword" required minlength="8" maxlength="80" type="password" autocomplete="new-password" placeholder="8자 이상"></div>
-        <div class="field"><label for="setupPassword2">암호 확인</label><input id="setupPassword2" required minlength="8" maxlength="80" type="password" autocomplete="new-password"></div>
-        <p class="status" id="setupStatus" aria-live="polite"></p><button type="submit">암호화 고객 관리 시작</button>
-      </form>
-      <p class="note">암호를 잊으면 복구할 수 없습니다. 주민등록번호·계좌·카드번호·비밀번호·건강정보는 저장하지 마세요. 실제 여러 기기·여러 직원 로그인은 별도 인증 서버 연결이 필요합니다.</p>
-    </section>
-    <section class="login" id="loginBox" hidden>
-      <div class="login-photo"><b>PRIVATE MEMBER CRM</b><h1>고객 관리 로그인</h1><p>등록한 관리자 아이디와 암호를 입력하세요.</p></div>
-      <form class="form" id="loginForm">
-        <div class="field"><label for="loginId">관리자 아이디</label><input id="loginId" required maxlength="40" autocomplete="username"></div>
-        <div class="field"><label for="loginPassword">로그인 암호</label><input id="loginPassword" required type="password" autocomplete="current-password"></div>
-        <p class="status" id="loginStatus" aria-live="polite"></p><button type="submit">로그인</button>
-      </form>
-      <p class="note">연속 5회 실패하면 30초 동안 로그인이 잠깁니다. 이 화면은 고객 데이터를 외부 서버로 전송하지 않습니다.</p>
-    </section>
-    <section class="dashboard" id="dashboard" hidden>
-      <header class="hero"><div><small>PRIVATE CUSTOMER ROOM</small><h1>개인 고객관리</h1><p id="welcome">가입·제품·주문·승급·다음 연락을 한눈에 확인하세요.</p></div><button id="logout" type="button">로그아웃</button></header>
-      <section class="summary auto"><article class="stat"><span>전체 회원</span><b id="memberCount">0명</b></article><article class="stat"><span>이번 달 주문</span><b id="monthOrders">0건</b></article><article class="stat"><span>이번 달 구매액</span><b id="monthSales">0원</b></article><article class="stat"><span>오늘 할 일</span><b id="todayTasks">0건</b></article><article class="stat"><span>최근 등록일</span><b id="lastJoin">-</b></article></section>
-      <div class="toolbar"><input id="search" type="search" placeholder="이름·전화·지역·추천인·디렉터·제품·메모 검색"><select id="stageFilter" aria-label="고객관리 단계"><option value="">전체 단계</option><option>신규문의</option><option>상담중</option><option>후속관리</option><option>가입완료</option><option>보류</option><option>탈퇴</option></select><button type="button" id="addCustomer">고객 등록</button><button type="button" class="soft" id="exportCsv">명단 내려받기</button></div>
-      <section class="panel"><h2>자동 고객관리 · 오늘 할 일</h2><div class="task-panel"><div class="campaign" id="campaign"></div><div class="task-list" id="taskList"></div></div></section>
-      <section class="panel"><h2>개인 고객관리 명단 · 검색 결과</h2><div class="scroll" id="customerTable"></div></section>
-      <section class="panel"><h2>주문·제품 구매 내역</h2><div class="scroll" id="orderTable"></div></section>
-      <p class="voice-help"><b>음성 지원:</b> “회원 등록”, “오늘 할 일”, “문자 준비”, “이번 달 주문”, “고객 홍길동 검색”, “로그아웃”이라고 말씀하세요.</p>
-      <p class="foot">기기 내 암호화 저장 · 자동 서버 동기화 없음 · 운영 전 개인정보 처리방침과 권한 관리를 별도로 구성하세요.</p>
-    </section>
-  </main>
-  <div class="modal" id="customerModal" hidden><form class="dialog" id="customerForm"><h2 id="customerTitle">개인 고객 등록</h2><input type="hidden" id="customerKey"><div class="form-grid">
-    <div class="field"><label for="memberId">회원/고객 번호</label><input id="memberId" required maxlength="50" placeholder="내부 관리번호"></div><div class="field"><label for="memberName">이름/호칭</label><input id="memberName" required maxlength="40"></div>
-    <div class="field"><label for="memberPhone">전화번호</label><input id="memberPhone" required maxlength="20" inputmode="tel"></div><div class="field"><label for="memberRegion">지역</label><input id="memberRegion" maxlength="60" placeholder="시·군·구까지만"></div>
-    <div class="field"><label for="memberStage">고객관리 단계</label><select id="memberStage"><option>신규문의</option><option>상담중</option><option>후속관리</option><option>가입완료</option><option>보류</option><option>탈퇴</option></select></div><div class="field"><label for="memberStatus">회원 상태</label><select id="memberStatus"><option>활성</option><option>대기</option><option>휴면</option><option>해지</option></select></div>
-    <div class="field"><label for="registeredAt">등록일</label><input id="registeredAt" required type="date"></div><div class="field"><label for="joinMonth">가입월</label><input id="joinMonth" type="month"></div>
-    <div class="field"><label for="reRegisteredAt">재등록일</label><input id="reRegisteredAt" type="date"></div><div class="field"><label for="withdrawnAt">탈퇴일</label><input id="withdrawnAt" type="date"></div>
-    <div class="field"><label for="lastContact">최근 상담일</label><input id="lastContact" type="date"></div><div class="field"><label for="nextContact">다음 연락일</label><input id="nextContact" type="date"></div>
-    <div class="field"><label for="sponsor">직추천인</label><input id="sponsor" maxlength="60"></div><div class="field"><label for="director">직추천 디렉터</label><input id="director" maxlength="60"></div>
-    <div class="field"><label for="directCount">직추천 수</label><input id="directCount" min="0" max="9999" type="number"></div><div class="field"><label for="leadershipPoints">리더십 포인트</label><input id="leadershipPoints" min="0" step="0.01" type="number"></div>
-    <div class="field"><label for="promotionMonth">승급월</label><input id="promotionMonth" type="month"></div><div class="field"><label for="productMonth">제품 확인월</label><input id="productMonth" type="month"></div>
-    <div class="field wide"><label for="productSummary">월 제품 현황</label><input id="productSummary" maxlength="180" placeholder="제품명 · 주문현황"></div>
-    <div class="field wide"><label for="prospectList">명단 리스트 작성란</label><textarea id="prospectList" maxlength="1500" placeholder="소개 가능 명단, 관계, 다음 행동만 기록하세요."></textarea></div>
-    <div class="field wide"><label for="memberMemo">고객 메모 저장소</label><textarea id="memberMemo" maxlength="3000" placeholder="상담 요약·관심 제품·다음 행동을 기록하세요. 주민번호·카드·계좌정보는 입력하지 마세요."></textarea></div>
-    <div class="field wide"><label>고객관리 체크란</label><div class="check-grid"><label class="consent"><input id="checkFirstCall" type="checkbox"><span>첫 상담 완료</span></label><label class="consent"><input id="checkOfficialGuide" type="checkbox"><span>공식 가입·제품 안내</span></label><label class="consent"><input id="checkOrder" type="checkbox"><span>월 주문 현황 확인</span></label><label class="consent"><input id="checkFollowup" type="checkbox"><span>후속 연락 완료</span></label><label class="consent"><input id="privacyConsent" type="checkbox"><span>고객관리용 개인정보 수집·이용 동의 확인</span></label><label class="consent"><input id="marketingConsent" type="checkbox"><span>광고성 문자·카카오 수신 동의 확인</span></label><label class="consent"><input id="officialPaymentRegistered" type="checkbox"><span>본사/결제사에 결제수단 등록됨</span></label><label class="consent"><input id="officialAccountRegistered" type="checkbox"><span>본사 공식 시스템에 계좌 등록됨</span></label></div></div>
-    <div class="field wide"><div class="safe-box"><b>저장 금지:</b> 주민등록번호, 전체 카드번호, 유효기간·CVC, 통장·계좌번호, 비밀번호, 인증번호, 건강정보. 상세주소 대신 지역만 기록하세요.</div></div>
-  </div><p class="privacy">필요한 최소 정보만 등록하고 처리 목적이 끝나면 삭제하세요. 수신거부 고객에게 광고 문자를 보내지 마세요.</p><div class="dialog-actions"><button type="button" class="cancel" data-close>취소</button><button class="save" type="submit">암호화 저장</button></div></form></div>
-  <div class="modal" id="detailModal" hidden><section class="dialog"><h2 id="detailTitle">고객 상세정보</h2><div class="detail-grid" id="detailBody"></div><div class="dialog-actions"><button type="button" class="cancel" data-close>닫기</button><button type="button" class="save" id="detailEdit">수정</button></div></section></div>
-  <div class="modal" id="orderModal" hidden><form class="dialog" id="orderForm"><h2>주문 등록</h2><input type="hidden" id="orderCustomerKey"><div class="form"><div class="field"><label for="orderDate">주문일</label><input id="orderDate" required type="date"></div><div class="field"><label for="product">제품/주문명</label><input id="product" required maxlength="100"></div><div class="field"><label for="amount">구매액</label><input id="amount" required min="0" step="1" type="number" inputmode="numeric"></div><div class="field"><label for="orderStatus">주문 상태</label><select id="orderStatus"><option>주문</option><option>결제완료</option><option>배송중</option><option>완료</option><option>취소</option></select></div></div><div class="dialog-actions"><button type="button" class="cancel" data-close>취소</button><button class="save" type="submit">저장</button></div></form></div>
-  <script>
-  (()=>{
-    'use strict';
-    const $=s=>document.querySelector(s),enc=new TextEncoder(),dec=new TextDecoder();
-    const META='mela_love_crm_meta_v1',DATA='mela_love_crm_data_v1',today=()=>new Date().toISOString().slice(0,10);
-    let key=null,state={profile:{id:'',phone:''},customers:[],orders:[]},fails=0,lockedUntil=0,detailKey='';
-    const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-    const fields={id:'memberId',name:'memberName',phone:'memberPhone',region:'memberRegion',stage:'memberStage',status:'memberStatus',registeredAt:'registeredAt',joinMonth:'joinMonth',reRegisteredAt:'reRegisteredAt',withdrawnAt:'withdrawnAt',lastContact:'lastContact',nextContact:'nextContact',sponsor:'sponsor',director:'director',directCount:'directCount',leadershipPoints:'leadershipPoints',promotionMonth:'promotionMonth',productMonth:'productMonth',productSummary:'productSummary',prospectList:'prospectList',memo:'memberMemo'};
-    const checks=['checkFirstCall','checkOfficialGuide','checkOrder','checkFollowup','privacyConsent','marketingConsent','officialPaymentRegistered','officialAccountRegistered'];
-    const checklistCount=c=>['checkFirstCall','checkOfficialGuide','checkOrder','checkFollowup'].filter(k=>c[k]).length;
-    const bytesToB64=b=>btoa(String.fromCharCode(...new Uint8Array(b))),b64ToBytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
-    async function derive(password,salt){const material=await crypto.subtle.importKey('raw',enc.encode(password),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:180000,hash:'SHA-256'},material,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])}
-    async function hashId(id){return [...new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode(id)))].map(x=>x.toString(16).padStart(2,'0')).join('')}
-    const uid=()=>crypto.randomUUID?crypto.randomUUID():[...crypto.getRandomValues(new Uint8Array(16))].map(x=>x.toString(16).padStart(2,'0')).join('');
-    async function encryptData(value,aes){const iv=crypto.getRandomValues(new Uint8Array(12)),cipher=await crypto.subtle.encrypt({name:'AES-GCM',iv},aes,enc.encode(JSON.stringify(value)));return JSON.stringify({iv:bytesToB64(iv),cipher:bytesToB64(cipher)})}
-    async function decryptData(raw,aes){const box=JSON.parse(raw);return JSON.parse(dec.decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64ToBytes(box.iv)},aes,b64ToBytes(box.cipher))))}
-    async function save(){localStorage.setItem(DATA,await encryptData(state,key));render()}
-    const show=id=>['setupBox','loginBox','dashboard'].forEach(x=>$('#'+x).hidden=x!==id);
-    if(!window.crypto||!window.crypto.subtle){show('loginBox');$('#loginStatus').textContent='이 기기에서는 안전한 암호화를 지원하지 않아 고객 관리를 열 수 없습니다.';$('#loginForm button').disabled=true;return}
-    show(localStorage.getItem(META)?'loginBox':'setupBox');
-    $('#setupForm').onsubmit=async e=>{e.preventDefault();const id=$('#setupId').value.trim(),phone=$('#setupPhone').value.trim(),p=$('#setupPassword').value;if(p!==$('#setupPassword2').value){$('#setupStatus').textContent='암호 확인이 일치하지 않습니다.';return}if(!/^[-+() 0-9]{8,20}$/.test(phone)){ $('#setupStatus').textContent='전화번호 형식을 확인해 주세요.';return}try{const salt=crypto.getRandomValues(new Uint8Array(16));key=await derive(p,salt);state={profile:{id,phone},customers:[],orders:[]};localStorage.setItem(META,JSON.stringify({idHash:await hashId(id),salt:bytesToB64(salt),createdAt:new Date().toISOString()}));await save();openDashboard(id)}catch(err){$('#setupStatus').textContent='보안 저장소를 만들지 못했습니다.'}};
-    $('#loginForm').onsubmit=async e=>{e.preventDefault();if(Date.now()<lockedUntil){$('#loginStatus').textContent='잠시 후 다시 시도해 주세요.';return}try{const meta=JSON.parse(localStorage.getItem(META));if(await hashId($('#loginId').value.trim())!==meta.idHash)throw Error();const candidate=await derive($('#loginPassword').value,b64ToBytes(meta.salt));state=await decryptData(localStorage.getItem(DATA),candidate);key=candidate;fails=0;openDashboard(state.profile.id)}catch(err){fails++;if(fails>=5){lockedUntil=Date.now()+30000;fails=0;$('#loginStatus').textContent='로그인 5회 실패로 30초 잠겼습니다.'}else $('#loginStatus').textContent='아이디 또는 암호가 맞지 않습니다.'}};
-    function openDashboard(id){show('dashboard');$('#welcome').textContent=id+' 관리자님, 가입·제품·주문·승급 현황입니다.';render()}
-    $('#logout').onclick=()=>{key=null;state={profile:{id:'',phone:''},customers:[],orders:[]};$('#loginPassword').value='';show('loginBox')};
-    const addDays=(date,days)=>{if(!date)return '';const d=new Date(date+'T00:00:00');d.setDate(d.getDate()+days);return d.toISOString().slice(0,10)};
-    function taskRows(){
-      const now=today(),month=now.slice(0,7),tasks=[];
-      state.customers.filter(c=>(c.status==='활성'||c.status==='대기')&&c.stage!=='탈퇴').forEach(c=>{
-        const trialEnd=addDays(c.registeredAt,30),days=Math.ceil((new Date(trialEnd+'T00:00:00')-new Date(now+'T00:00:00'))/86400000);
-        if(c.nextContact&&c.nextContact<=now)tasks.push({customer:c,kind:'연락 예정',detail:'다음 연락일 '+c.nextContact});
-        if(checklistCount(c)<4)tasks.push({customer:c,kind:'관리 체크',detail:'고객관리 '+checklistCount(c)+'/4 완료'});
-        if(days>=0&&days<=7)tasks.push({customer:c,kind:'체험 종료',detail:trialEnd+' 종료 · '+days+'일 남음'});
-        const ordered=state.orders.some(o=>o.customerKey===c.key&&o.date.startsWith(month)&&o.status!=='취소');
-        if(!ordered&&(c.stage==='가입완료'||[2,10,15,24].includes(new Date().getDate())))tasks.push({customer:c,kind:'이번 달 주문 확인',detail:'이번 달 주문 기록 없음'});
-      });
-      return tasks;
+<!doctype html><html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>고객 관리 · 멜라루카 사랑방</title>
+<meta name="description" content="소개 고객과 주문을 브라우저에 기록하는 사랑방 고객관리 도구.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://melasarang.com/melaleuca-customers.html">
+<style>
+:root{--mel:#2E7D32;--mel2:#35833A;--forest:#0F2A1D;--ink:#1D2620;--muted:#57645B;
+ --ivory:#FFFFFF;--cream:#FAF8F3;--sand:#EFF2EC;--line:rgba(28,59,43,.14);--gold:#B57E45;
+ --sans:"Pretendard","Noto Sans KR","Apple SD Gothic Neo",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.62;-webkit-text-size-adjust:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(100% - 32px,1080px);margin-inline:auto}
+header.top{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+.top-in{display:flex;align-items:center;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800}
+.brand i{width:34px;height:34px;border-radius:10px;background:var(--forest);display:grid;place-items:center;color:#D6B36A;font-style:normal;font-size:16px}
+.brand small{display:block;font-size:10.5px;color:var(--muted);font-weight:600;letter-spacing:.02em}
+.top-act{margin-left:auto;display:flex;gap:8px;align-items:center}
+.top-act a{font-size:12.5px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:7px 12px;background:#fff}
+.top-act a.on{background:var(--mel);border-color:var(--mel);color:#fff}
+.notice{background:var(--mel);color:#F2F8F2;font-size:11.5px;line-height:1.55;padding:9px 16px;text-align:center;word-break:keep-all}
+main{padding:22px 0 48px}
+h1{font-size:clamp(22px,5.4vw,34px);letter-spacing:-.02em;margin:0 0 6px}
+.lead{color:var(--muted);font-size:14px;margin:0 0 18px;max-width:64ch}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+label{display:block;font-size:12.5px;font-weight:700;color:var(--forest);margin:0 0 5px}
+input,select,textarea{width:100%;font:inherit;font-size:15px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--mel);outline-offset:1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-size:14px;font-weight:800;border-radius:999px;padding:12px 18px;border:1px solid var(--mel);background:var(--mel);color:#fff;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--forest);border-color:var(--line)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.muted{color:var(--muted);font-size:12.5px}
+.grid2{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:640px){.grid2{grid-template-columns:1fr 1fr}}
+.pill{display:inline-block;font-size:11px;font-weight:800;border-radius:999px;padding:3px 9px;background:#E4F1E5;color:#1E6B23}
+.pill.warn{background:#FDF1DC;color:#7A4B12}
+.empty{padding:26px 10px;text-align:center;color:var(--muted);font-size:13.5px}
+footer{border-top:1px solid var(--line);background:#fff;padding:18px 0 26px;font-size:11.5px;color:var(--muted)}
+footer a{text-decoration:underline;text-underline-offset:2px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11.5px;color:var(--muted)}
+</style></head><body>
+<header class="top"><div class="wrap top-in">
+  <a class="brand" href="./"><i>⌂</i><span>멜라루카 사랑방<small>정보 안내 · 도구</small></span></a>
+  <div class="top-act">
+    <a href="melaleuca-ai.html" class="">AI 상담</a>
+    <a href="melaleuca-customers.html" class="on">고객관리</a>
+    <a href="melaleuca-card.html" class="">명함</a>
+    <a href="member-dashboard.html" class="">대시보드</a>
+  </div>
+</div></header>
+
+<div class="notice">멜라루카 본사 공식 사이트가 아니며, 제품을 판매하지 않는 정보 안내 사이트입니다. 이 화면의 자료는 방문하신 브라우저에만 저장되며 서버로 전송되지 않습니다.</div>
+<main><div class="wrap">
+<h1>고객 관리</h1>
+<p class="lead">소개한 고객과 주문을 이 브라우저에 기록합니다. 서버로 보내지 않으며, 필요할 때 CSV로 내려받을 수 있습니다.</p>
+<div class="card">
+  <form id="form">
+    <input type="hidden" id="cId">
+    <div class="grid2">
+      <div><label for="cName">이름 *</label><input id="cName" placeholder="홍길동" autocomplete="off"></div>
+      <div><label for="cPhone">연락처</label><input id="cPhone" placeholder="010-0000-0000" inputmode="tel"></div>
+      <div><label for="cCountry">국가</label><select id="cCountry"></select></div>
+      <div><label for="cStatus">회원 상태</label><select id="cStatus"><option>신규</option><option>상담중</option><option>가입</option><option>대기</option></select></div>
+    </div>
+    <div style="margin-top:10px"><label for="cNote">메모</label><textarea id="cNote" rows="2" placeholder="관심 제품, 연락 가능 시간 등"></textarea></div>
+    <p id="cerr" class="muted" style="color:#8A2B1E;margin:8px 0 0"></p>
+    <div class="row" style="margin-top:12px"><button class="btn" type="submit">고객 추가</button><button class="btn ghost" type="reset">입력 지우기</button></div>
+  </form>
+</div>
+<div class="card">
+  <div class="row" style="justify-content:space-between;align-items:center;margin-bottom:10px">
+    <b style="font-size:15px">고객 목록</b><span class="muted" id="sum"></span>
+  </div>
+  <div class="grid2" style="margin-bottom:12px">
+    <input id="q" placeholder="이름·연락처·메모 검색">
+    <select id="fs"><option value="">상태 전체</option><option>신규</option><option>상담중</option><option>가입</option><option>대기</option></select>
+  </div>
+  <div id="list"></div>
+</div>
+<div class="card">
+  <b style="font-size:15px">주문 기록</b>
+  <form id="oform" style="margin-top:10px">
+    <div class="grid2">
+      <div><label for="oCustomer">고객</label><select id="oCustomer"></select></div>
+      <div><label for="oProduct">제품</label><input id="oProduct" placeholder="예: Renew 로션" autocomplete="off"></div>
+      <div><label for="oAmount">금액(원)</label><input id="oAmount" inputmode="numeric" placeholder="39900"></div>
+      <div><label for="oDate">날짜</label><input id="oDate" type="date"></div>
+      <div><label for="oStatus">상태</label><select id="oStatus"><option>주문</option><option>배송중</option><option>완료</option><option>취소</option></select></div>
+    </div>
+    <p id="oerr" class="muted" style="color:#8A2B1E;margin:8px 0 0"></p>
+    <div class="row" style="margin-top:12px"><button class="btn" type="submit">주문 저장</button></div>
+  </form>
+  <p class="muted" id="osum" style="margin:12px 0 6px"></p>
+  <div style="overflow-x:auto"><table><thead><tr><th>날짜</th><th>고객</th><th>제품</th><th>금액</th><th>상태</th></tr></thead><tbody id="olist"></tbody></table></div>
+</div>
+<div class="row"><button class="btn ghost" id="csv" type="button">CSV로 내려받기</button><a class="btn ghost" href="member-dashboard.html">대시보드 보기</a></div>
+</div></main><div class="wrap"><p class="muted" style="margin-top:18px">이 화면은 서버 없이 브라우저에서만 동작합니다.
+ 입력한 내용은 이 기기의 브라우저 저장소에만 남고, 다른 기기와 자동으로 동기화되지 않습니다.</p></div>
+<footer><div class="wrap">
+  <p>멜라루카 본사 공식 사이트가 아니며, 제품을 판매하지 않는 정보 안내 사이트입니다. 이 화면의 자료는 방문하신 브라우저에만 저장되며 서버로 전송되지 않습니다.</p>
+  <p style="margin-top:8px">© 2026 권기일 · 멜라루카 이그제큐티브 디렉터 7 · 회원번호 1611466936 ·
+  <a href="./">사랑방 홈</a> · <a href="https://www.youtube.com/@melaleucaTV" target="_blank" rel="noopener">멜라루카 TV</a></p>
+</div></footer>
+<script>
+(function(){
+  var K='msp_customers', O='msp_orders';
+  var load=function(k){try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return []}};
+  var save=function(k,v){localStorage.setItem(k,JSON.stringify(v));};
+  var C=load(K), R=load(O);
+  var f=document.getElementById('form'), list=document.getElementById('list'), sum=document.getElementById('sum');
+  var q=document.getElementById('q'), fs=document.getElementById('fs');
+  var of=document.getElementById('oform'), olist=document.getElementById('olist'), osum=document.getElementById('osum');
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function countryOptions(sel){
+    var L=[['KR','대한민국'],['US','미국'],['JP','일본'],['CN','중국'],['TW','대만'],['HK','홍콩'],['SG','싱가포르'],['MY','말레이시아'],['PH','필리핀'],['AU','호주'],['NZ','뉴질랜드'],['CA','캐나다'],['MX','멕시코'],['GB','영국'],['IE','아일랜드'],['DE','독일'],['AT','오스트리아'],['NL','네덜란드'],['PL','폴란드'],['LT','리투아니아']];
+    return L.map(function(x){return '<option value="'+x[0]+'"'+(sel===x[0]?' selected':'')+'>'+x[1]+'</option>'}).join('');
+  }
+  document.getElementById('cCountry').innerHTML = countryOptions('KR');
+  function render(){
+    var term=(q.value||'').toLowerCase().trim(), st=fs.value;
+    var rows=C.filter(function(c){
+      var okT=!term||((c.name||'')+' '+(c.phone||'')+' '+(c.note||'')+' '+(c.country||'')).toLowerCase().indexOf(term)>-1;
+      var okS=!st||c.status===st;
+      return okT&&okS;
+    });
+    if(!rows.length){ list.innerHTML='<div class="empty"><b>아직 고객이 없습니다.</b><br>위 입력칸에서 이름과 연락처를 넣고 [고객 추가]를 눌러 주세요.</div>'; }
+    else{
+      list.innerHTML = rows.map(function(c){
+        var n=R.filter(function(o){return o.cid===c.id}).length;
+        return '<div class="card" style="padding:13px"><div class="row" style="justify-content:space-between;align-items:flex-start">'+
+          '<div><b style="font-size:14.5px">'+esc(c.name)+'</b><div class="muted">'+esc(c.country||'')+' · '+esc(c.phone||'')+'</div></div>'+
+          '<span class="pill'+(c.status==='대기'?' warn':'')+'">'+esc(c.status||'신규')+'</span></div>'+
+          (c.note?'<p style="margin:8px 0 0;font-size:12.5px;color:var(--muted)">'+esc(c.note)+'</p>':'')+
+          '<div class="row" style="margin-top:10px"><span class="muted">주문 '+n+'건</span>'+
+          '<button class="btn ghost" data-edit="'+c.id+'" style="padding:7px 12px;font-size:12px">수정</button>'+
+          '<button class="btn ghost" data-del="'+c.id+'" style="padding:7px 12px;font-size:12px;color:#8A2B1E;border-color:#E7C9C2">삭제</button></div></div>';
+      }).join('');
     }
-    function campaignMessage(c){
-      const day=new Date().getDate(),topic=day===2?'월초 인사와 일정 안내':day===10?'제품·카탈로그 안내':day===15?'이용 현황과 문의 확인':'월말 주문·다음 달 일정 안내';
-      return `(광고) 멜라루카 사랑방\n${c.name}님, ${topic}드립니다.\n문의: 카카오톡 ID ccn21\n수신거부를 원하시면 답장으로 알려주세요.`;
-    }
-    function sendSms(c){if(!c.marketingConsent){alert('광고 수신 동의가 확인되지 않은 고객입니다. 동의 기록을 확인한 뒤 고객정보에서 체크해 주세요.');return}location.href='sms:'+encodeURIComponent(c.phone)+'?body='+encodeURIComponent(campaignMessage(c))}
-    function openCard(c){location.href='melaleuca-card.html?name='+encodeURIComponent(c.name)+'&phone='+encodeURIComponent(c.phone)+'&id='+encodeURIComponent(c.id)}
-    function render(){if(!key)return;const q=$('#search').value.trim().toLowerCase(),stage=$('#stageFilter').value,members=state.customers.filter(c=>(!stage||(c.stage||'신규문의')===stage)&&(!q||[c.id,c.name,c.phone,c.region,c.sponsor,c.director,c.productSummary,c.memo,c.prospectList].some(v=>String(v||'').toLowerCase().includes(q)))),month=today().slice(0,7),orders=state.orders.filter(o=>o.date.startsWith(month)&&o.status!=='취소');$('#memberCount').textContent=state.customers.length+'명';$('#monthOrders').textContent=orders.length+'건';$('#monthSales').textContent=orders.reduce((n,o)=>n+Number(o.amount||0),0).toLocaleString()+'원';$('#lastJoin').textContent=[...state.customers].sort((a,b)=>String(b.registeredAt||'').localeCompare(String(a.registeredAt||'')))[0]?.registeredAt||'-';
-      const tasks=taskRows(),day=new Date().getDate(),campaignDay=[2,10,15,24].includes(day);$('#todayTasks').textContent=tasks.length+'건';$('#campaign').innerHTML=campaignDay?'<div><b>오늘은 '+day+'일 정기 안내 준비일입니다.</b><span>광고 수신 동의 고객만 선택하고 문안을 확인한 뒤 발송하세요.</span></div><a href="melaleuca-kakao.html">문안 확인</a>':'<div><b>다음 정기 안내 준비일</b><span>매월 2일 · 10일 · 15일 · 24일, 관리자 확인 후 발송합니다.</span></div><a href="melaleuca-kakao.html">일정 보기</a>';$('#taskList').innerHTML=tasks.length?tasks.slice(0,12).map(t=>`<article class="task"><div><b>${esc(t.kind)} · ${esc(t.customer.name)}</b><span>${esc(t.detail)} · ${t.customer.marketingConsent?'광고수신 동의':'광고수신 미동의'}</span></div><button data-task-sms="${esc(t.customer.key)}">문자 준비</button></article>`).join(''):'<div class="empty">오늘 처리할 자동 추천 업무가 없습니다.</div>';
-      $('#customerTable').innerHTML=members.length?'<table class="table"><thead><tr><th>이름·번호</th><th>연락·지역</th><th>단계</th><th>가입월</th><th>등록·재등록·탈퇴</th><th>직추천인</th><th>직추천 디렉터</th><th>직추천</th><th>리더십P</th><th>승급월</th><th>월 제품현황</th><th>관리체크</th><th>메모</th><th>관리</th></tr></thead><tbody>'+members.map(c=>`<tr><td><b>${esc(c.name)}</b><br><small>${esc(c.id)}</small></td><td>${esc(c.phone)}<br><small>${esc(c.region||'-')}</small></td><td><span class="stage">${esc(c.stage||'신규문의')}</span><br><small>${esc(c.status||'활성')}</small></td><td>${esc(c.joinMonth||String(c.registeredAt||'').slice(0,7)||'-')}</td><td>${esc(c.registeredAt||'-')}<br><small>재 ${esc(c.reRegisteredAt||'-')} · 탈 ${esc(c.withdrawnAt||'-')}</small></td><td>${esc(c.sponsor||'-')}</td><td>${esc(c.director||'-')}</td><td>${Number(c.directCount||0)}명</td><td>${Number(c.leadershipPoints||0).toLocaleString()}P</td><td>${esc(c.promotionMonth||'-')}</td><td>${esc(c.productMonth||'-')}<br><small>${esc(c.productSummary||'-')}</small></td><td>${checklistCount(c)}/4<br><small>개인정보 ${c.privacyConsent?'✓':'-'}</small></td><td><div class="memo-preview">${esc((c.memo||'').slice(0,100)||'-')}</div></td><td><div class="contact-actions"><button class="edit" data-view="${esc(c.key)}">보기</button><button class="edit" data-call="${esc(c.key)}">전화</button><button class="edit" data-sms="${esc(c.key)}">문자</button><button class="edit" data-card="${esc(c.key)}">명함</button><button class="edit" data-order="${esc(c.key)}">제품</button><button class="edit" data-edit="${esc(c.key)}">수정</button><button class="delete" data-delete="${esc(c.key)}">삭제</button></div></td></tr>`).join('')+'</tbody></table>':'<div class="empty">검색 조건에 맞는 고객이 없습니다.</div>';
-      const filteredOrders=state.orders.filter(o=>members.some(c=>c.key===o.customerKey));$('#orderTable').innerHTML=filteredOrders.length?'<table class="table"><thead><tr><th>주문일</th><th>회원</th><th>제품/주문명</th><th>구매액</th><th>상태</th><th>관리</th></tr></thead><tbody>'+[...filteredOrders].sort((a,b)=>b.date.localeCompare(a.date)).map(o=>{const c=state.customers.find(x=>x.key===o.customerKey);return `<tr><td>${esc(o.date)}</td><td>${esc(c?.name||'삭제된 회원')}</td><td>${esc(o.product)}</td><td>${Number(o.amount).toLocaleString()}원</td><td>${esc(o.status)}</td><td><button class="delete" data-order-delete="${esc(o.key)}">삭제</button></td></tr>`}).join('')+'</tbody></table>':'<div class="empty">주문 내역이 없습니다.</div>';
-    }
-    $('#search').oninput=render;$('#stageFilter').onchange=render;$('#addCustomer').onclick=()=>openCustomer();
-    function openCustomer(c={}){$('#customerTitle').textContent=c.key?'개인 고객 수정':'개인 고객 등록';$('#customerKey').value=c.key||'';Object.entries(fields).forEach(([k,id])=>{const defaults={registeredAt:today(),joinMonth:today().slice(0,7),nextContact:addDays(today(),2),stage:'신규문의',status:'활성',productMonth:today().slice(0,7),directCount:0,leadershipPoints:0};$('#'+id).value=c[k]??defaults[k]??''});checks.forEach(id=>$('#'+id).checked=!!c[id]);$('#customerModal').hidden=false}
-    function containsBlocked(value){const s=String(value||'').replace(/\s/g,'');return /\d{6}-?\d{7}/.test(s)||/(?:\d[ -]*?){13,19}/.test(s)||/(?:카드|계좌|통장|cvc|유효기간|비밀번호|인증번호)\s*[:：]?\s*[0-9-]{4,}/i.test(s)}
-    $('#customerForm').onsubmit=async e=>{e.preventDefault();const item={key:$('#customerKey').value||uid()};Object.entries(fields).forEach(([k,id])=>item[k]=$('#'+id).value.trim());item.directCount=Number(item.directCount||0);item.leadershipPoints=Number(item.leadershipPoints||0);checks.forEach(id=>item[id]=$('#'+id).checked);if(!/^[-+() 0-9]{8,20}$/.test(item.phone)){alert('전화번호 형식을 확인해 주세요.');return}if(containsBlocked([item.region,item.productSummary,item.prospectList,item.memo].join(' '))){alert('주민등록번호·카드번호·계좌번호 등 저장 금지 정보가 감지되었습니다. 해당 번호를 지운 뒤 저장해 주세요.');return}const duplicate=state.customers.find(c=>c.id===item.id&&c.key!==item.key);if(duplicate){alert('이미 사용 중인 고객 번호입니다.');return}const i=state.customers.findIndex(c=>c.key===item.key);if(i<0)state.customers.push(item);else state.customers[i]=item;$('#customerModal').hidden=true;await save()};
-    function openOrder(customerKey){$('#orderCustomerKey').value=customerKey;$('#orderDate').value=today();$('#product').value='';$('#amount').value='';$('#orderStatus').value='주문';$('#orderModal').hidden=false}
-    $('#orderForm').onsubmit=async e=>{e.preventDefault();const customerKey=$('#orderCustomerKey').value,date=$('#orderDate').value,product=$('#product').value.trim(),status=$('#orderStatus').value;state.orders.push({key:uid(),customerKey,date,product,amount:Number($('#amount').value),status});const c=state.customers.find(x=>x.key===customerKey);if(c){c.productMonth=date.slice(0,7);c.productSummary=product+' · '+status;c.checkOrder=true}$('#orderModal').hidden=true;await save()};
-    const detail=(label,value,wide=false)=>`<div class="detail-item ${wide?'wide':''}"><span>${esc(label)}</span><b class="${wide?'detail-note':''}">${esc(value||'-')}</b></div>`;
-    function openDetail(c){detailKey=c.key;$('#detailTitle').textContent=c.name+' 고객 정보';$('#detailBody').innerHTML=detail('고객 번호',c.id)+detail('전화번호',c.phone)+detail('지역',c.region)+detail('관리 단계',(c.stage||'신규문의')+' · '+(c.status||'활성'))+detail('가입월',c.joinMonth||String(c.registeredAt||'').slice(0,7))+detail('등록일',c.registeredAt)+detail('재등록일',c.reRegisteredAt)+detail('탈퇴일',c.withdrawnAt)+detail('최근 상담일',c.lastContact)+detail('다음 연락일',c.nextContact)+detail('직추천인',c.sponsor)+detail('직추천 디렉터',c.director)+detail('직추천 수',(c.directCount||0)+'명')+detail('리더십 포인트',(c.leadershipPoints||0)+'P')+detail('승급월',c.promotionMonth)+detail('월 제품 현황',(c.productMonth||'-')+' · '+(c.productSummary||'-'),true)+detail('고객관리 체크',checklistCount(c)+'/4 · 개인정보 동의 '+(c.privacyConsent?'확인':'미확인')+' · 광고수신 '+(c.marketingConsent?'동의':'미동의'),true)+detail('명단 리스트',c.prospectList,true)+detail('메모 저장소',c.memo,true);$('#detailModal').hidden=false}
-    $('#detailEdit').onclick=()=>{const c=state.customers.find(x=>x.key===detailKey);$('#detailModal').hidden=true;if(c)openCustomer(c)};
-    document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.close!==undefined){b.closest('.modal').hidden=true;return}if(b.dataset.view)openDetail(state.customers.find(c=>c.key===b.dataset.view));if(b.dataset.edit)openCustomer(state.customers.find(c=>c.key===b.dataset.edit));if(b.dataset.order)openOrder(b.dataset.order);if(b.dataset.call){const c=state.customers.find(x=>x.key===b.dataset.call);location.href='tel:'+encodeURIComponent(c.phone)}if(b.dataset.sms||b.dataset.taskSms){const c=state.customers.find(x=>x.key===(b.dataset.sms||b.dataset.taskSms));sendSms(c)}if(b.dataset.card){const c=state.customers.find(x=>x.key===b.dataset.card);openCard(c)}if(b.dataset.delete&&confirm('이 고객과 연결된 주문·메모를 삭제할까요?')){state.customers=state.customers.filter(c=>c.key!==b.dataset.delete);state.orders=state.orders.filter(o=>o.customerKey!==b.dataset.delete);await save()}if(b.dataset.orderDelete&&confirm('이 주문을 삭제할까요?')){state.orders=state.orders.filter(o=>o.key!==b.dataset.orderDelete);await save()}});
-    $('#exportCsv').onclick=()=>{const rows=[['고객번호','이름','전화번호','지역','관리단계','회원상태','등록일','가입월','재등록일','탈퇴일','최근상담일','다음연락일','직추천인','직추천디렉터','직추천수','리더십포인트','승급월','제품확인월','월제품현황','체크완료','개인정보동의','광고수신동의','명단리스트','메모'],...state.customers.map(c=>[c.id,c.name,c.phone,c.region,c.stage,c.status,c.registeredAt,c.joinMonth,c.reRegisteredAt,c.withdrawnAt,c.lastContact,c.nextContact,c.sponsor,c.director,c.directCount,c.leadershipPoints,c.promotionMonth,c.productMonth,c.productSummary,checklistCount(c)+'/4',c.privacyConsent?'확인':'미확인',c.marketingConsent?'동의':'미동의',c.prospectList,c.memo])];const csv='\ufeff'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\n'),blob=new Blob([csv],{type:'text/csv'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='개인-고객정보관리-'+today()+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
-    window.__SARANGBANG_ROUTE_COMMAND__=function(text){const raw=String(text||''),q=raw.replace(/[\s·._-]+/g,'').toLowerCase();if(/로그아웃/.test(q)){$('#logout').click();return true}if(/회원등록|고객등록|회원추가|고객추가/.test(q)&&key){openCustomer();return true}if(/오늘할일|할일보기|자동고객관리/.test(q)&&key){$('#taskList').scrollIntoView({behavior:'smooth'});return true}if(/문자준비|안내문자|정기문자/.test(q)&&key){location.href='melaleuca-kakao.html';return true}if(/이번달주문|월주문|구매내역/.test(q)&&key){$('#orderTable').scrollIntoView({behavior:'smooth'});return true}const m=raw.match(/(?:고객|회원)\s*(.+?)\s*검색/);if(m&&key){$('#search').value=m[1].trim();render();return true}if(/고객관리|회원관리/.test(q))return true;return false};
-  })();
-  </script>
-  <script src="melaleuca-web-voice.js"></script>
-</body>
-</html>
+    sum.textContent = '고객 '+C.length+'명 · 표시 '+rows.length+'명';
+  }
+  function renderOrders(){
+    var total = R.reduce(function(a,o){return a+(+o.amount||0)},0);
+    osum.textContent = '주문 '+R.length+'건 · 합계 '+total.toLocaleString('ko-KR')+'원';
+    if(!R.length){ olist.innerHTML='<div class="empty">주문 기록이 없습니다. 고객을 추가한 뒤 아래에서 주문을 남겨 보세요.</div>'; return; }
+    olist.innerHTML = R.slice().reverse().map(function(o){
+      var c = C.filter(function(x){return x.id===o.cid})[0]||{name:'(삭제된 고객)'};
+      return '<tr><td>'+esc(o.date)+'</td><td>'+esc(c.name)+'</td><td>'+esc(o.product)+'</td><td>'+((+o.amount||0).toLocaleString('ko-KR'))+'</td><td>'+esc(o.status)+'</td></tr>';
+    }).join('');
+  }
+  function refreshCustomerSelect(){
+    document.getElementById('oCustomer').innerHTML = C.map(function(c){return '<option value="'+c.id+'">'+esc(c.name)+'</option>'}).join('') || '<option value="">고객을 먼저 추가하세요</option>';
+  }
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name=document.getElementById('cName').value.trim(), phone=document.getElementById('cPhone').value.trim();
+    var err=document.getElementById('cerr');
+    if(!name){ err.textContent='이름을 입력해 주세요.'; return; }
+    if(phone && !/^[0-9+()\-\s]{7,20}$/.test(phone)){ err.textContent='연락처 형식을 확인해 주세요. (예: 010-1234-5678)'; return; }
+    err.textContent='';
+    var id=document.getElementById('cId').value;
+    var rec={id:id||('c'+Date.now()), name:name, phone:phone, country:document.getElementById('cCountry').value,
+             status:document.getElementById('cStatus').value, note:document.getElementById('cNote').value.trim()};
+    if(id){ C=C.map(function(c){return c.id===id?rec:c}); } else { C.push(rec); }
+    save(K,C); f.reset(); document.getElementById('cId').value=''; document.getElementById('cCountry').innerHTML=countryOptions('KR');
+    document.getElementById('cCountry').value=rec.country; document.getElementById('cStatus').value=rec.status;
+    render(); refreshCustomerSelect(); renderOrders();
+  });
+  list.addEventListener('click', function(e){
+    var ed=e.target.getAttribute&&e.target.getAttribute('data-edit'), dl=e.target.getAttribute&&e.target.getAttribute('data-del');
+    if(ed){ var c=C.filter(function(x){return x.id===ed})[0]; if(!c) return;
+      document.getElementById('cId').value=c.id; document.getElementById('cName').value=c.name; document.getElementById('cPhone').value=c.phone||'';
+      document.getElementById('cCountry').value=c.country||'KR'; document.getElementById('cStatus').value=c.status||'신규'; document.getElementById('cNote').value=c.note||'';
+      window.scrollTo({top:0,behavior:'smooth'}); }
+    if(dl){ if(!confirm('이 고객을 삭제할까요? 주문 기록은 남습니다.')) return;
+      C=C.filter(function(x){return x.id!==dl}); save(K,C); render(); refreshCustomerSelect(); renderOrders(); }
+  });
+  of.addEventListener('submit', function(e){
+    e.preventDefault();
+    var cid=document.getElementById('oCustomer').value;
+    if(!cid){ document.getElementById('oerr').textContent='고객을 먼저 추가해 주세요.'; return; }
+    var product=document.getElementById('oProduct').value.trim(), amount=+document.getElementById('oAmount').value;
+    if(!product){ document.getElementById('oerr').textContent='제품명을 입력해 주세요.'; return; }
+    if(isNaN(amount)||amount<0){ document.getElementById('oerr').textContent='금액을 숫자로 입력해 주세요.'; return; }
+    document.getElementById('oerr').textContent='';
+    R.push({id:'o'+Date.now(), cid:cid, product:product, amount:amount,
+            date:document.getElementById('oDate').value||new Date().toISOString().slice(0,10),
+            status:document.getElementById('oStatus').value});
+    save(O,R); of.reset(); document.getElementById('oDate').value=new Date().toISOString().slice(0,10);
+    renderOrders(); render();
+  });
+  document.getElementById('csv').addEventListener('click', function(){
+    var head='유형,이름,연락처,국가,상태,제품,금액,날짜,메모\n';
+    var rows=[];
+    C.forEach(function(c){ rows.push(['고객',c.name,c.phone||'',c.country||'',c.status||'','','','',c.note||''].map(function(v){return '"'+String(v).replace(/"/g,'""')+'"'}).join(',')); });
+    R.forEach(function(o){ var c=C.filter(function(x){return x.id===o.cid})[0]||{name:'(삭제된 고객)'};
+      rows.push(['주문',c.name,'','','',o.product,o.amount,o.date,o.status].map(function(v){return '"'+String(v).replace(/"/g,'""')+'"'}).join(',')); });
+    var blob=new Blob(['\ufeff'+head+rows.join('\n')],{type:'text/csv;charset=utf-8'});
+    var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='사랑방-고객-'+new Date().toISOString().slice(0,10)+'.csv'; a.click();
+  });
+  q.addEventListener('input', render); fs.addEventListener('change', render);
+  document.getElementById('oDate').value=new Date().toISOString().slice(0,10);
+  render(); refreshCustomerSelect(); renderOrders();
+})();
+</script></body></html>
