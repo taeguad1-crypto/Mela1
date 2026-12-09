@@ -3,7 +3,7 @@
    in memory and posted in a single request, and TTS returns audio only. */
 (function () {
   "use strict";
-  var FN = (window.SB_FN_BASE || "https://melaleuca-sarangbang.netlify.app/.netlify/functions");
+  var FN = (window.SB_FN_BASE || "https://melasarang.com/.netlify/functions");
   var root = document.getElementById("host");
   if (!root) return;
 
