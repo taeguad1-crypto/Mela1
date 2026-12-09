@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://taeguad1-crypto.github.io/Mela1/sitemap.xml
+Sitemap: https://melaleuca-sarangbang.netlify.app/sitemap.xml
