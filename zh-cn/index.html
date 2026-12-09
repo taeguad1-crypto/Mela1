@@ -88,6 +88,9 @@ section{position:relative}
 .brand small{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.01em;line-height:1.25;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:200px}
 .top-act{margin-left:auto;display:flex;align-items:center;gap:6px}
 .top-act .cta{background:var(--gold);color:#20180A;font-weight:800;font-size:13px;padding:10px 16px;border-radius:999px;white-space:nowrap}
+.top-act .libnav{padding:9px 12px;border-radius:999px;border:1px solid var(--line);font-size:12.5px;font-weight:800;color:var(--forest);white-space:nowrap}
+.top-act .libnav:hover{border-color:var(--gold);color:var(--gold3)}
+@media(max-width:820px){.top-act .libnav{display:none}}
 .top-act .mini{padding:9px 12px;border-radius:999px;border:1px solid var(--line);font-size:12.5px;font-weight:700;color:var(--forest);white-space:nowrap}
 .langsel{position:relative}
 .langsel select{appearance:none;border:1px solid var(--line);background:transparent;border-radius:999px;padding:9px 26px 9px 12px;font-size:12.5px;font-weight:700;color:var(--forest);cursor:pointer}
@@ -246,7 +249,7 @@ video::cue{background:rgba(6,24,17,.74);color:#FDFBF2;font-size:15px;line-height
 video:fullscreen::cue,:fullscreen video::cue{background:rgba(4,16,11,.74);color:#FDFBF2;font-size:clamp(10px,2.6vmin,16px);line-height:1.4;font-family:var(--sans)}
 video:fullscreen::-webkit-media-text-track-container,:fullscreen video::-webkit-media-text-track-container{transform:translateY(-56px)}
 @media(min-width:700px){.subov span{font-size:14px}}
-section[id],div[id]{scroll-margin-top:74px}
+section[id],div[id],article[id]{scroll-margin-top:74px}
 
 /* steps strip */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:clamp(28px,4vw,44px)}
@@ -628,6 +631,110 @@ html.js .rv.in{opacity:1;transform:none}
 .cnguide .plan3{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:760px){.cnguide .plan3{grid-template-columns:minmax(0,1fr)}}
 
+/* ---------- 자료실 (2026-12-09) ---------- */
+#library{background:var(--cream);border-top:1px solid var(--line)}
+#library .libwrap{margin-top:6px}
+.libcats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0 26px}
+.libcat{position:relative;display:grid;gap:5px;text-align:left;padding:18px 18px 16px;border-radius:18px;background:var(--ivory);border:1px solid var(--line);box-shadow:var(--shadow-sm);transition:.18s;min-width:0}
+.libcat:hover{border-color:var(--gold);box-shadow:0 14px 30px rgba(167,135,72,.16);transform:translateY(-2px)}
+.libcat b{font-family:var(--sans);font-size:16.5px;font-weight:800;color:var(--forest);letter-spacing:-.01em;line-height:1.25}
+.libcat span{font-size:12px;color:var(--muted);line-height:1.45;overflow-wrap:anywhere}
+.libcat i{font-style:normal;font-size:10.5px;font-weight:900;letter-spacing:.1em;color:var(--gold3);margin-top:4px}
+.libcat.on{border-color:var(--gold);background:var(--ivory);box-shadow:0 16px 36px rgba(167,135,72,.2)}
+.libcat.on:before{content:"";position:absolute;left:16px;right:16px;top:0;height:3px;border-radius:0 0 3px 3px;background:var(--gold)}
+.libcat:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.libpanel{display:none}
+.libpanel.on{display:block}
+.libcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.libcard{display:flex;flex-direction:column;min-width:0;background:var(--ivory);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow-sm);transition:.18s}
+.libcard:hover{box-shadow:0 16px 34px rgba(10,33,24,.13);transform:translateY(-2px);border-color:rgba(181,126,69,.5)}
+.libthumb{position:relative;aspect-ratio:3/4;background:var(--sand);overflow:hidden;border-bottom:1px solid var(--line)}
+.libthumb img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.libbadge{position:absolute;left:10px;top:10px;font-style:normal;font-size:10px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#20180A;background:var(--gold2);border-radius:999px;padding:4px 9px}
+.libbody{display:flex;flex-direction:column;gap:5px;padding:14px 16px 16px;flex:1;min-width:0}
+.libbody b{font-size:14.5px;font-weight:800;color:var(--forest);line-height:1.35;overflow-wrap:anywhere}
+.libbody span{font-size:12px;color:var(--muted);line-height:1.45}
+.libacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:12px}
+.libopen{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--forest);background:var(--forest);color:var(--gold2);border-radius:999px;padding:10px 15px;font-size:12.5px;font-weight:800;min-height:40px}
+.libopen:hover{background:var(--forest2)}
+.libdl{display:inline-flex;align-items:center;border:1px solid var(--line);background:#fff;color:var(--forest);border-radius:999px;padding:10px 13px;font-size:12.5px;font-weight:700;min-height:40px}
+.libdl:hover{border-color:var(--gold)}
+.libmedia .libthumb,.libdec .libthumb{aspect-ratio:16/9}
+.libmedia .libthumb img{object-fit:cover}
+.libmedia .libbody em{font-style:normal;font-size:12px;font-weight:800;color:var(--gold3);margin-top:auto;padding-top:10px}
+.libdec{background:linear-gradient(180deg,#FFF9EE,#FFFDF9);border-color:rgba(181,126,69,.4)}
+.libdec .libthumb{display:grid;place-items:center;background:var(--forest);border-bottom:0}
+.libdec .libthumb b{font-family:var(--serif);font-size:30px;color:var(--gold2)}
+.libdec .libthumb small{display:block;font-size:11px;letter-spacing:.2em;color:#CBD6CB;margin-top:6px}
+.libh3{font-family:var(--serif);font-size:20px;margin:30px 0 4px}
+.libsub{font-size:12.5px;color:var(--muted);margin-bottom:14px}
+.libevents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.libevent{display:flex;flex-direction:column;gap:8px;background:var(--ivory);border:1px solid var(--line);border-radius:18px;padding:16px 16px 14px;box-shadow:var(--shadow-sm);min-width:0}
+.lev-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lev-badge{font-size:10px;font-weight:900;letter-spacing:.08em;color:#20180A;background:var(--gold2);border-radius:999px;padding:3px 8px;white-space:nowrap}
+.libevent time{font-size:11px;font-weight:700;color:var(--gold3);font-variant-numeric:tabular-nums}
+.libevent b{font-size:14.5px;font-weight:800;color:var(--forest);line-height:1.35}
+.libevent p{font-size:12.2px;color:var(--muted);line-height:1.6;overflow-wrap:anywhere}
+.lev-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+.lev-foot span{font-size:11px;font-weight:800;color:var(--forest);line-height:1.4}
+.lev-foot a{font-size:11.5px;font-weight:800;color:var(--gold3);white-space:nowrap}
+.lev-foot a:hover{text-decoration:underline}
+.libsrc{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);margin-top:16px}
+.libsrc a{font-weight:800;color:var(--gold3)}
+.libnote{font-size:11.5px;color:var(--muted);margin-top:8px;line-height:1.6}
+
+/* 전 세계 20개국 안내 (한국어 홈) */
+.wgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.wg-card{display:flex;flex-direction:column;gap:9px;background:var(--ivory);border:1px solid var(--line);border-radius:18px;padding:16px 16px 14px;box-shadow:var(--shadow-sm);min-width:0;transition:.18s}
+.wg-card:hover{border-color:var(--gold);box-shadow:0 14px 30px rgba(167,135,72,.16);transform:translateY(-2px)}
+.wg-h{display:flex;align-items:center;gap:10px;min-width:0}
+.wg-iso{flex:0 0 auto;display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--forest);color:var(--gold2);font-size:11.5px;font-weight:900;letter-spacing:.04em}
+.wg-h b{display:block;font-size:15px;font-weight:800;color:var(--forest);line-height:1.3}
+.wg-h small{display:block;font-size:11px;color:var(--muted);line-height:1.4;overflow-wrap:anywhere}
+.wg-how{font-size:12.2px;color:var(--muted);line-height:1.6;overflow-wrap:anywhere}
+.wg-st{list-style:none;display:flex;flex-wrap:wrap;gap:5px;margin:0;padding:0}
+.wg-st li{font-size:10.8px;font-weight:800;color:var(--forest);background:var(--sand);border:1px solid var(--line);border-radius:999px;padding:4px 9px;line-height:1.3}
+.wg-st li:nth-child(1):before{content:"1 ";color:var(--gold3)}
+.wg-st li:nth-child(2):before{content:"2 ";color:var(--gold3)}
+.wg-st li:nth-child(3):before{content:"3 ";color:var(--gold3)}
+.wg-l{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
+.wg-cta{font-size:12.3px;font-weight:800;color:var(--gold3)}
+.wg-cta:hover{text-decoration:underline}
+.wg-site{font-size:11.5px;font-weight:700;color:var(--muted);white-space:nowrap}
+.wg-site:hover{color:var(--forest)}
+.wgnote{padding-top:8px;border-top:1px solid var(--line)}
+@media(max-width:860px){.wgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.wg-card{padding:14px 13px 12px;border-radius:16px}}
+@media(max-width:400px){.wg-iso{width:34px;height:34px;font-size:11px}.wg-h b{font-size:14px}}
+
+/* PDF 뷰어 */
+.pdfv{position:fixed;inset:0;z-index:300;display:flex;flex-direction:column;background:#08150F;color:#F2EFE4}
+.pdfv[hidden]{display:none}
+.pdfv-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 10px;background:#0B1F17;border-bottom:1px solid rgba(231,213,172,.18)}
+.pdfv-title{flex:1 1 160px;min-width:0;font-size:12.5px;font-weight:800;color:#F7F2E4;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pdfv-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.pdfv-tools button,.pdfv-tools a{display:inline-grid;place-items:center;min-width:36px;height:36px;padding:0 9px;border-radius:10px;border:1px solid rgba(231,213,172,.32);background:rgba(255,255,255,.06);color:#F2EFE4;font-size:13px;font-weight:800;line-height:1}
+.pdfv-tools button:hover,.pdfv-tools a:hover{background:rgba(231,213,172,.2)}
+.pdfv-tools .pdfv-z{min-width:52px;font-size:11.5px;font-variant-numeric:tabular-nums;display:inline-grid;place-items:center;color:var(--gold2)}
+.pdfv-tools .pdfv-pg{width:46px;height:36px;text-align:center;border-radius:10px;border:1px solid rgba(231,213,172,.32);background:rgba(255,255,255,.08);color:#fff;font-size:12.5px;font-weight:800}
+.pdfv-tools .pdfv-of{font-size:11.5px;color:#CBD6CB;padding:0 2px}
+.pdfv-view{position:relative;flex:1;display:flex;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;padding:12px;text-align:center}
+.pdfv-stage{display:inline-block;line-height:0;max-width:100%;margin:auto}
+.pdfv-stage canvas{background:#fff;box-shadow:0 20px 48px rgba(0,0,0,.5);border-radius:2px;max-width:none}
+.pdfv-spin{position:absolute;inset:0;display:grid;place-items:center;gap:0;background:rgba(7,19,14,.72);color:var(--gold2);font-size:12.5px;font-weight:700}
+.pdfv-spin[hidden],.pdfv-err[hidden]{display:none}
+.pdfv-spin i{display:block;width:34px;height:34px;margin:0 auto 10px;border-radius:50%;border:3px solid rgba(231,213,172,.28);border-top-color:var(--gold2);animation:pdfvspin .9s linear infinite}
+@keyframes pdfvspin{to{transform:rotate(360deg)}}
+.pdfv-err{position:absolute;inset:0;display:grid;place-items:center;background:rgba(7,19,14,.92);padding:20px}
+.pdfv-err>div{max-width:360px;text-align:center}
+.pdfv-err b{display:block;font-size:14px;margin-bottom:6px;color:#F2EFE4}
+.pdfv-err p{font-size:12px;color:#B9C6B9;margin-bottom:14px;overflow-wrap:anywhere}
+.pdfv-err .pdfv-acts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.pdfv-err .pdfv-acts button,.pdfv-err .pdfv-acts a{padding:10px 16px;border-radius:999px;border:1px solid rgba(231,213,172,.5);background:transparent;color:var(--gold2);font-size:12.5px;font-weight:800}
+.pdfv-err .pdfv-acts button{background:var(--gold);color:#20180A;border-color:var(--gold)}
+body.pdfv-open{overflow:hidden}
+@media(max-width:760px){.libthumb{aspect-ratio:4/5;max-height:340px}.libmedia .libthumb,.libdec .libthumb{max-height:none}.libcats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.libcat{padding:14px 14px 12px;border-radius:16px}.libcat b{font-size:15px}.libcat span{font-size:11.5px}.libcards{grid-template-columns:minmax(0,1fr)}.libevents{grid-template-columns:minmax(0,1fr)}.libh3{font-size:18px}}
+@media(max-width:600px){.pdfv-title{flex:1 1 100%;order:-1;font-size:12px}.pdfv-tools{gap:4px}.pdfv-tools button,.pdfv-tools a{min-width:34px;height:34px;padding:0 7px;font-size:12px;border-radius:9px}.pdfv-tools .pdfv-pg{width:42px;height:34px}.pdfv-view{padding:8px}}
+
 /* ---------- 2026-12-09 polish: rhythm, one card language, visible focus, soft photo air ---------- */
 :root{--ease:cubic-bezier(.22,.61,.36,1);--hair:rgba(28,59,43,.09);--r:18px}
 h1,h2,h3{letter-spacing:-.025em}
@@ -675,6 +782,7 @@ h2{line-height:1.17}
       <span class="btxt"><b>美乐家爱心之家</b><small>与日常消费者同行的美乐家全球团队</small></span>
     </a>
     <div class="top-act">
+      
       <a class="cta" href="#join">加入·咨询</a>
       <a class="mini" href="#app">App</a>
       <div class="langsel">
@@ -1045,7 +1153,7 @@ h2{line-height:1.17}
       <p class="lead">每张卡片链接至对应国家的 Melaleuca 官网。语言与联系方式均沿用官方信息。</p>
     </div>
     <div class="filters" id="mktFilters"><button data-f="all" class="on">全部</button><button data-f="asia">亚洲</button><button data-f="europe">欧洲</button><button data-f="americas">美洲</button><button data-f="oceania">大洋洲</button></div>
-    <div class="mkts" id="mktGrid"><article class="mkt rv" data-region="americas">
+    <div class="mkts" id="mktGrid"><article class="mkt rv" id="market-us" data-region="americas">
   <div class="mkt-img"><img src="../assets/global/nature-americas.jpg" alt="United States" loading="lazy"></div>
   <div class="mh"><div class="mono">US</div><div><b>United States</b><small>United States</small></div></div>
   <div class="lg"><span>EN</span><span>ES</span></div>
@@ -1055,7 +1163,7 @@ h2{line-height:1.17}
   <a class="go" href="https://www.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://www.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="americas">
+<article class="mkt rv" id="market-ca" data-region="americas">
   <div class="mkt-img"><img src="../assets/global/nature-americas.jpg" alt="Canada" loading="lazy"></div>
   <div class="mh"><div class="mono">CA</div><div><b>Canada</b><small>Canada</small></div></div>
   <div class="lg"><span>EN</span><span>FR</span></div>
@@ -1065,7 +1173,7 @@ h2{line-height:1.17}
   <a class="go" href="https://ca.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://ca.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="americas">
+<article class="mkt rv" id="market-mx" data-region="americas">
   <div class="mkt-img"><img src="../assets/global/nature-americas.jpg" alt="Mexico" loading="lazy"></div>
   <div class="mh"><div class="mono">MX</div><div><b>México</b><small>Mexico</small></div></div>
   <div class="lg"><span>ES</span></div>
@@ -1075,7 +1183,7 @@ h2{line-height:1.17}
   <a class="go" href="https://mx.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://mx.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="asia">
+<article class="mkt rv" id="market-kr" data-region="asia">
   <div class="mkt-img"><img src="../assets/global/nature-asia.jpg" alt="Korea" loading="lazy"></div>
   <div class="mh"><div class="mono">KR</div><div><b>대한민국</b><small>Korea</small></div></div>
   <div class="lg"><span>KO</span></div>
@@ -1085,7 +1193,7 @@ h2{line-height:1.17}
   <a class="go" href="https://kr.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://kr.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="asia">
+<article class="mkt rv" id="market-jp" data-region="asia">
   <div class="mkt-img"><img src="../assets/global/nature-asia.jpg" alt="Japan" loading="lazy"></div>
   <div class="mh"><div class="mono">JP</div><div><b>日本</b><small>Japan</small></div></div>
   <div class="lg"><span>JA</span></div>
@@ -1095,7 +1203,7 @@ h2{line-height:1.17}
   <a class="go" href="https://jp.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://jp.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="asia">
+<article class="mkt rv" id="market-cn" data-region="asia">
   <div class="mkt-img"><img src="../assets/global/nature-asia.jpg" alt="China" loading="lazy"></div>
   <div class="mh"><div class="mono">CN</div><div><b>中国</b><small>China</small></div></div>
   <div class="lg"><span>ZH</span></div>
@@ -1105,7 +1213,7 @@ h2{line-height:1.17}
   <a class="go" href="https://www.melaleuca.com.cn/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://www.melaleuca.com.cn/our-story/brands" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="asia">
+<article class="mkt rv" id="market-tw" data-region="asia">
   <div class="mkt-img"><img src="../assets/global/nature-asia.jpg" alt="Taiwan" loading="lazy"></div>
   <div class="mh"><div class="mono">TW</div><div><b>台灣</b><small>Taiwan</small></div></div>
   <div class="lg"><span>ZH-TW</span></div>
@@ -1115,7 +1223,7 @@ h2{line-height:1.17}
   <a class="go" href="https://tw.melaleuca.com/home" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://tw.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="asia">
+<article class="mkt rv" id="market-hk" data-region="asia">
   <div class="mkt-img"><img src="../assets/global/nature-asia.jpg" alt="Hong Kong" loading="lazy"></div>
   <div class="mh"><div class="mono">HK</div><div><b>香港</b><small>Hong Kong</small></div></div>
   <div class="lg"><span>ZH-HK</span></div>
@@ -1125,7 +1233,7 @@ h2{line-height:1.17}
   <a class="go" href="https://hk.melaleuca.com/home" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://hk.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="asia">
+<article class="mkt rv" id="market-sg" data-region="asia">
   <div class="mkt-img"><img src="../assets/global/nature-asia.jpg" alt="Singapore" loading="lazy"></div>
   <div class="mh"><div class="mono">SG</div><div><b>Singapore</b><small>Singapore</small></div></div>
   <div class="lg"><span>EN</span><span>ZH</span></div>
@@ -1135,7 +1243,7 @@ h2{line-height:1.17}
   <a class="go" href="https://sg.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://sg.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="asia">
+<article class="mkt rv" id="market-my" data-region="asia">
   <div class="mkt-img"><img src="../assets/global/nature-asia.jpg" alt="Malaysia" loading="lazy"></div>
   <div class="mh"><div class="mono">MY</div><div><b>Malaysia</b><small>Malaysia</small></div></div>
   <div class="lg"><span>EN</span><span>ZH</span><span>MS</span></div>
@@ -1145,7 +1253,7 @@ h2{line-height:1.17}
   <a class="go" href="https://malaysia.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://malaysia.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="asia">
+<article class="mkt rv" id="market-ph" data-region="asia">
   <div class="mkt-img"><img src="../assets/global/nature-asia.jpg" alt="Philippines" loading="lazy"></div>
   <div class="mh"><div class="mono">PH</div><div><b>Philippines</b><small>Philippines</small></div></div>
   <div class="lg"><span>EN</span></div>
@@ -1155,7 +1263,7 @@ h2{line-height:1.17}
   <a class="go" href="https://ph.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://ph.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="oceania">
+<article class="mkt rv" id="market-au" data-region="oceania">
   <div class="mkt-img"><img src="../assets/global/nature-oceania.jpg" alt="Australia" loading="lazy"></div>
   <div class="mh"><div class="mono">AU</div><div><b>Australia</b><small>Australia</small></div></div>
   <div class="lg"><span>EN</span></div>
@@ -1165,7 +1273,7 @@ h2{line-height:1.17}
   <a class="go" href="https://australia.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://australia.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="oceania">
+<article class="mkt rv" id="market-nz" data-region="oceania">
   <div class="mkt-img"><img src="../assets/global/nature-oceania.jpg" alt="New Zealand" loading="lazy"></div>
   <div class="mh"><div class="mono">NZ</div><div><b>New Zealand</b><small>New Zealand</small></div></div>
   <div class="lg"><span>EN</span></div>
@@ -1175,7 +1283,7 @@ h2{line-height:1.17}
   <a class="go" href="https://newzealand.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://newzealand.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="europe">
+<article class="mkt rv" id="market-gb" data-region="europe">
   <div class="mkt-img"><img src="../assets/global/nature-europe.jpg" alt="United Kingdom" loading="lazy"></div>
   <div class="mh"><div class="mono">GB</div><div><b>United Kingdom</b><small>United Kingdom</small></div></div>
   <div class="lg"><span>EN</span></div>
@@ -1185,7 +1293,7 @@ h2{line-height:1.17}
   <a class="go" href="https://uk.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://uk.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="europe">
+<article class="mkt rv" id="market-ie" data-region="europe">
   <div class="mkt-img"><img src="../assets/global/nature-europe.jpg" alt="Ireland" loading="lazy"></div>
   <div class="mh"><div class="mono">IE</div><div><b>Ireland</b><small>Ireland</small></div></div>
   <div class="lg"><span>EN</span></div>
@@ -1195,7 +1303,7 @@ h2{line-height:1.17}
   <a class="go" href="https://ie.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://ie.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="europe">
+<article class="mkt rv" id="market-de" data-region="europe">
   <div class="mkt-img"><img src="../assets/global/nature-europe.jpg" alt="Germany" loading="lazy"></div>
   <div class="mh"><div class="mono">DE</div><div><b>Deutschland</b><small>Germany</small></div></div>
   <div class="lg"><span>DE</span></div>
@@ -1205,7 +1313,7 @@ h2{line-height:1.17}
   <a class="go" href="https://de.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://de.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="europe">
+<article class="mkt rv" id="market-at" data-region="europe">
   <div class="mkt-img"><img src="../assets/global/nature-europe.jpg" alt="Austria" loading="lazy"></div>
   <div class="mh"><div class="mono">AT</div><div><b>Österreich</b><small>Austria</small></div></div>
   <div class="lg"><span>DE</span></div>
@@ -1215,7 +1323,7 @@ h2{line-height:1.17}
   <a class="go" href="https://de.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://de.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="europe">
+<article class="mkt rv" id="market-nl" data-region="europe">
   <div class="mkt-img"><img src="../assets/global/nature-europe.jpg" alt="Netherlands" loading="lazy"></div>
   <div class="mh"><div class="mono">NL</div><div><b>Nederland</b><small>Netherlands</small></div></div>
   <div class="lg"><span>NL</span></div>
@@ -1225,7 +1333,7 @@ h2{line-height:1.17}
   <a class="go" href="https://nl.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://nl.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="europe">
+<article class="mkt rv" id="market-pl" data-region="europe">
   <div class="mkt-img"><img src="../assets/global/nature-europe.jpg" alt="Poland" loading="lazy"></div>
   <div class="mh"><div class="mono">PL</div><div><b>Polska</b><small>Poland</small></div></div>
   <div class="lg"><span>PL</span></div>
@@ -1235,7 +1343,7 @@ h2{line-height:1.17}
   <a class="go" href="https://pl.melaleuca.com/" target="_blank" rel="noopener"><span>官方网站</span><span>↗</span></a>
   <a class="go sub" href="https://pl.melaleuca.com/productstore/specials" target="_blank" rel="noopener"><span>每月目录和MelaLife特惠</span><span>↗</span></a>
 </article>
-<article class="mkt rv" data-region="europe">
+<article class="mkt rv" id="market-lt" data-region="europe">
   <div class="mkt-img"><img src="../assets/global/nature-europe.jpg" alt="Lithuania" loading="lazy"></div>
   <div class="mh"><div class="mono">LT</div><div><b>Lietuva</b><small>Lithuania</small></div></div>
   <div class="lg"><span>LT</span></div>
@@ -1249,6 +1357,8 @@ h2{line-height:1.17}
     <p class="note">中国由独立法人及域名(melaleuca.com.cn)运营，其制度与加入流程与其他国家不同。</p>
   </div>
 </section>
+
+
 
 <section class="pad" id="videos">
   <div class="wrap">
@@ -1275,7 +1385,7 @@ h2{line-height:1.17}
     <div class="rule" style="margin:34px 0 26px"></div>
     <h3 style="margin-bottom:6px">Wellness Blueprint 13 章</h3>
     <p class="note" style="margin-bottom:16px">这是 Sarangbang 使用的原版幻灯片。资料为韩语制作，各章节说明将按当前语言显示。</p>
-    <div class="gal"><figure><img src="../assets/global/slide01.webp" alt="封面 · 成就更美好生活的蓝图" loading="lazy"><figcaption>封面 · 成就更美好生活的蓝图</figcaption></figure>
+    <div class="gal" id="gallery"><figure><img src="../assets/global/slide01.webp" alt="封面 · 成就更美好生活的蓝图" loading="lazy"><figcaption>封面 · 成就更美好生活的蓝图</figcaption></figure>
 <figure><img src="../assets/global/slide02.webp" alt="创始人致辞" loading="lazy"><figcaption>创始人致辞</figcaption></figure>
 <figure><img src="../assets/global/slide03.webp" alt="成就非凡人生的 6 大核心要素" loading="lazy"><figcaption>成就非凡人生的 6 大核心要素</figcaption></figure>
 <figure><img src="../assets/global/slide04.webp" alt="产品理念 · 自然与尖端科学的融合" loading="lazy"><figcaption>产品理念 · 自然与尖端科学的融合</figcaption></figure>
@@ -1291,6 +1401,7 @@ h2{line-height:1.17}
     <p class="note">幻灯片原版：Melaleuca Wellness Blueprint（韩语）</p>
   </div>
 </section>
+
 
 
 <section class="pad" id="join" style="background:var(--ivory);border-top:1px solid var(--line)">
@@ -1409,6 +1520,7 @@ Melaleuca 优秀的产品与此连接系统相结合——
           
           
           <a href="#markets">开放国家</a>
+          
           <a href="../business/">全球商务室</a>
         </div>
       </div>
@@ -1443,6 +1555,7 @@ Melaleuca 优秀的产品与此连接系统相结合——
     
     
     <a href="#markets"><span>开放国家</span><span>→</span></a>
+    
     <a href="#videos"><span>THE FILM</span><span>→</span></a>
     <a href="#join"><span>加入·咨询</span><span>→</span></a>
     <a href="../business/"><span>全球商务室</span><span>→</span></a>
@@ -1476,6 +1589,7 @@ window.SB = {
   inviteLink: "https://melaleuca-sarangbang.netlify.app/zh-cn/",
   data: {"greeting": "在此房间即时解答国家·产品·加入条件。如有需要，我们还能帮您梳理加入流程。", "topics": [{"id": "c1", "label": "美悦会员"}, {"id": "c3", "label": "产品体验"}, {"id": "c4", "label": "官方联系"}], "faq": [{"id": "c1", "q": "我如何成为美悦会员？", "a": "美悦会员每月从18个积分开始，会员价比零售价低20%。可以在美乐家中国官网 www.melaleuca.com.cn 注册，或拨打官方客服热线 021-2607-4000 咨询加入步骤。", "kw": ["会员", "美悦", "入会", "18", "积分", "折扣", "18个积分"]}, {"id": "c3", "q": "产品怎么开始体验？", "a": "很多人从 EcoSense 的洗衣与厨房产品开始，洗澡后使用 Renew，再按需要选用纯茶树精油或 Peak Performance Pack。产品种类和价格以中国官网商店与官方客服的说明为准。", "kw": ["产品", "体验", "EcoSense", "Renew", "精油"]}, {"id": "c4", "q": "官方联系方式是什么？", "a": "美乐家（中国）官方客服热线 021-2607-4000，官网 www.melaleuca.com.cn。本站是独立指南，不是美乐家官方页面。", "kw": ["联系方式", "电话", "官网", "客服", "021"]}], "markets": [{"iso": "US", "name": "United States", "en": "United States", "region": "americas", "langs": ["EN", "ES"], "url": "https://www.melaleuca.com/", "phone": "+1 208-522-0870", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "CA", "name": "Canada", "en": "Canada", "region": "americas", "langs": ["EN", "FR"], "url": "https://ca.melaleuca.com/", "phone": "+1 800-282-3000", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "MX", "name": "México", "en": "Mexico", "region": "americas", "langs": ["ES"], "url": "https://mx.melaleuca.com/", "phone": "+52 55-8869-4480", "email": "soporte@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "KR", "name": "대한민국", "en": "Korea", "region": "asia", "langs": ["KO"], "url": "https://kr.melaleuca.com/", "phone": "+82 1544-3600", "email": "wellness@melaleuca.com", "note": "", "hash": "멜라루카", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "JP", "name": "日本", "en": "Japan", "region": "asia", "langs": ["JA"], "url": "https://jp.melaleuca.com/", "phone": "0120-515-055", "email": "japan@melaleuca.com", "note": "", "hash": "メラルーカ", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "CN", "name": "中国", "en": "China", "region": "asia", "langs": ["ZH"], "url": "https://www.melaleuca.com.cn/", "phone": "+86 21-2607-4000", "email": "melaservice9@melaleuca.com.cn", "note": "中国由独立法人及域名(melaleuca.com.cn)运营，其制度与加入流程与其他国家不同。", "hash": "美乐家", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "TW", "name": "台灣", "en": "Taiwan", "region": "asia", "langs": ["ZH-TW"], "url": "https://tw.melaleuca.com/home", "phone": "+886 2-8787-5442", "email": "melaservice@melaleuca.com", "note": "", "hash": "美樂家", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "HK", "name": "香港", "en": "Hong Kong", "region": "asia", "langs": ["ZH-HK"], "url": "https://hk.melaleuca.com/home", "phone": "+852 2577-5266", "email": "hkinfo@melaleuca.com", "note": "", "hash": "美樂家", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "SG", "name": "Singapore", "en": "Singapore", "region": "asia", "langs": ["EN", "ZH"], "url": "https://sg.melaleuca.com/", "phone": "+65 6737-0020", "email": "singapore@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "MY", "name": "Malaysia", "en": "Malaysia", "region": "asia", "langs": ["EN", "ZH", "MS"], "url": "https://malaysia.melaleuca.com/", "phone": "1-800-182-182", "email": "csmalaysia@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "PH", "name": "Philippines", "en": "Philippines", "region": "asia", "langs": ["EN"], "url": "https://ph.melaleuca.com/", "phone": "+63 2-8537-9070", "email": "customerserviceph@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "AU", "name": "Australia", "en": "Australia", "region": "oceania", "langs": ["EN"], "url": "https://australia.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "NZ", "name": "New Zealand", "en": "New Zealand", "region": "oceania", "langs": ["EN"], "url": "https://newzealand.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "GB", "name": "United Kingdom", "en": "United Kingdom", "region": "europe", "langs": ["EN"], "url": "https://uk.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutuk@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "IE", "name": "Ireland", "en": "Ireland", "region": "europe", "langs": ["EN"], "url": "https://ie.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutie@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "DE", "name": "Deutschland", "en": "Germany", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "+49 6105 9802401", "email": "germany@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "AT", "name": "Österreich", "en": "Austria", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "0800 123-44-22", "email": "austria@melaleuca.com", "note": "奥地利将跳转至德国站点(de.melaleuca.com)。", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "NL", "name": "Nederland", "en": "Netherlands", "region": "europe", "langs": ["NL"], "url": "https://nl.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutnl@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "PL", "name": "Polska", "en": "Poland", "region": "europe", "langs": ["PL"], "url": "https://pl.melaleuca.com/", "phone": "800-007-120", "email": "poland@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "LT", "name": "Lietuva", "en": "Lithuania", "region": "europe", "langs": ["LT"], "url": "https://lt.melaleuca.com/", "phone": "+49 6105 9802800", "email": "customerservice@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}], "marketIsos": ["US", "CA", "MX", "KR", "JP", "CN", "TW", "HK", "SG", "MY", "PH", "AU", "NZ", "GB", "IE", "DE", "AT", "NL", "PL", "LT"], "products": [{"id": "p1", "name": "EcoSense · MelaPower 9X", "title": "9倍浓缩洗衣液", "usage": "一盖液体代替粉末。三种分别针对蛋白质、淀粉、褪色的酶分解污渍。", "img": "../assets/global/product-melapower.png", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent", "tags": ["#EcoSense", "#MelaPower", "#laundry"]}, {"id": "p2", "name": "EcoSense", "title": "浓缩家居清洁", "usage": "一瓶浓缩清洁剂相当于12瓶喷雾用量。采用植物源、可生物降解成分，轻松清洁厨房和浴室。", "img": "../assets/global/product-ecosense.jpg", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning", "tags": ["#EcoSense", "#homecare"]}, {"id": "p3", "name": "Renew®", "title": "强效肌肤疗法", "usage": "淋浴后3分钟内薄涂全身。两次临床测试显示，其修复皮肤保湿屏障的效果是代表品牌的17倍。", "img": "../assets/global/product-renew.png", "link": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy", "tags": ["#Renew", "#skincare"]}, {"id": "p4", "name": "Pure™ Essential Oils", "title": "源自Melaleuca油的香气", "usage": "自1985年首款产品以来延续的茶树(Melaleuca)油。手心一滴，或晚间香薰机两三滴。", "img": "../assets/global/product-oils.png", "link": "https://australia.melaleuca.com/productstore/essential-oils", "tags": ["#MelaleucaOil", "#EssentialOils", "#teatree"]}, {"id": "p5", "name": "Peak Performance Pack", "title": "6种每日营养补充剂", "usage": "早餐时一包。针对自由基与均衡营养的每日常规。", "img": "../assets/global/nature-europe.jpg", "link": "https://www.melaleuca.com/productstore/supplements/peak-performance", "tags": ["#Vitality", "#supplements"]}, {"id": "p6", "name": "GC Control", "title": "低糖蛋白奶昔", "usage": "用一杯代替下午3点的加餐。56天临床试验报告显示精力、疲劳感、食欲等指标均有改善。", "img": "../assets/global/nature-oceania.jpg", "link": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake", "tags": ["#GCControl", "#shake"]}], "portals": {"KR": ["kakao", "naverblog"], "JP": ["line", "x"], "CN": ["wechat", "xiaohongshu"], "TW": ["line", "facebook"], "HK": ["whatsapp", "facebook"], "SG": ["whatsapp", "facebook"], "MY": ["whatsapp", "facebook", "tiktok"], "US": ["facebook", "youtube", "reddit"], "CA": ["facebook", "youtube", "reddit"], "MX": ["facebook", "whatsapp"], "GB": ["facebook", "whatsapp", "youtube"], "IE": ["facebook", "whatsapp"], "DE": ["facebook", "whatsapp", "google"], "AT": ["facebook", "whatsapp"], "NL": ["facebook", "whatsapp"], "PL": ["facebook", "youtube"], "LT": ["facebook", "instagram"], "AU": ["facebook", "youtube"], "NZ": ["facebook", "youtube"], "PH": ["facebook", "tiktok"]}, "portalNames": {"instagram": "Instagram", "blog": "Blog / 네이버", "x": "X", "reddit": "Reddit", "xiaohongshu": "小紅書", "whatsapp": "WhatsApp", "facebook": "Facebook", "youtube": "YouTube Shorts", "line": "LINE", "kakao": "KakaoTalk", "wechat": "微信", "tiktok": "TikTok", "google": "Google Business"}, "langCodes": ["ko", "en", "ja", "zhHant", "zhHans", "es", "de", "nl", "pl", "ms"], "labelProduct": "产品故事（日常使用）", "labelBusiness": "商业故事（公司·制度）", "bizTitle": "推荐累积即可成为Director", "bizLine": "Melaleuca的薪酬结构只要您推荐的客户及团队推荐的客户持续购买，每月就会持续产生收益。Director是该结构中的首个领导阶段。", "bizPrefix": "哲学", "businessBlocks": ["自1985年以来在爱达荷州的六种全面健康。", "会员价 30~50% · 以美国建议零售价为基准享30~50%优惠。澳大利亚为20~40%，各国有所不同。", "根据美国资料，个人推荐8人为首个目标。随后可晋升为Director 2、3。", "美乐家为每位市场执行官提供建立国际业务的机会。一旦获得国际独立市场执行官（IMEA）资格，您可以在超出您本国的市场中工作，每个市场需签署单独的协议和同意书。", "所有客户均通过他人推荐加入。人传人，而非广告。"], "slotLines": {"09": "上午 9 点 · 开启一天的产品", "12": "中午 12 点 · 家务间的瞬间", "15": "下午 3 点 · 下午的重置", "18": "晚上 6 点 · 回家的味道", "21": "晚上 9 点 · 睡前的例行"}, "cta": "请在评论或个人资料链接中查看国家和语言。", "ctaShort": "美乐家爱心之家", "blogTitlePrefix": "从日常用品开始", "copyLabel": "复制邀请文案", "tags": {"wellness": "健康生活"}, "inviteBodies": {"ko": "안녕하세요, 멜라루카 이그제큐티브 디렉터 권기일입니다.\n\n제가 오래 써 온 멜라루카 제품과 회원 제도를 정리한 사랑방을 열었습니다. 20개국 공식 사이트와 국가별 가입 절차, 85초 소개 영상이 한곳에 있습니다.\n\n궁금하시면 아래 링크에서 편하신 언어로 보시고, 원하시는 국가를 남겨 주세요. 제가 그 나라 절차로 안내드리겠습니다.\n\n{link}", "en": "Hello, this is Kiil Kwon, a Melaleuca Executive Director.\n\nI have opened Sarangbang, a small house that gathers the Melaleuca products I have used for years and the membership system behind them — official sites for 20 markets, enrollment steps by country, and an 85-second introduction.\n\nIf you are curious, open the link below in the language you prefer and leave the country you would like to start in. I will walk you through that market's steps.\n\n{link}", "ja": "こんにちは、Melaleuca Executive Directorのクォン・ギイルです。\n\n私が長年愛用してきたMelaleucaの製品と会員制度をまとめたSarangbangを開設しました。20カ国の公式サイトと国別の加入手続き、85秒の紹介動画が一緒にあります。\n\nご興味がおありでしたら、下記のリンクからお好きな言語でご覧いただき、ご希望の国をお知らせください。その国の手続きでご案内いたします。\n\n{link}", "zhHant": "您好，我是 Melaleuca Executive Director 權基一。\n\n我開啟了整理我長期使用的 Melaleuca 產品與會員制度的 Sarangbang。這裡集結了 20 個國家的官方網站、各國加入流程以及 85 秒介紹影片。\n\n若您有興趣，請從下方連結以您習慣的語言查看，並告知我您想了解的國家。我將為您引導該國的加入流程。\n\n{link}", "zhHans": "您好，我是 Melaleuca Executive Director 权기일。\n\n我开设了一个整理了我长期使用的 Melaleuca 产品和会员制度的Sarangbang。这里汇集了20个国家的官方网站、各国的注册流程以及85秒的介绍视频。\n\n如果您感兴趣，请在下面的链接中选择您方便的语言查看，并留下您想要的国家。我将按照该国的流程为您指引。\n\n{link}", "es": "Hola, soy Kwon Ki-il, Executive Director de Melaleuca.\n\nHe abierto una Sarangbang donde he recopilado los productos de Melaleuca que he usado durante mucho tiempo y el sistema de membresía. Encontrarás los sitios oficiales de 20 países, los procedimientos de registro por país y un video de presentación de 85 segundos, todo en un solo lugar.\n\nSi tienes curiosidad, visita el enlace a continuación en el idioma que prefieras y déjanos el país que deseas. Te guiaré a través del proceso de ese país.\n\n{link}", "de": "Sehr geehrte Damen und Herren, mein Name ist Kwon Ki-il, Executive Director bei Melaleuca.\n\nIch habe einen Sarangbang eingerichtet, in dem ich die von mir seit langem genutzten Melaleuca‑Produkte und das Mitgliedschaftsprogramm zusammengefasst habe. Dort finden Sie die offiziellen Websites von 20 Ländern, die jeweiligen Anmeldeverfahren sowie ein 85‑Sekunden‑Vorstellungsvideo an einem Ort.\n\nFalls Sie Interesse haben, klicken Sie bitte auf den untenstehenden Link, wählen Sie Ihre bevorzugte Sprache und geben Sie das gewünschte Land an. Ich werde Sie dann durch das jeweilige Anmeldeverfahren führen.\n\n{link}", "nl": "Hallo, ik ben Kwon Ki-il, Executive Director bij Melaleuca.\n\nIk heb een Sarangbang opgezet waarin ik de Melaleuca-producten en het lidmaatschapsprogramma die ik al lange tijd gebruik, overzichtelijk heb samengevat. De officiële sites van 20 landen, de aanmeldprocedures per land en een introductievideo van 85 seconden staan allemaal op één plek.\n\nAls u nieuwsgierig bent, bekijk dan de onderstaande link in de taal die u prettig vindt en laat de gewenste land achter. Ik zal u vervolgens door de procedure van dat land leiden.\n\n{link}", "pl": "Cześć, nazywam się Kiil Kwon, jestem Dyrektorem Wykonawczym Melaleuca.\n\nOtworzyłem Sarangbang, mały dom, który gromadzi produkty Melaleuca, których używam od lat oraz system członkostwa, który je wspiera — oficjalne strony dla 20 rynków, kroki rejestracji według kraju oraz 85-sekundowe wprowadzenie.\n\nJeśli jesteś ciekawy, otwórz poniższy link w preferowanym przez siebie języku i podaj kraj, w którym chciałbyś zacząć. Poprowadzę cię przez kroki tego rynku.\n\n{link}", "ms": "Halo, ini Kiil Kwon, Pengarah Eksekutif Melaleuca.\n\nSaya telah membuka Sarangbang, sebuah rumah kecil yang mengumpulkan produk Melaleuca yang telah saya gunakan selama bertahun-tahun dan sistem keahlian di sebaliknya — laman rasmi untuk 20 pasaran, langkah pendaftaran mengikut negara, dan pengenalan selama 85 saat.\n\nJika anda ingin tahu, buka pautan di bawah dalam bahasa yang anda pilih dan tinggalkan negara yang anda ingin mulakan. Saya akan membimbing anda melalui langkah-langkah pasaran itu.\n\n{link}"}, "kb": [{"id": "kb_price", "q": "韩国会员/常规价格示例", "a": "韩国会员/常规价格示例 · Sol-U-Mel 21,900 / 31,300 KRW · Tub & Tile 12X 10,600 / 15,200 KRW · Tough & Tender 12X 8,900 / 12,800 KRW · MelaPower 9X 39,900 / 81,600 KRW\n价格因市场和日期而异；这些示例为韩国。", "kw": ["가격", "얼마", "price", "cost", "値段", "価格", "价格", "precio", "preis", "prix"]}, {"id": "kb_dir", "q": "韩国奖励 — Director 阶梯 (2026年12月版)", "a": "在韩国，董事需要八个个人推荐，支付410,000韩元；董事2需要十个推荐，累计1,072,500韩元；董事3需要十一推荐，累计2,561,250韩元。\nMelaleuca Korea 官方概览基准金额。晋升·激励金在满足条件时发放，且因国家和时间点而异。", "kw": ["디렉터", "승급", "director", "보상", "commission", "報酬", "奖励"]}, {"id": "kb_income", "q": "2025年平均赞助佣金公示", "a": "2025年的披露显示，总共支付了6,226,670,157韩元，平均每人1,534,418韩元。收入取决于个人努力，并不保证。", "kw": ["수입", "수당", "income", "공시", "平均", "average"]}, {"id": "kb_dec", "q": "12月，爱心之家开启的三大亮点", "a": "十二月带来“团结”促销（在十二月和一月购买三种健康产品可获得35积分），在55/75/95积分时提供积分奖励，十一项特别优惠和三项商业激励。\n活动条件·期限以Melaleuca Korea公告为准。电话·文件上传登记部分活动不适用。", "kw": ["12월", "행사", "프로모션", "december", "promotion", "キャンペーン", "活动"]}, {"id": "kb_prod", "q": "从日常用品开始", "a": "家庭护理是EcoSense（MelaPower 9X、Sol-U-Mel、Tub & Tile），护肤是Renew和Sei Bella，营养是Peak Performance Pack和FiberWise，精油是Pure系列。", "kw": ["제품", "product", "제품군", "라인", "line", "产品", "製品"]}], "wizardMember": "Melaleuca会员每月完成指定积分，即可享受会员价与奖励。加入需由现有会员推荐。", "wizardPartner": "Melaleuca的薪酬结构只要您推荐的客户及团队推荐的客户持续购买，每月就会持续产生收益。Director是该结构中的首个领导阶段。", "shortcuts": {"US": {"catalog": "https://www.melaleuca.com/productstore", "specials": "https://www.melaleuca.com/productstore/extra-savings/monthly-specials", "plan": "https://www.melaleuca.com/help-center/incomestatistics", "join": "https://www.melaleuca.com/account/create-account"}, "CA": {"catalog": "https://ca.melaleuca.com/productstore", "specials": "https://ca.melaleuca.com/productstore/extra-savings/monthly-specials", "plan": "https://ca.melaleuca.com/help-center/incomestatistics", "join": "https://ca.melaleuca.com/account/create-account"}, "MX": {"catalog": "https://mx.melaleuca.com/productstore", "specials": "https://mx.melaleuca.com/productstore", "plan": "https://mx.melaleuca.com/help-center/incomestatistics", "join": "https://mx.melaleuca.com/account/create-account"}, "KR": {"catalog": "https://kr.melaleuca.com/productstore", "specials": "https://kr.melaleuca.com/productstore/ppup-promotion", "plan": "https://kr.melaleuca.com/help-center/incomestatistics", "join": "https://kr.melaleuca.com/account/create-account"}, "JP": {"catalog": "https://jp.melaleuca.com/productstore", "specials": "https://jp.melaleuca.com/productstore/extra-savings", "plan": "https://jp.melaleuca.com/help-center/incomestatistics", "join": "https://jp.melaleuca.com/account/create-account"}, "CN": {"catalog": "https://www.melaleuca.com.cn/productstore", "specials": "https://www.melaleuca.com.cn/productstore", "plan": "https://www.melaleuca.com.cn/our-story/become-a-member", "join": "https://www.melaleuca.com.cn/account/create-account"}, "TW": {"catalog": "https://tw.melaleuca.com/home/productstore", "specials": "https://tw.melaleuca.com/home/productstore/extra-savings/monthly-specials", "plan": "https://tw.melaleuca.com/home/help-center/incomestatistics", "join": "https://tw.melaleuca.com/home/account/create-account"}, "HK": {"catalog": "https://hk.melaleuca.com/home/productstore", "specials": "https://hk.melaleuca.com/home/productstore/extra-savings/monthly-specials", "plan": "https://hk.melaleuca.com/home/help-center/incomestatistics", "join": "https://hk.melaleuca.com/home/account/create-account"}, "SG": {"catalog": "https://sg.melaleuca.com/productstore", "specials": "https://sg.melaleuca.com/productstore/extra-savings", "plan": "https://sg.melaleuca.com/help-center/incomestatistics", "join": "https://sg.melaleuca.com/account/create-account"}, "MY": {"catalog": "https://malaysia.melaleuca.com/productstore", "specials": "https://malaysia.melaleuca.com/productstore/extra-savings", "plan": "https://malaysia.melaleuca.com/help-center/incomestatistics", "join": "https://malaysia.melaleuca.com/account/create-account"}, "PH": {"catalog": "https://ph.melaleuca.com/productstore", "specials": "https://ph.melaleuca.com/productstore/extra-savings", "plan": "https://ph.melaleuca.com/help-center/incomestatistics", "join": "https://ph.melaleuca.com/account/create-account"}, "AU": {"catalog": "https://australia.melaleuca.com/productstore", "specials": "https://australia.melaleuca.com/productstore/extra-savings", "plan": "https://australia.melaleuca.com/help-center/incomestatistics", "join": "https://australia.melaleuca.com/account/create-account"}, "NZ": {"catalog": "https://newzealand.melaleuca.com/productstore", "specials": "https://newzealand.melaleuca.com/productstore/extra-savings", "plan": "https://newzealand.melaleuca.com/help-center/incomestatistics", "join": "https://newzealand.melaleuca.com/account/create-account"}, "GB": {"catalog": "https://uk.melaleuca.com/productstore", "specials": "https://uk.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://uk.melaleuca.com/account/create-account"}, "IE": {"catalog": "https://ie.melaleuca.com/productstore", "specials": "https://ie.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://ie.melaleuca.com/account/create-account"}, "DE": {"catalog": "https://de.melaleuca.com/productstore", "specials": "https://de.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://de.melaleuca.com/account/create-account"}, "AT": {"catalog": "https://de.melaleuca.com/productstore", "specials": "https://de.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://de.melaleuca.com/account/create-account"}, "NL": {"catalog": "https://nl.melaleuca.com/productstore", "specials": "https://nl.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://nl.melaleuca.com/account/create-account"}, "PL": {"catalog": "https://pl.melaleuca.com/productstore", "specials": "https://pl.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://pl.melaleuca.com/account/create-account"}, "LT": {"catalog": "https://lt.melaleuca.com/productstore", "specials": "https://lt.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://lt.melaleuca.com/account/create-account"}}, "defaultIso": "CN", "films": [{"id": "part1-company", "title": "part1-company", "src": "../assets/global/films/part1-company.mp4", "subs": "../assets/global/films/subs/part1-company/"}, {"id": "part2-products", "title": "part2-products", "src": "../assets/global/films/part2-products.mp4", "subs": "../assets/global/films/subs/part2-products/"}, {"id": "part3-membership", "title": "part3-membership", "src": "../assets/global/films/part3-membership.mp4", "subs": "../assets/global/films/subs/part3-membership/"}, {"id": "part4-director", "title": "part4-director", "src": "../assets/global/films/part4-director.mp4", "subs": "../assets/global/films/subs/part4-director/"}, {"id": "part5-start", "title": "part5-start", "src": "../assets/global/films/part5-start.mp4", "subs": "../assets/global/films/subs/part5-start/"}], "tracks": [{"code": "ko", "hl": "ko", "label": "한국어"}, {"code": "en", "hl": "en", "label": "English"}, {"code": "ja", "hl": "ja", "label": "日本語"}, {"code": "zhHant", "hl": "zh-Hant", "label": "繁體中文"}, {"code": "zhHans", "hl": "zh-Hans", "label": "简体中文"}, {"code": "es", "hl": "es", "label": "Español"}, {"code": "de", "hl": "de", "label": "Deutsch"}, {"code": "nl", "hl": "nl", "label": "Nederlands"}, {"code": "pl", "hl": "pl", "label": "Polski"}, {"code": "ms", "hl": "ms", "label": "Bahasa Melayu"}]},
   ui: {"cuts.eyebrow": "各国四大快捷入口", "cuts.lead": "选择国家，直接打开该国官方站点的产品目录、本月活动与会员注册页面。", "cuts.catalog": "产品目录", "cuts.specials": "本月活动", "cuts.plan": "美悦会员", "cuts.join": "会员注册", "cuts.country": "国家", "cuts.note": "各链接均打开该国美乐家官方站点。活动、价格与制度以当地公告为准。", "cuts.alt": "官方站点", "films.eyebrow": "五集概览", "films.title": "五集短片看懂美乐家", "films.lead": "五集短片为英语旁白，共19分16秒。字幕按页面语言自动开启，也可自行切换。", "films.p1": "第1集 · 公司与理念", "films.p2": "第2集 · 日常产品", "films.p3": "第3集 · 会员制度", "films.p4": "第4集 · 晋升与奖励", "films.p5": "第5集 · 开始与全球团队", "films.subLabel": "字幕语言", "films.off": "关闭字幕", "films.note": "旁白为英语 · 收入不予保证 · 本站为独立事业者指南，非官方站点。", "films.part": "集", "films.nojs": "请开启 JavaScript 以播放影片。", "seven.eyebrow": "成功七步骤", "seven.title": "成功的七个步骤", "seven.lead": "这是经过验证的七项行动。按顺序做，新手也能走同样的路。", "seven.s1t": "列出认识的人", "seven.s1s": "家人、朋友、邻居、同事，先写下来。", "seven.s2t": "约好时间", "seven.s2s": "约15分钟见面谈谈。", "seven.s3t": "介绍概览", "seven.s3s": "用五集短片或官方资料介绍公司与制度。", "seven.s4t": "48小时内跟进", "seven.s4s": "回答问题，一起决定下一步。", "seven.s5t": "设定目标并庆祝", "seven.s5s": "写下30天目标，达成时一起庆祝。", "seven.s6t": "参加官方培训", "seven.s6s": "参加该国官方培训，并配合团队入门课。", "seven.s7t": "每天使用产品", "seven.s7s": "只有亲自使用的人，才能自然地讲给人听。", "team.eyebrow": "团队专区", "team.title": "团队访问码", "team.lead": "每位伙伴都有专属访问码。登录后，您的姓名与会员号会自动用于本页的邀请链接与咨询推荐人。", "team.code": "访问码", "team.login": "登入", "team.logout": "登出", "team.name": "姓名", "team.mid": "美乐家会员号", "team.save": "保存", "team.saved": "已保存，邀请链接已更新。", "team.plan": "使用方案", "team.bad": "请确认访问码。", "team.err": "暂时无法连接，请稍后再试。", "team.myLink": "我的邀请链接", "team.copy": "复制", "team.admin": "管理员", "team.adminTitle": "管理员 · 伙伴访问码", "team.key": "管理员密钥", "team.load": "载入清单", "team.add": "新增伙伴", "team.suspend": "停用", "team.resume": "重新启用", "team.planSet": "方案", "team.seat": "负责人席位", "team.seatSet": "指定为该国负责人", "team.seatClear": "取消负责人", "team.ok": "已完成。", "team.codeCopy": "复制访问码", "team.needCode": "请先输入访问码。", "price.eyebrow": "使用说明", "price.title": "目前团队成员全部免费", "price.lead": "目前团队成员均使用免费团队方案。付费方案上线前会先通知，在此之前不收取任何费用。", "price.free": "团队免费", "price.freeS": "现有成员，全部功能", "price.m": "每月15,000韩元", "price.mS": "约11美元 · 付费方案启用后", "price.a": "每年99,000韩元", "price.aS": "约72美元 · 付费方案启用后", "price.now": "目前适用", "price.soon": "准备中，暂不收费", "price.fx": "美元金额随汇率变动。", "ovr.eyebrow": "概览影片", "ovr.title": "五集概览", "ovr.lead": "五集英语旁白，共19分16秒，字幕按页面语言自动开启。", "cn.guideTitle": "美乐家爱心之家 · 产品体验与美悦会员指南", "cn.guideLead": "在中国，本站只介绍产品体验与美悦会员制度，不涉及招募或团队层级内容。", "cn.p1t": "美悦会员", "cn.p1s": "每月18点以上，较零售价优惠20%（2026年4月1日施行）", "cn.p2t": "产品体验", "cn.p2s": "可在健康生活馆亲自体验并接受咨询。", "cn.p3t": "官方咨询", "cn.p3s": "021-2607-4000 · www.melaleuca.com.cn", "cn.note": "涉及中国经营结构与奖励的内容，需以美乐家（中国）官方规定为准，本页不作说明。", "cuts.title": "选择国家，直接进入", "films.dur": "时长"},
+  lib: {"view": "立即开启", "download": "下载", "close": "关闭", "fit": "Fit", "fullscreen": "Full screen", "loading": "Opening…", "error": "Couldn't open this file", "retry": "Try again", "page": "Page", "prev": "Previous page", "next": "Next page", "zoomIn": "Zoom in", "zoomOut": "Zoom out", "docs": "documents", "events": "events", "video": "Video", "image": "Image", "december": "See December benefits", "source": "Source", "original": "Original"},
   fn: "https://melaleuca-sarangbang.netlify.app/.netlify/functions",
   i18n: {
     copied: "已复制",
@@ -2827,6 +2941,390 @@ window.SB = {
   wireFullscreenButtons();
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { scan(); wireFullscreenButtons(); });
   window.addEventListener("load", function () { scan(); wireFullscreenButtons(); });
+})();
+
+/* 2026-12-09 — 자료실(Library): category boxes + instant PDF viewer.
+   PDF.js is served from this site (/assets/pdfjs) — no CDN at runtime.
+   The viewer paints page 1 as soon as the file arrives and renders other pages on demand,
+   so the 34-page price list opens as fast as a one-page form. */
+(function () {
+  "use strict";
+  var SB = window.SB || {}, L = SB.lib || {}, base = SB.base || "";
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function label(k, d) { return L[k] || d; }
+
+  /* ------------------------------------------------ category boxes */
+  var sect = $("#library");
+  if (sect) {
+    var catBox = $("#libCats", sect), panels = $$(".libpanel", sect);
+    if (catBox) {
+      var buttons = $$(".libcat", catBox);
+      buttons.forEach(function (b) {
+        b.addEventListener("click", function () {
+          var cid = b.getAttribute("data-cat"), active = null;
+          buttons.forEach(function (x) {
+            var on = x === b;
+            x.classList.toggle("on", on);
+            x.setAttribute("aria-selected", on ? "true" : "false");
+          });
+          panels.forEach(function (p) {
+            var on = p.getAttribute("data-cat") === cid;
+            p.classList.toggle("on", on);
+            if (on) active = p;
+          });
+          if (active) {
+            var r = active.getBoundingClientRect();
+            if (r.top < 0 || r.top > window.innerHeight - 120) {
+              var top = active.getBoundingClientRect().top + window.pageYOffset - 78;
+              window.scrollTo({ top: top, behavior: "smooth" });
+            }
+          }
+        });
+        b.addEventListener("keydown", function (e) {
+          var i = buttons.indexOf(b), n = buttons.length, j = null;
+          if (e.key === "ArrowRight" || e.key === "ArrowDown") j = (i + 1) % n;
+          if (e.key === "ArrowLeft" || e.key === "ArrowUp") j = (i - 1 + n) % n;
+          if (e.key === "Home") j = 0;
+          if (e.key === "End") j = n - 1;
+          if (j !== null) { e.preventDefault(); buttons[j].focus(); buttons[j].click(); }
+        });
+      });
+    }
+    /* film cards: switch the five-film player to that part, then let the anchor scroll */
+    $$("a[data-part]", sect).forEach(function (a) {
+      a.addEventListener("click", function () {
+        var tab = $('.filmtabs button[data-part="' + a.getAttribute("data-part") + '"]');
+        if (tab) tab.click();
+      });
+    });
+  }
+
+  /* ------------------------------------------------ PDF viewer */
+  var v = null;
+  var st = { task: null, pdf: null, page: 1, pages: 0, zoom: 1, fit: 1, url: "", title: "",
+             token: 0, scrollY: 0, active: false, pinch: null, renderTimer: 0 };
+  var libLoading = null;
+
+  function ensurePdf() {
+    if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
+    if (libLoading) return libLoading;
+    libLoading = new Promise(function (resolve, reject) {
+      var s = document.createElement("script");
+      s.src = base + "assets/pdfjs/pdf.min.js";
+      s.async = true;
+      s.onload = function () {
+        try {
+          window.pdfjsLib.GlobalWorkerOptions.workerSrc = base + "assets/pdfjs/pdf.worker.min.js";
+          resolve(window.pdfjsLib);
+        } catch (e) { reject(e); }
+      };
+      s.onerror = function () { libLoading = null; reject(new Error("pdfjs")); };
+      document.head.appendChild(s);
+    });
+    return libLoading;
+  }
+
+  function build() {
+    var d = document.createElement("div");
+    d.id = "pdfv";
+    d.className = "pdfv";
+    d.hidden = true;
+    d.setAttribute("role", "dialog");
+    d.setAttribute("aria-modal", "true");
+    d.innerHTML =
+      '<div class="pdfv-bar">' +
+        '<div class="pdfv-title"></div>' +
+        '<div class="pdfv-tools">' +
+          '<button type="button" data-z="out" aria-label="' + esc(label("zoomOut", "Zoom out")) + '">−</button>' +
+          '<span class="pdfv-z">100%</span>' +
+          '<button type="button" data-z="in" aria-label="' + esc(label("zoomIn", "Zoom in")) + '">+</button>' +
+          '<button type="button" data-fit>' + esc(label("fit", "Fit")) + '</button>' +
+          '<button type="button" data-prev aria-label="' + esc(label("prev", "Previous page")) + '">‹</button>' +
+          '<input class="pdfv-pg" type="text" inputmode="numeric" pattern="[0-9]*" value="1" aria-label="' + esc(label("page", "Page")) + '">' +
+          '<span class="pdfv-of">/ <b>0</b></span>' +
+          '<button type="button" data-next aria-label="' + esc(label("next", "Next page")) + '">›</button>' +
+          '<a class="pdfv-dl" download aria-label="' + esc(label("download", "Download")) + '">↓</a>' +
+          '<button type="button" data-fs aria-label="' + esc(label("fullscreen", "Full screen")) + '">⛶</button>' +
+          '<button type="button" data-close aria-label="' + esc(label("close", "Close")) + '">✕</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="pdfv-view">' +
+        '<div class="pdfv-stage"><canvas></canvas></div>' +
+        '<div class="pdfv-spin"><div><i></i>' + esc(label("loading", "Opening…")) + '</div></div>' +
+        '<div class="pdfv-err" hidden><div><b>' + esc(label("error", "Could not open this file")) + '</b>' +
+          '<p class="pdfv-msg"></p><div class="pdfv-acts">' +
+          '<button type="button" data-retry>' + esc(label("retry", "Try again")) + '</button>' +
+          '<a class="pdfv-dl2" download>' + esc(label("download", "Download")) + '</a>' +
+          '</div></div></div>' +
+      '</div>';
+
+    var view = $(".pdfv-view", d);
+    d.addEventListener("click", function (e) {
+      var b = e.target.closest ? e.target.closest("[data-z],[data-fit],[data-prev],[data-next],[data-close],[data-fs],[data-retry]") : null;
+      if (!b || !d.contains(b)) return;
+      if (b.hasAttribute("data-close")) { closeViewer(); return; }
+      if (b.hasAttribute("data-retry")) { openPdf(st.url, st.title); return; }
+      if (b.hasAttribute("data-fs")) { toggleFs(); return; }
+      if (b.hasAttribute("data-fit")) { setZoom(1); return; }
+      if (b.hasAttribute("data-prev")) { goPage(st.page - 1); return; }
+      if (b.hasAttribute("data-next")) { goPage(st.page + 1); return; }
+      var z = b.getAttribute("data-z");
+      if (z) setZoom(z === "in" ? st.zoom * 1.25 : st.zoom / 1.25);
+    });
+
+    var input = $(".pdfv-pg", d);
+    function commitPage() {
+      var n = parseInt(input.value, 10);
+      if (isNaN(n)) { input.value = st.page; return; }
+      goPage(n);
+    }
+    input.addEventListener("change", commitPage);
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") { e.preventDefault(); commitPage(); input.blur(); }
+      if (e.key === "Escape") { input.value = st.page; input.blur(); }
+    });
+
+    /* touch: one finger scrolls natively (touch-action), two fingers pinch-zoom */
+    function dist(t) {
+      var dx = t[0].clientX - t[1].clientX, dy = t[0].clientY - t[1].clientY;
+      return Math.sqrt(dx * dx + dy * dy);
+    }
+    view.addEventListener("touchstart", function (e) {
+      if (e.touches.length === 2) st.pinch = { d: dist(e.touches), z: st.zoom };
+    }, { passive: true });
+    view.addEventListener("touchmove", function (e) {
+      if (!st.pinch || e.touches.length !== 2) return;
+      var dd = dist(e.touches);
+      if (st.pinch.d > 8) {
+        var z = st.pinch.z * (dd / st.pinch.d);
+        var nz = Math.min(3, Math.max(0.6, z));
+        if (Math.abs(nz - st.zoom) > 0.03) { st.zoom = nz; scheduleRender(); }
+      }
+      if (e.cancelable) e.preventDefault();
+    }, { passive: false });
+    function endPinch(e) {
+      if (e.touches.length < 2) {
+        st.pinch = null;
+        if (st.renderTimer) { clearTimeout(st.renderTimer); st.renderTimer = 0; rerender(); }
+      }
+    }
+    view.addEventListener("touchend", endPinch, { passive: true });
+    view.addEventListener("touchcancel", endPinch, { passive: true });
+    /* double tap: fit <-> 200% */
+    var lastTap = 0;
+    view.addEventListener("touchend", function (e) {
+      if (e.touches.length || e.changedTouches.length !== 1) return;
+      var now = Date.now();
+      if (now - lastTap < 320) { setZoom(st.zoom > 1.2 ? 1 : 2); lastTap = 0; }
+      else lastTap = now;
+    }, { passive: true });
+
+    document.addEventListener("keydown", function (e) {
+      if (!st.active) return;
+      if (e.key === "Escape") { closeViewer(); return; }
+      if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+      if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); goPage(st.page + 1); }
+      if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); goPage(st.page - 1); }
+      if (e.key === "+" || e.key === "=") { e.preventDefault(); setZoom(st.zoom * 1.25); }
+      if (e.key === "-") { e.preventDefault(); setZoom(st.zoom / 1.25); }
+    });
+    document.body.appendChild(d);
+    return d;
+  }
+
+  function ensureViewer() { if (!v) v = build(); return v; }
+  function spinner(on) { var s = v && $(".pdfv-spin", v); if (s) s.hidden = !on; }
+  function showErr(on, msg) {
+    var x = v && $(".pdfv-err", v);
+    if (!x) return;
+    x.hidden = !on;
+    if (on && msg) $(".pdfv-msg", x).textContent = String(msg).slice(0, 160);
+  }
+  function fileName(url) {
+    try {
+      var n = decodeURIComponent(url.split("?")[0].split("/").pop() || "document.pdf");
+      return /\.pdf$/i.test(n) ? n : n + ".pdf";
+    } catch (e) { return "document.pdf"; }
+  }
+
+  function openPdf(url, title) {
+    ensureViewer();
+    st.scrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
+    st.active = true;
+    st.url = url;
+    st.title = title || fileName(url);
+    v.hidden = false;
+    document.body.classList.add("pdfv-open");
+    document.body.style.position = "fixed";
+    document.body.style.top = (-st.scrollY) + "px";
+    document.body.style.width = "100%";
+    $(".pdfv-title", v).textContent = st.title;
+    var dl = $(".pdfv-dl", v), dl2 = $(".pdfv-dl2", v);
+    dl.href = url; dl.setAttribute("download", fileName(url));
+    dl2.href = url; dl2.setAttribute("download", fileName(url));
+    $(".pdfv-z", v).textContent = "100%";
+    $(".pdfv-pg", v).value = "1";
+    $(".pdfv-of b", v).textContent = "0";
+    $(".pdfv-view", v).scrollTop = 0;
+    st.page = 1; st.zoom = 1; st.pages = 0; st.fit = 1;
+    var cv = $(".pdfv-stage canvas", v); cv.width = 0; cv.height = 0;
+    spinner(true); showErr(false);
+    var token = ++st.token;
+    ensurePdf().then(function (pdfjs) {
+      if (token !== st.token) return null;
+      if (st.task) { try { st.task.destroy(); } catch (e) {} }
+      st.task = pdfjs.getDocument({ url: url, isEvalSupported: false });
+      return st.task.promise;
+    }).then(function (pdf) {
+      if (!pdf || token !== st.token) return null;
+      st.pdf = pdf; st.pages = pdf.numPages;
+      $(".pdfv-of b", v).textContent = st.pages;
+      return pdf.getPage(1).then(function (page) {
+        if (token !== st.token) return null;
+        return draw(page, token);
+      });
+    }).catch(function (e) {
+      if (token !== st.token) return;
+      spinner(false);
+      showErr(true, e && e.message ? e.message : "");
+    });
+  }
+
+  function viewBox() {
+    var el = $(".pdfv-view", v);
+    var cs = getComputedStyle(el);
+    var px = parseFloat(cs.paddingLeft || 0) + parseFloat(cs.paddingRight || 0);
+    var py = parseFloat(cs.paddingTop || 0) + parseFloat(cs.paddingBottom || 0);
+    return { w: Math.max(120, el.clientWidth - px), h: Math.max(160, el.clientHeight - py) };
+  }
+
+  function draw(page, token) {
+    var vp1 = page.getViewport({ scale: 1 });
+    var box = viewBox();
+    st.fit = Math.min(box.w / vp1.width, box.h / vp1.height) || 1;
+    var css = st.fit * st.zoom;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var vp = page.getViewport({ scale: css });
+    var rvp = page.getViewport({ scale: css * dpr });
+    var canvas = $(".pdfv-stage canvas", v);
+    var ctx = canvas.getContext("2d");
+    canvas.width = Math.max(1, Math.floor(rvp.width));
+    canvas.height = Math.max(1, Math.floor(rvp.height));
+    canvas.style.width = Math.round(vp.width) + "px";
+    canvas.style.height = Math.round(vp.height) + "px";
+    $(".pdfv-z", v).textContent = Math.round(st.zoom * 100) + "%";
+    return page.render({ canvasContext: ctx, viewport: rvp }).promise.then(function () {
+      if (token !== st.token) return;
+      spinner(false);
+    });
+  }
+
+  function rerender() {
+    if (!st.pdf || !st.active) return;
+    var token = ++st.token;
+    var num = st.page;
+    st.pdf.getPage(num).then(function (page) {
+      if (token !== st.token) return;
+      spinner(false);
+      return draw(page, token);
+    }).catch(function () { if (token === st.token) spinner(false); });
+  }
+
+  function scheduleRender() {
+    if (st.renderTimer) clearTimeout(st.renderTimer);
+    st.renderTimer = setTimeout(function () { st.renderTimer = 0; rerender(); }, 140);
+  }
+
+  function setZoom(z) {
+    if (!st.pdf) return;
+    var nz = Math.min(3, Math.max(0.6, z));
+    if (Math.abs(nz - st.zoom) < 0.005) return;
+    st.zoom = nz;
+    rerender();
+  }
+
+  function goPage(n) {
+    if (!st.pdf) return;
+    var p = Math.max(1, Math.min(st.pages || 1, n | 0));
+    $(".pdfv-pg", v).value = p;
+    if (p === st.page) return;
+    st.page = p;
+    spinner(true);
+    $(".pdfv-view", v).scrollTop = 0;
+    rerender();
+  }
+
+  function toggleFs() {
+    if (!v) return;
+    if (document.fullscreenElement || document.webkitFullscreenElement) {
+      if (document.exitFullscreen) document.exitFullscreen();
+      else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+      return;
+    }
+    if (v.requestFullscreen) v.requestFullscreen();
+    else if (v.webkitRequestFullscreen) v.webkitRequestFullscreen();
+  }
+
+  function closeViewer() {
+    if (!v || !st.active) return;
+    st.active = false;
+    st.token++;
+    if (st.renderTimer) { clearTimeout(st.renderTimer); st.renderTimer = 0; }
+    if (st.task) { try { st.task.destroy(); } catch (e) {} st.task = null; }
+    st.pdf = null;
+    v.hidden = true;
+    var cv = $(".pdfv-stage canvas", v);
+    cv.width = 0; cv.height = 0;
+    document.body.classList.remove("pdfv-open");
+    document.body.style.position = "";
+    document.body.style.top = "";
+    document.body.style.width = "";
+    if (document.fullscreenElement || document.webkitFullscreenElement) {
+      if (document.exitFullscreen) document.exitFullscreen();
+      else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+    }
+    window.scrollTo(0, st.scrollY || 0);
+  }
+
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("[data-pdf]") : null;
+    if (!b) return;
+    e.preventDefault();
+    openPdf(b.getAttribute("data-pdf"), b.getAttribute("data-title") || "");
+  });
+
+  var rsz = 0;
+  window.addEventListener("resize", function () {
+    if (!st.active) return;
+    clearTimeout(rsz);
+    rsz = setTimeout(function () { rerender(); }, 220);
+  });
+})();
+
+/* 전 세계 20개국 카드 → 회원가입 폼의 국가 미리 선택 */
+(function () {
+  "use strict";
+  function $(s, r) { return (r || document).querySelector(s); }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest(".wg-cta[data-country]") : null;
+    if (!a) return;
+    var iso = a.getAttribute("data-country");
+    var sel = $("#formCountry");
+    if (sel) {
+      var hit = false;
+      Array.prototype.forEach.call(sel.options, function (o) { if (o.value === iso) hit = true; });
+      if (hit) {
+        sel.value = iso;
+        sel.dispatchEvent(new Event("change", { bubbles: true }));
+      }
+    }
+  });
 })();
 </script>
 <script src="../assets/global/presenter.js" defer></script>
