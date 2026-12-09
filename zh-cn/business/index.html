@@ -190,6 +190,30 @@ video::cue{background:rgba(6,24,17,.74);color:#FDFBF2;font-size:15px;line-height
 .subchips button{padding:7px 11px;border-radius:999px;border:1px solid rgba(231,213,172,.34);background:transparent;color:#DDE4D8;font-size:11.5px}
 .subchips button.on{background:var(--gold);border-color:var(--gold);color:#20180A;font-weight:800}
 .deck{margin-top:18px;font-size:12px;color:#AEBBAF;text-align:center}
+/* overview sits at the very top of the page */
+.ovsec{padding-top:clamp(16px,2.8vw,52px)}
+.ovsec .shead{margin-bottom:clamp(16px,2.4vw,32px)}
+.ov-grid .ov-video{grid-column:2;grid-row:1;min-width:0}
+.ov-grid .ov-info{grid-column:1;grid-row:1;min-width:0}
+@media(max-width:960px){
+  .ovsec{padding-top:12px}
+  .ovsec .shead{gap:6px;margin-bottom:10px}
+  .ovsec .shead h2{font-size:clamp(21px,5.8vw,27px);line-height:1.18}
+  .ovsec .shead .lead{font-size:12.5px;line-height:1.45;margin-top:2px}
+  .ov-grid .ov-video{grid-column:1;grid-row:1}
+  .ov-grid .ov-info{grid-column:1;grid-row:2}
+  .ovsec .player{width:min(100%,270px);padding:7px}
+  .ovsec .player-in{border-radius:23px}
+  .ovsec .subchips{margin-top:12px}
+  .ovsec .deck{margin-top:10px}
+}
+/* subtitles drawn at the top of the picture (native ::cue is hidden) */
+.subov{position:absolute;left:0;right:0;top:0;display:flex;justify-content:center;padding:10px 8px 0;pointer-events:none;z-index:6}
+.subov span{display:none;max-width:100%;background:rgba(6,24,17,.82);color:#FDFBF2;border:1px solid rgba(231,213,172,.18);border-radius:11px;padding:6px 9px;font-family:var(--sans);font-size:13px;line-height:1.4;text-align:center;white-space:pre-line;text-shadow:0 1px 2px rgba(0,0,0,.55);box-shadow:0 6px 18px rgba(0,0,0,.28)}
+.subov.on span{display:inline-block}
+.filmp .subov{padding-top:8px}
+@media(min-width:700px){.subov span{font-size:14px}}
+section[id],div[id]{scroll-margin-top:74px}
 
 /* steps strip */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:clamp(28px,4vw,44px)}
@@ -714,9 +738,9 @@ footer b{color:#EFEBDD}
         <section class="pad " id="films">
   <div class="wrap">
     <div class="filmwrap">
-      <div class="filmtabs" role="tablist"><button data-part="0" class="on">第1集 · 公司与理念<small>3:52</small></button>
-<button data-part="1" class="">第2集 · 日常产品<small>3:39</small></button>
-<button data-part="2" class="">第3集 · 会员制度<small>3:39</small></button></div>
+      <div class="filmtabs" role="tablist"><button data-part="0" class="on">第1集 · 公司与理念<small>3:58</small></button>
+<button data-part="1" class="">第2集 · 日常产品<small>3:43</small></button>
+<button data-part="2" class="">第3集 · 会员制度<small>3:44</small></button></div>
       <div class="player filmp"><div class="player-in">
         <video id="filmMain" controls playsinline preload="metadata" poster="../../assets/global/films/poster.jpg">
           <source src="../../assets/global/films/part1-company.mp4" type="video/mp4">
@@ -731,6 +755,7 @@ footer b{color:#EFEBDD}
 <track kind="subtitles" srclang="pl" label="Polski" src="../../assets/global/films/subs/part1-company/pl.vtt">
 <track kind="subtitles" srclang="ms" label="Bahasa Melayu" src="../../assets/global/films/subs/part1-company/ms.vtt">
         </video>
+        <div class="subov" aria-live="polite"><span></span></div>
       </div></div>
       <div class="filmsubrow"><span>字幕语言</span>
         <div class="subchips" id="filmSubs"><button data-l="ko">한국어</button><button data-l="en">English</button><button data-l="ja">日本語</button><button data-l="zhHant">繁體中文</button><button data-l="zhHans">简体中文</button><button data-l="es">Español</button><button data-l="de">Deutsch</button><button data-l="nl">Nederlands</button><button data-l="pl">Polski</button><button data-l="ms">Bahasa Melayu</button><button data-l="off">关闭字幕</button></div>
@@ -1074,15 +1099,23 @@ window.SB = {
 
   /* ---------- film + subtitles ---------- */
   var film = $("#film");
+  /* page codes (zhHant/zhHans) vs <track srclang> (zh-Hant/zh-Hans) differ in case and dash */
+  var HLC = { zhHant: "zh-hant", zhHans: "zh-hans" };
+  function trackLang(code) { return String(HLC[code] || code || "").toLowerCase(); }
   function pickTrack(lang) {
     if (!film) return;
+    var want = trackLang(lang);
     var tracks = film.textTracks;
     for (var i = 0; i < tracks.length; i++) {
-      tracks[i].mode = (tracks[i].language === lang) ? "showing" : "disabled";
+      var code = trackLang(tracks[i].language);
+      var hit = want && code && (code.indexOf(want) === 0 || want.indexOf(code) === 0);
+      /* "hidden": the overlay in subs.js draws the cue at the top of the picture */
+      tracks[i].mode = hit ? "hidden" : "disabled";
     }
   }
   if (film) {
     pickTrack(L);
+    film.addEventListener("loadedmetadata", function () { pickTrack(L); });
     var tryPlay = function () { film.play().catch(function () {}); };
     film.addEventListener("loadeddata", tryPlay);
     tryPlay();
@@ -1904,7 +1937,8 @@ window.SB = {
     var tt = video.textTracks || [];
     for (var i = 0; i < tt.length; i++) {
       var code = (HL[tt[i].language] || tt[i].language || "").toLowerCase();
-      tt[i].mode = (want && code && (code.indexOf(want) === 0 || want.indexOf(code) === 0)) ? "showing" : "disabled";
+      /* "hidden" keeps the cues flowing; subs.js paints them at the top of the picture */
+      tt[i].mode = (want && code && (code.indexOf(want) === 0 || want.indexOf(code) === 0)) ? "hidden" : "disabled";
     }
   }
   function loadPart(i, keepTime) {
@@ -1934,7 +1968,6 @@ window.SB = {
       b.addEventListener("click", function () {
         subLang = b.getAttribute("data-l") === "off" ? "" : b.getAttribute("data-l");
         applySub(); subButtons();
-        if (video.textTracks && video.textTracks.length) { try { video.textTracks[0].oncuechange = null; } catch (e) {} }
       });
     });
     subButtons();
@@ -2113,6 +2146,102 @@ window.SB = {
       .then(function (j) { if (j && j.ok) loadList(); else admOut(U("team.bad"), "err"); })
       .catch(function () { admOut(U("team.err"), "err"); });
   });
+})();
+
+/* Top-positioned subtitles (2026-12-09).
+   Native ::cue text is pinned to the bottom of the picture, where phones crop it behind
+   the control bar. So every <track> is kept in "hidden" mode (cues still fire) and the
+   active cue is copied into a .subov box at the top of the player instead. */
+(function () {
+  "use strict";
+  function subtitleTrack(video) {
+    var tt = video.textTracks || [];
+    for (var i = 0; i < tt.length; i++) {
+      var t = tt[i];
+      if (t.mode === "showing") { try { t.mode = "hidden"; } catch (e) {} return t; }
+      if (t.mode === "hidden") return t;
+    }
+    return null;
+  }
+
+  function overlay(video) {
+    var box = video.__subov;
+    if (box && box.isConnected) return box;
+    var host = video.closest ? (video.closest(".player-in") || video.parentNode) : video.parentNode;
+    if (!host) return null;
+    box = host.querySelector(".subov");
+    if (!box) {
+      box = document.createElement("div");
+      box.className = "subov";
+      box.setAttribute("aria-live", "polite");
+      box.innerHTML = "<span></span>";
+      host.appendChild(box);
+    }
+    if (getComputedStyle(host).position === "static") host.style.position = "relative";
+    video.__subov = box;
+    return box;
+  }
+
+  function fit(span) {
+    span.style.fontSize = "";
+    var cs = getComputedStyle(span);
+    var fs = parseFloat(cs.fontSize) || 13;
+    var maxH = fs * 1.4 * 3 + 6;
+    var guard = 0;
+    while (span.scrollHeight > maxH && fs > 10.5 && guard++ < 14) {
+      fs -= 0.5;
+      span.style.fontSize = fs + "px";
+      maxH = fs * 1.4 * 3 + 6;
+    }
+  }
+
+  function paint(video) {
+    var box = overlay(video);
+    if (!box) return;
+    var span = box.firstElementChild;
+    var tr = subtitleTrack(video);
+    var text = "";
+    if (tr && tr.activeCues && tr.activeCues.length) {
+      var parts = [];
+      for (var i = 0; i < tr.activeCues.length; i++) parts.push(tr.activeCues[i].text);
+      text = parts.join("\n").replace(/[ \t]+\n/g, "\n").trim();
+    }
+    if (video.__subText !== text) {
+      video.__subText = text;
+      span.textContent = text;
+      box.classList.toggle("on", !!text);
+      if (text) fit(span);
+    }
+  }
+
+  function watch(video) {
+    if (!video || video.__subWatched) return;
+    video.__subWatched = true;
+    overlay(video);
+    var tick = function () { paint(video); };
+    ["timeupdate", "play", "pause", "seeked", "seeking", "loadedmetadata",
+     "emptied", "ratechange", "canplay"].forEach(function (ev) {
+      video.addEventListener(ev, tick);
+    });
+    setInterval(tick, 180);
+    tick();
+  }
+
+  function scan() {
+    var vids = document.querySelectorAll("video");
+    for (var i = 0; i < vids.length; i++) {
+      if (vids[i].querySelectorAll("track").length) watch(vids[i]);
+    }
+  }
+
+  window.addEventListener("resize", function () {
+    var vids = document.querySelectorAll("video");
+    for (var i = 0; i < vids.length; i++) { vids[i].__subText = null; paint(vids[i]); }
+  });
+
+  scan();
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", scan);
+  window.addEventListener("load", scan);
 })();
 </script>
 <script src="../../assets/global/presenter.js" defer></script>
