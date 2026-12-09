@@ -593,11 +593,22 @@ html.js .rv.in{opacity:1;transform:none}
 .cutsel span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold3);font-weight:700}
 .cutsel select{appearance:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 30px 9px 14px;font-size:13px;font-weight:700;color:var(--forest);max-width:100%}
 .cutgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.cut{display:flex;flex-direction:column;gap:6px;padding:16px 15px;border-radius:16px;background:#fff;border:1px solid var(--line);min-width:0;transition:.18s}
+.cutw{position:relative;display:flex;min-width:0}
+.cutw .cut{flex:1}
+.cut{display:flex;flex-direction:row;gap:10px;align-items:flex-start;padding:14px 15px;border-radius:16px;background:#fff;border:1px solid var(--line);min-width:0;transition:.18s}
 .cut:hover{border-color:var(--gold);box-shadow:0 12px 26px rgba(167,135,72,.16);transform:translateY(-2px)}
+.cut-txt{display:flex;flex-direction:column;gap:6px;flex:1;min-width:0}
+.cut-thumb{flex:0 0 auto;width:46px;aspect-ratio:3/4;object-fit:cover;object-position:top center;border-radius:7px;border:1px solid var(--line);background:var(--sand)}
 .cut i{font-style:normal;font-size:10.5px;font-weight:900;letter-spacing:.14em;color:var(--gold3)}
 .cut b{font-family:var(--sans);font-size:13.5px;font-weight:800;color:var(--forest);line-height:1.3;overflow-wrap:anywhere}
 .cut em{font-style:normal;font-size:11px;color:var(--muted);overflow-wrap:anywhere;line-height:1.4}
+/* 이 사이트 안 문서로 바로 열리는 카드(한국) */
+.cutlocal{padding-bottom:30px}
+.cutlocal em{color:#8A6B35;font-weight:800}
+.cutlocal:after{content:"";position:absolute;left:15px;right:15px;top:0;height:3px;border-radius:0 0 3px 3px;background:var(--gold);opacity:.85}
+.cutoff{position:absolute;right:14px;bottom:10px;font-size:10.5px;font-weight:800;color:var(--gold3);white-space:nowrap;line-height:1}
+.cutoff:hover{text-decoration:underline}
+.cutoff[hidden],.cutnote[hidden]{display:none}
 @media(max-width:760px){.cutgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* five films */
@@ -760,6 +771,8 @@ html.js .rv.in{opacity:1;transform:none}
 .pdfv-tools .pdfv-pg{width:46px;height:36px;text-align:center;border-radius:10px;border:1px solid rgba(231,213,172,.32);background:rgba(255,255,255,.08);color:#fff;font-size:12.5px;font-weight:800}
 .pdfv-tools .pdfv-of{font-size:11.5px;color:#CBD6CB;padding:0 2px}
 .pdfv-view{position:relative;flex:1;display:flex;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;padding:12px;text-align:center}
+.pdfv-view.pdfv-drag{cursor:grabbing;user-select:none}
+.pdfv-view.pdfv-drag .pdfv-stage{pointer-events:none}
 .pdfv-stage{display:inline-block;line-height:0;max-width:100%;margin:auto}
 .pdfv-stage canvas{background:#fff;box-shadow:0 20px 48px rgba(0,0,0,.5);border-radius:2px;max-width:none}
 .pdfv-spin{position:absolute;inset:0;display:grid;place-items:center;gap:0;background:rgba(7,19,14,.72);color:var(--gold2);font-size:12.5px;font-weight:700}
@@ -857,12 +870,25 @@ h2{line-height:1.17}
     </div>
     <div class="cutbar">
       <label class="cutsel"><span>País</span><select id="cutCountry" aria-label="País"><option value="US">United States</option><option value="CA">Canada</option><option value="MX" selected>México</option><option value="KR">대한민국</option><option value="JP">日本</option><option value="CN">中国</option><option value="TW">台灣</option><option value="HK">香港</option><option value="SG">Singapore</option><option value="MY">Malaysia</option><option value="PH">Philippines</option><option value="AU">Australia</option><option value="NZ">New Zealand</option><option value="GB">United Kingdom</option><option value="IE">Ireland</option><option value="DE">Deutschland</option><option value="AT">Österreich</option><option value="NL">Nederland</option><option value="PL">Polska</option><option value="LT">Lietuva</option></select></label>
-      <div class="cutgrid" data-default="MX"><a class="cut" data-cut="catalog" href="#" target="_blank" rel="noopener"><i>01</i><b>Catálogo</b><em data-cuturl></em></a>
-<a class="cut" data-cut="specials" href="#" target="_blank" rel="noopener"><i>02</i><b>Este mes</b><em data-cuturl></em></a>
-<a class="cut" data-cut="plan" href="#" target="_blank" rel="noopener"><i>03</i><b>Plan de compensación</b><em data-cuturl></em></a>
-<a class="cut" data-cut="join" href="#" target="_blank" rel="noopener"><i>04</i><b>Registrarse</b><em data-cuturl></em></a></div>
+      <div class="cutgrid" data-default="MX"><div class="cutw">
+        <a class="cut" data-cut="catalog" href="../../assets/catalogs/멜라루카-가격표-202612-web.pdf" data-pdf="../../assets/catalogs/멜라루카-가격표-202612-web.pdf" data-title="멜라루카 가격표 2026.12" data-pdf-kr="../../assets/catalogs/멜라루카-가격표-202612-web.pdf" data-title-kr="멜라루카 가격표 2026.12" data-pages-kr="34" data-thumb="../../assets/catalogs/thumbs/product-price.jpg" data-wh="638x765" data-pages="34"><span class="cut-txt"><i>01</i><b>Catálogo</b><em data-cuturl>34p · Abrir</em></span><img class="cut-thumb" src="../../assets/catalogs/thumbs/product-price.jpg" alt="" width="46" height="61" loading="eager" decoding="async"></a>
+        <a class="cutoff" href="#" target="_blank" rel="noopener" data-cutoff hidden>Sitio oficial ↗</a>
+      </div>
+<div class="cutw">
+        <a class="cut" data-cut="specials" href="../../assets/catalogs/멜라라이프-2026-12월호-web.pdf" data-pdf="../../assets/catalogs/멜라라이프-2026-12월호-web.pdf" data-title="MelaLife 2026년 12월호" data-pdf-kr="../../assets/catalogs/멜라라이프-2026-12월호-web.pdf" data-title-kr="MelaLife 2026년 12월호" data-pages-kr="38" data-thumb="../../assets/catalogs/thumbs/melalife-202612.jpg" data-wh="369x595" data-pages="38"><span class="cut-txt"><i>02</i><b>Este mes</b><em data-cuturl>38p · Abrir</em></span><img class="cut-thumb" src="../../assets/catalogs/thumbs/melalife-202612.jpg" alt="" width="46" height="61" loading="eager" decoding="async"></a>
+        <a class="cutoff" href="#" target="_blank" rel="noopener" data-cutoff hidden>Sitio oficial ↗</a>
+      </div>
+<div class="cutw">
+        <a class="cut" data-cut="plan" href="../../assets/catalogs/멜라루카-보상플랜-web.pdf" data-pdf="../../assets/catalogs/멜라루카-보상플랜-web.pdf" data-title="멜라루카 보상 플랜" data-pdf-kr="../../assets/catalogs/멜라루카-보상플랜-web.pdf" data-title-kr="멜라루카 보상 플랜" data-pages-kr="16" data-thumb="../../assets/catalogs/thumbs/plan-comp.jpg" data-wh="499x632" data-pages="16"><span class="cut-txt"><i>03</i><b>Plan de compensación</b><em data-cuturl>16p · Abrir</em></span><img class="cut-thumb" src="../../assets/catalogs/thumbs/plan-comp.jpg" alt="" width="46" height="61" loading="eager" decoding="async"></a>
+        <a class="cutoff" href="#" target="_blank" rel="noopener" data-cutoff hidden>Sitio oficial ↗</a>
+      </div>
+<div class="cutw">
+        <a class="cut" data-cut="join" href="../../assets/catalogs/우대회원-등록신청서-KR-CMA-202611.pdf" data-pdf="../../assets/catalogs/우대회원-등록신청서-KR-CMA-202611.pdf" data-title="우대회원 등록 신청서 (CMA)" data-pdf-kr="../../assets/catalogs/우대회원-등록신청서-KR-CMA-202611.pdf" data-title-kr="우대회원 등록 신청서 (CMA)" data-pages-kr="4" data-thumb="../../assets/catalogs/thumbs/member-cma.jpg" data-wh="595x842" data-pages="4"><span class="cut-txt"><i>04</i><b>Registrarse</b><em data-cuturl>4p · Abrir</em></span><img class="cut-thumb" src="../../assets/catalogs/thumbs/member-cma.jpg" alt="" width="46" height="61" loading="eager" decoding="async"></a>
+        <a class="cutoff" href="#" target="_blank" rel="noopener" data-cutoff hidden>Sitio oficial ↗</a>
+      </div></div>
     </div>
-    <p class="note">Cada enlace abre el sitio oficial de Melaleuca de ese país. Los avisos locales rigen las ofertas, precios y condiciones.</p>
+    <p class="note cutnote" data-note-kr hidden>Toca una tarjeta y el documento se abre aquí mismo; pellizca o usa los botones + / − para ampliar. El enlace al sitio oficial está en la esquina de la tarjeta.</p>
+    <p class="note cutnote" data-note-ext>Cada enlace abre el sitio oficial de Melaleuca de ese país. Los avisos locales rigen las ofertas, precios y condiciones.</p>
   </div>
 </section>
 
@@ -1384,8 +1410,9 @@ h2{line-height:1.17}
 <script>
 window.SB = {
   lang: "es", base: "../../", referrer: "1611466936", inviteLink: "https://melaleuca-sarangbang.netlify.app/es/business/",
-  data: {"greeting": "Respondemos de inmediato en esta sala sobre país, producto y requisitos de suscripción. Si lo deseas, también te ayudamos a organizar el proceso de registro.", "topics": [{"id": "c1", "label": "Condiciones para ser miembro preferente"}, {"id": "c2", "label": "Para convertirse en Director"}, {"id": "c3", "label": "Recomendación de productos"}, {"id": "c4", "label": "Los pasos de mi país"}, {"id": "c5", "label": "¿Se garantiza el ingreso?"}, {"id": "c6", "label": "Socio vs miembro"}, {"id": "c7", "label": "Cancelar o cambiar"}], "faq": [{"id": "c1", "q": "¿Cómo me convierto en Miembro Preferido?", "a": "La inscripción en Melaleuca comienza con una referencia de un cliente existente. En el sitio oficial de tu mercado, completas el acuerdo de membresía y te comprometes a 35 Puntos de Producto al mes, lo que desbloquea precios y recompensas para miembros. Las tarifas y descuentos varían según el mercado (por ejemplo, US$19 al año en EE. UU., A$25 en Australia). Deja el formulario a continuación y recibirás los pasos de ese mercado y un referente.", "kw": ["Miembro", "Preferido", "mo", "convierto", "en", "me", "member", "preferred", "우대", "회원", "入会", "会員", "会员", "membre", "miembro", "mitglied", "lid"]}, {"id": "c2", "q": "¿Cómo se convierte alguien en Director?", "a": "Director es el primer estatus de liderazgo. En los materiales de EE. UU., el primer objetivo son ocho clientes referidos personalmente, luego Director 2 y 3, Director Senior y Director Ejecutivo. Las comisiones se pagan por las compras de tus clientes y de tu organización, bajo el plan de cada mercado. Las cantidades y calificaciones varían según el país; consulta el plan de compensación oficial de ese mercado.", "kw": ["mo", "alguien", "convierte", "en", "Director", "se", "director", "디렉터", "ディレクター", "董事", "总监"]}, {"id": "c3", "q": "¿Con qué producto debo comenzar?", "a": "La mayoría de las personas comienzan con EcoSense para lavandería y cocina, Renew después de una ducha, luego aceite de árbol de té puro o el Paquete de Rendimiento Óptimo según la necesidad. La variedad varía según el mercado, así que consulta la tienda de tu país en el sitio oficial.", "kw": ["qu", "comenzar", "Con", "producto", "debo", "product", "제품", "製品", "产品", "producto", "produkt"]}, {"id": "c4", "q": "¿Puedo unirme desde mi país?", "a": "Melaleuca opera en Estados Unidos, Canadá, México, Reino Unido, Irlanda, Países Bajos, Alemania, Austria, Polonia, Lituania, Australia, Nueva Zelanda, Singapur, Malasia, Japón, Corea, China continental, Taiwán, Hong Kong y Filipinas. China opera a través de una empresa y dominio separados, con pasos diferentes. Abre la tarjeta de tu país en la sección de mercados para el sitio oficial y contactos.", "kw": ["desde", "mi", "Puedo", "pa", "unirme", "country", "국가", "나라", "国", "país", "land"]}, {"id": "c5", "q": "¿Se garantiza el ingreso?", "a": "No. Los ingresos del negocio de Melaleuca varían según la actividad y el mercado, y no se garantiza ninguna cantidad. Según los datos de la empresa, la mayoría de los compradores (aproximadamente el 81 %) son clientes que solo adquieren productos. Se recomienda iniciar el negocio en tiempo libre mientras se mantiene la ocupación principal.", "kw": ["ingreso", "el", "garantiza", "Se", "income", "수익", "수입", "収入", "收入", "ingreso", "einkommen"]}, {"id": "c6", "q": "¿Qué diferencia hay entre Preferred Member y Business Partner (Marketing Executive)?", "a": "Un Preferred Member es un cliente que compra los productos al precio de miembro. Un Business Partner (Marketing Executive) además de la misma condición de membresía recibe una comisión por las compras de los clientes que ha recomendado. Melaleuca se encarga directamente del inventario, la venta, el envío y la recaudación, por lo que el socio no tiene que mantener stock ni venderlo.", "kw": ["Member", "Partner", "Business", "entre", "Executive", "diferencia", "Marketing", "Preferred", "hay", "Qu", "partner", "파트너", "ビジネス", "partner", "socio"]}, {"id": "c7", "q": "¿Cómo se utiliza el enlace de invitación?", "a": "En la sección de socios, seleccione el idioma en la invitación, copie el texto y envíelo a sus conocidos. La persona que abra el enlace verá el sitio en su propio idioma y, al enviar la solicitud, el código de invitación se registrará automáticamente.", "kw": ["mo", "de", "enlace", "invitaci", "utiliza", "el", "se", "invite", "초대", "招待", "邀请", "invitación", "einladung"]}, {"id": "c8", "q": "¿Cómo cancelo o cambio mi membresía?", "a": "Cancela o pausa una membresía, cambia el Pedido de Respaldo, tarjeta o dirección desde Mi Cuenta, o pregunta a Melaleuca Corea al 1544-3600. Los pedidos ya pagados aún se envían, y volver a unirse comienza nuevamente desde un referido. Este sitio no procesa cancelaciones.", "kw": ["mo", "cancelo", "mi", "membres", "cambio", "cancel", "해지", "변경", "解約", "取消", "cancelar", "kündigen"]}, {"id": "c9", "q": "¿Cómo funcionan el envío y las devoluciones?", "a": "El envío y las devoluciones siguen la política oficial de cada mercado. En Corea, los pedidos de 35 puntos se envían gratis, y los problemas con un producto se dirigen al servicio al cliente al 1544-3600. Los plazos y condiciones varían según el mercado, así que verifica la guía oficial de tu país.", "kw": ["las", "env", "mo", "devoluciones", "funcionan", "el", "shipping", "배송", "반품", "配送", "退货", "envío", "versand"]}, {"id": "c10", "q": "¿Puedo construir un negocio internacional (IMEA)?", "a": "Melaleuca ofrece a cada Ejecutivo de Marketing una oportunidad internacional. Un IMEA tiene 18 años o más, es residente en Corea, tiene un contrato con Melaleuca Corea, y firma un acuerdo y consentimiento separado con cada mercado donde opera. Solo se pueden utilizar productos y materiales aprobados en cada país, y se prohíbe la importación o venta directa de productos no aprobados. Los bonos requieren las calificaciones de cada mercado, y no se garantiza el ingreso.", "kw": ["internacional", "un", "construir", "Puedo", "negocio", "IMEA", "imea", "international", "국제", "国際", "国际", "internacional"]}], "markets": [{"iso": "US", "name": "United States", "en": "United States", "region": "americas", "langs": ["EN", "ES"], "url": "https://www.melaleuca.com/", "phone": "+1 208-522-0870", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "CA", "name": "Canada", "en": "Canada", "region": "americas", "langs": ["EN", "FR"], "url": "https://ca.melaleuca.com/", "phone": "+1 800-282-3000", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "MX", "name": "México", "en": "Mexico", "region": "americas", "langs": ["ES"], "url": "https://mx.melaleuca.com/", "phone": "+52 55-8869-4480", "email": "soporte@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "KR", "name": "대한민국", "en": "Korea", "region": "asia", "langs": ["KO"], "url": "https://kr.melaleuca.com/", "phone": "+82 1544-3600", "email": "wellness@melaleuca.com", "note": "", "hash": "멜라루카", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "JP", "name": "日本", "en": "Japan", "region": "asia", "langs": ["JA"], "url": "https://jp.melaleuca.com/", "phone": "0120-515-055", "email": "japan@melaleuca.com", "note": "", "hash": "メラルーカ", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "CN", "name": "中国", "en": "China", "region": "asia", "langs": ["ZH"], "url": "https://www.melaleuca.com.cn/", "phone": "+86 21-2607-4000", "email": "melaservice9@melaleuca.com.cn", "note": "China opera como una entidad separada con su propio dominio (melaleuca.com.cn), y sus sistemas y procesos de registro difieren de los de otros países.", "hash": "美乐家", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "TW", "name": "台灣", "en": "Taiwan", "region": "asia", "langs": ["ZH-TW"], "url": "https://tw.melaleuca.com/home", "phone": "+886 2-8787-5442", "email": "melaservice@melaleuca.com", "note": "", "hash": "美樂家", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "HK", "name": "香港", "en": "Hong Kong", "region": "asia", "langs": ["ZH-HK"], "url": "https://hk.melaleuca.com/home", "phone": "+852 2577-5266", "email": "hkinfo@melaleuca.com", "note": "", "hash": "美樂家", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "SG", "name": "Singapore", "en": "Singapore", "region": "asia", "langs": ["EN", "ZH"], "url": "https://sg.melaleuca.com/", "phone": "+65 6737-0020", "email": "singapore@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "MY", "name": "Malaysia", "en": "Malaysia", "region": "asia", "langs": ["EN", "ZH", "MS"], "url": "https://malaysia.melaleuca.com/", "phone": "1-800-182-182", "email": "csmalaysia@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "PH", "name": "Philippines", "en": "Philippines", "region": "asia", "langs": ["EN"], "url": "https://ph.melaleuca.com/", "phone": "+63 2-8537-9070", "email": "customerserviceph@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "AU", "name": "Australia", "en": "Australia", "region": "oceania", "langs": ["EN"], "url": "https://australia.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "NZ", "name": "New Zealand", "en": "New Zealand", "region": "oceania", "langs": ["EN"], "url": "https://newzealand.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "GB", "name": "United Kingdom", "en": "United Kingdom", "region": "europe", "langs": ["EN"], "url": "https://uk.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutuk@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "IE", "name": "Ireland", "en": "Ireland", "region": "europe", "langs": ["EN"], "url": "https://ie.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutie@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "DE", "name": "Deutschland", "en": "Germany", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "+49 6105 9802401", "email": "germany@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "AT", "name": "Österreich", "en": "Austria", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "0800 123-44-22", "email": "austria@melaleuca.com", "note": "Austria se redirige al sitio alemán (de.melaleuca.com).", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "NL", "name": "Nederland", "en": "Netherlands", "region": "europe", "langs": ["NL"], "url": "https://nl.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutnl@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "PL", "name": "Polska", "en": "Poland", "region": "europe", "langs": ["PL"], "url": "https://pl.melaleuca.com/", "phone": "800-007-120", "email": "poland@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "LT", "name": "Lietuva", "en": "Lithuania", "region": "europe", "langs": ["LT"], "url": "https://lt.melaleuca.com/", "phone": "+49 6105 9802800", "email": "customerservice@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}], "marketIsos": ["US", "CA", "MX", "KR", "JP", "CN", "TW", "HK", "SG", "MY", "PH", "AU", "NZ", "GB", "IE", "DE", "AT", "NL", "PL", "LT"], "products": [{"id": "p1", "name": "EcoSense · MelaPower 9X", "title": "Detergente concentrado 9 veces", "usage": "Una cápsula líquida en lugar de polvo. Tres enzimas, cada una dirigida a proteínas, almidón y coloración, eliminan las manchas.", "img": "../../assets/global/product-melapower.png", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent", "tags": ["#EcoSense", "#MelaPower", "#laundry"]}, {"id": "p2", "name": "EcoSense", "title": "Limpieza del hogar concentrada", "usage": "Una botella de limpiador concentrado equivale a 12 botellas de spray. Con ingredientes de origen vegetal y biodegradables, limpia suavemente la cocina y el baño.", "img": "../../assets/global/product-ecosense.jpg", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning", "tags": ["#EcoSense", "#homecare"]}, {"id": "p3", "name": "Renew®", "title": "Terapia intensiva para la piel", "usage": "Aplica una capa ligera en todo tu cuerpo en los tres minutos posteriores a la ducha. En dos estudios clínicos se reportó que la barrera de hidratación de la piel se recupera 17 veces mejor que la de la marca líder.", "img": "../../assets/global/product-renew.png", "link": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy", "tags": ["#Renew", "#skincare"]}, {"id": "p4", "name": "Pure™ Aceites esenciales", "title": "Fragancia que nace del aceite de Melaleuca", "usage": "Aceite de árbol de té (Melaleuca) que ha estado presente desde nuestro primer producto en 1985. Una gota en la palma de la mano, o dos o tres gotas en el difusor nocturno.", "img": "../../assets/global/product-oils.png", "link": "https://australia.melaleuca.com/productstore/essential-oils", "tags": ["#MelaleucaOil", "#EssentialOils", "#teatree"]}, {"id": "p5", "name": "Peak Performance Pack", "title": "Seis suplementos diarios", "usage": "Un paquete junto al desayuno. Es una rutina diaria enfocada en los radicales libres y una nutrición equilibrada.", "img": "../../assets/global/nature-europe.jpg", "link": "https://www.melaleuca.com/productstore/supplements/peak-performance", "tags": ["#Vitality", "#supplements"]}, {"id": "p6", "name": "GC Control", "title": "Batido de proteína bajo en azúcar", "usage": "Una taza en lugar del tentempié de las 3 p.m. En un estudio clínico de 56 días se observó una mejora en energía, fatiga y apetito.", "img": "../../assets/global/nature-oceania.jpg", "link": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake", "tags": ["#GCControl", "#shake"]}], "portals": {"KR": ["kakao", "naverblog"], "JP": ["line", "x"], "CN": ["wechat", "xiaohongshu"], "TW": ["line", "facebook"], "HK": ["whatsapp", "facebook"], "SG": ["whatsapp", "facebook"], "MY": ["whatsapp", "facebook", "tiktok"], "US": ["facebook", "youtube", "reddit"], "CA": ["facebook", "youtube", "reddit"], "MX": ["facebook", "whatsapp"], "GB": ["facebook", "whatsapp", "youtube"], "IE": ["facebook", "whatsapp"], "DE": ["facebook", "whatsapp", "google"], "AT": ["facebook", "whatsapp"], "NL": ["facebook", "whatsapp"], "PL": ["facebook", "youtube"], "LT": ["facebook", "instagram"], "AU": ["facebook", "youtube"], "NZ": ["facebook", "youtube"], "PH": ["facebook", "tiktok"]}, "portalNames": {"instagram": "Instagram", "blog": "Blog / 네이버", "x": "X", "reddit": "Reddit", "xiaohongshu": "小紅書", "whatsapp": "WhatsApp", "facebook": "Facebook", "youtube": "YouTube Shorts", "line": "LINE", "kakao": "KakaoTalk", "wechat": "微信", "tiktok": "TikTok", "google": "Google Business"}, "langCodes": ["ko", "en", "ja", "zhHant", "zhHans", "es", "de", "nl", "pl", "ms"], "labelProduct": "Historia del producto (uso cotidiano)", "labelBusiness": "Historia de negocio (empresa·sistema)", "bizTitle": "Acumula recomendaciones y conviértete en Director", "bizLine": "La estructura de compensación de Melaleuca continúa cada mes mientras los clientes que he recomendado y los que mi organización recomienda sigan comprando. El Director es la primera etapa de liderazgo en esa estructura.", "bizPrefix": "Filosofía de la empresa", "businessBlocks": ["Seis pilares de bienestar total, iniciados en 1985 en Idaho.", "Precios para miembros de 30–50% · 30–50% de descuento sobre precios regulares en EE. UU., 20–40% en Australia — varía según el mercado.", "Según datos de EE. UU., la primera meta es obtener 8 recomendaciones personales. Luego se avanza a Director 2 y 3.", "Melaleuca ofrece a cualquier Marketing Executive la oportunidad de construir un negocio internacional. Si se aprueba como Empresario Independiente Internacional (IMEA), podrá operar también en mercados fuera de su país de origen, y será necesario firmar contratos y obtener acuerdos separados con cada sucursal nacional.", "Todos los clientes comienzan por la recomendación de otro cliente. No es publicidad, sino la gente quien abre el camino."], "slotLines": {"09": "9 a.m. · Producto que abre el día", "12": "12 p.m. · Un momento entre las tareas del hogar", "15": "3 p.m. · Reinicio de la tarde", "18": "6 p.m. · El aroma del hogar al volver", "21": "9 p.m. · Rutina antes de dormir"}, "cta": "Verifica el país y el idioma en los comentarios o en el enlace del perfil.", "ctaShort": "Melaleuca Corazón", "blogTitlePrefix": "Comenzamos con productos que se usan en la vida cotidiana", "copyLabel": "Copiar texto de invitación", "tags": {"wellness": "bienestar"}, "inviteBodies": {"ko": "안녕하세요, 멜라루카 이그제큐티브 디렉터 권기일입니다.\n\n제가 오래 써 온 멜라루카 제품과 회원 제도를 정리한 사랑방을 열었습니다. 20개국 공식 사이트와 국가별 가입 절차, 85초 소개 영상이 한곳에 있습니다.\n\n궁금하시면 아래 링크에서 편하신 언어로 보시고, 원하시는 국가를 남겨 주세요. 제가 그 나라 절차로 안내드리겠습니다.\n\n{link}", "en": "Hello, this is Kiil Kwon, a Melaleuca Executive Director.\n\nI have opened Sarangbang, a small house that gathers the Melaleuca products I have used for years and the membership system behind them — official sites for 20 markets, enrollment steps by country, and an 85-second introduction.\n\nIf you are curious, open the link below in the language you prefer and leave the country you would like to start in. I will walk you through that market's steps.\n\n{link}", "ja": "こんにちは、Melaleuca Executive Directorのクォン・ギイルです。\n\n私が長年愛用してきたMelaleucaの製品と会員制度をまとめたSarangbangを開設しました。20カ国の公式サイトと国別の加入手続き、85秒の紹介動画が一緒にあります。\n\nご興味がおありでしたら、下記のリンクからお好きな言語でご覧いただき、ご希望の国をお知らせください。その国の手続きでご案内いたします。\n\n{link}", "zhHant": "您好，我是 Melaleuca Executive Director 權基一。\n\n我開啟了整理我長期使用的 Melaleuca 產品與會員制度的 Sarangbang。這裡集結了 20 個國家的官方網站、各國加入流程以及 85 秒介紹影片。\n\n若您有興趣，請從下方連結以您習慣的語言查看，並告知我您想了解的國家。我將為您引導該國的加入流程。\n\n{link}", "zhHans": "您好，我是 Melaleuca Executive Director 权기일。\n\n我开设了一个整理了我长期使用的 Melaleuca 产品和会员制度的Sarangbang。这里汇集了20个国家的官方网站、各国的注册流程以及85秒的介绍视频。\n\n如果您感兴趣，请在下面的链接中选择您方便的语言查看，并留下您想要的国家。我将按照该国的流程为您指引。\n\n{link}", "es": "Hola, soy Kwon Ki-il, Executive Director de Melaleuca.\n\nHe abierto una Sarangbang donde he recopilado los productos de Melaleuca que he usado durante mucho tiempo y el sistema de membresía. Encontrarás los sitios oficiales de 20 países, los procedimientos de registro por país y un video de presentación de 85 segundos, todo en un solo lugar.\n\nSi tienes curiosidad, visita el enlace a continuación en el idioma que prefieras y déjanos el país que deseas. Te guiaré a través del proceso de ese país.\n\n{link}", "de": "Sehr geehrte Damen und Herren, mein Name ist Kwon Ki-il, Executive Director bei Melaleuca.\n\nIch habe einen Sarangbang eingerichtet, in dem ich die von mir seit langem genutzten Melaleuca‑Produkte und das Mitgliedschaftsprogramm zusammengefasst habe. Dort finden Sie die offiziellen Websites von 20 Ländern, die jeweiligen Anmeldeverfahren sowie ein 85‑Sekunden‑Vorstellungsvideo an einem Ort.\n\nFalls Sie Interesse haben, klicken Sie bitte auf den untenstehenden Link, wählen Sie Ihre bevorzugte Sprache und geben Sie das gewünschte Land an. Ich werde Sie dann durch das jeweilige Anmeldeverfahren führen.\n\n{link}", "nl": "Hallo, ik ben Kwon Ki-il, Executive Director bij Melaleuca.\n\nIk heb een Sarangbang opgezet waarin ik de Melaleuca-producten en het lidmaatschapsprogramma die ik al lange tijd gebruik, overzichtelijk heb samengevat. De officiële sites van 20 landen, de aanmeldprocedures per land en een introductievideo van 85 seconden staan allemaal op één plek.\n\nAls u nieuwsgierig bent, bekijk dan de onderstaande link in de taal die u prettig vindt en laat de gewenste land achter. Ik zal u vervolgens door de procedure van dat land leiden.\n\n{link}", "pl": "Cześć, nazywam się Kiil Kwon, jestem Dyrektorem Wykonawczym Melaleuca.\n\nOtworzyłem Sarangbang, mały dom, który gromadzi produkty Melaleuca, których używam od lat oraz system członkostwa, który je wspiera — oficjalne strony dla 20 rynków, kroki rejestracji według kraju oraz 85-sekundowe wprowadzenie.\n\nJeśli jesteś ciekawy, otwórz poniższy link w preferowanym przez siebie języku i podaj kraj, w którym chciałbyś zacząć. Poprowadzę cię przez kroki tego rynku.\n\n{link}", "ms": "Halo, ini Kiil Kwon, Pengarah Eksekutif Melaleuca.\n\nSaya telah membuka Sarangbang, sebuah rumah kecil yang mengumpulkan produk Melaleuca yang telah saya gunakan selama bertahun-tahun dan sistem keahlian di sebaliknya — laman rasmi untuk 20 pasaran, langkah pendaftaran mengikut negara, dan pengenalan selama 85 saat.\n\nJika anda ingin tahu, buka pautan di bawah dalam bahasa yang anda pilih dan tinggalkan negara yang anda ingin mulakan. Saya akan membimbing anda melalui langkah-langkah pasaran itu.\n\n{link}"}, "kb": [{"id": "kb_price", "q": "Ejemplos de precio para miembros de Corea / precio regular", "a": "Ejemplos de precio para miembros de Corea / precio regular · Sol-U-Mel 21,900 / 31,300 KRW · Tub & Tile 12X 10,600 / 15,200 KRW · Tough & Tender 12X 8,900 / 12,800 KRW · MelaPower 9X 39,900 / 81,600 KRW\nLos precios varían según el mercado y la fecha; estos ejemplos son de Corea.", "kw": ["가격", "얼마", "price", "cost", "値段", "価格", "价格", "precio", "preis", "prix"]}, {"id": "kb_dir", "q": "Compensación en Corea — Escalera de Director (edición diciembre 2026)", "a": "En Corea, el Director requiere ocho referencias personales y paga KRW 410,000; el Director 2 son diez referencias con KRW 1,072,500 acumulados; el Director 3 son once con KRW 2,561,250 acumulados.\nEste es el monto base oficial de Melaleuca Corea. Los ascensos y bonificaciones se otorgan al cumplir los requisitos y varían según el país y el momento.", "kw": ["디렉터", "승급", "director", "보상", "commission", "報酬", "奖励"]}, {"id": "kb_income", "q": "Divulgación del promedio de comisiones de patrocinio 2025", "a": "La divulgación de 2025 muestra KRW 6,226,670,157 pagados en total, promediando KRW 1,534,418 por persona. Los ingresos dependen del esfuerzo individual y no están garantizados.", "kw": ["수입", "수당", "income", "공시", "平均", "average"]}, {"id": "kb_dec", "q": "Diciembre: tres formas de comenzar", "a": "Diciembre trae la promoción Juntos (35 puntos en diciembre y enero por tres productos de bienestar), regalos por puntos en 55/75/95 puntos, once ofertas especiales y tres incentivos comerciales.\nLos avisos de Melaleuca Corea rigen los términos y fechas. Algunas promociones excluyen inscripciones por teléfono o carga de documentos.", "kw": ["12월", "행사", "프로모션", "december", "promotion", "キャンペーン", "活动"]}, {"id": "kb_prod", "q": "Comenzamos con productos que se usan en la vida cotidiana", "a": "El cuidado del hogar es EcoSense (MelaPower 9X, Sol-U-Mel, Tub & Tile), la piel es Renew y Sei Bella, la nutrición es el Peak Performance Pack y FiberWise, los aceites son de la línea Pure.", "kw": ["제품", "product", "제품군", "라인", "line", "产品", "製品"]}], "wizardMember": "A diferencia de los modelos de MLM impulsados por inventario, la Membresía Preferida de Melaleuca está diseñada para compradores cotidianos: 30–50% de descuento, catálogo mensual y ofertas/descuentos de MelaLife, Dólares de Compras por Lealtad y protección de Pedido de Respaldo sin venta obligatoria.", "wizardPartner": "La estructura de compensación de Melaleuca continúa cada mes mientras los clientes que he recomendado y los que mi organización recomienda sigan comprando. El Director es la primera etapa de liderazgo en esa estructura.", "shortcuts": {"US": {"catalog": "https://www.melaleuca.com/productstore", "specials": "https://www.melaleuca.com/productstore/extra-savings/monthly-specials", "plan": "https://www.melaleuca.com/help-center/incomestatistics", "join": "https://www.melaleuca.com/account/create-account"}, "CA": {"catalog": "https://ca.melaleuca.com/productstore", "specials": "https://ca.melaleuca.com/productstore/extra-savings/monthly-specials", "plan": "https://ca.melaleuca.com/help-center/incomestatistics", "join": "https://ca.melaleuca.com/account/create-account"}, "MX": {"catalog": "https://mx.melaleuca.com/productstore", "specials": "https://mx.melaleuca.com/productstore", "plan": "https://mx.melaleuca.com/help-center/incomestatistics", "join": "https://mx.melaleuca.com/account/create-account"}, "KR": {"catalog": "https://kr.melaleuca.com/productstore", "specials": "https://kr.melaleuca.com/productstore/ppup-promotion", "plan": "https://kr.melaleuca.com/help-center/incomestatistics", "join": "https://kr.melaleuca.com/account/create-account"}, "JP": {"catalog": "https://jp.melaleuca.com/productstore", "specials": "https://jp.melaleuca.com/productstore/extra-savings", "plan": "https://jp.melaleuca.com/help-center/incomestatistics", "join": "https://jp.melaleuca.com/account/create-account"}, "CN": {"catalog": "https://www.melaleuca.com.cn/productstore", "specials": "https://www.melaleuca.com.cn/productstore", "plan": "https://www.melaleuca.com.cn/our-story/become-a-member", "join": "https://www.melaleuca.com.cn/account/create-account"}, "TW": {"catalog": "https://tw.melaleuca.com/home/productstore", "specials": "https://tw.melaleuca.com/home/productstore/extra-savings/monthly-specials", "plan": "https://tw.melaleuca.com/home/help-center/incomestatistics", "join": "https://tw.melaleuca.com/home/account/create-account"}, "HK": {"catalog": "https://hk.melaleuca.com/home/productstore", "specials": "https://hk.melaleuca.com/home/productstore/extra-savings/monthly-specials", "plan": "https://hk.melaleuca.com/home/help-center/incomestatistics", "join": "https://hk.melaleuca.com/home/account/create-account"}, "SG": {"catalog": "https://sg.melaleuca.com/productstore", "specials": "https://sg.melaleuca.com/productstore/extra-savings", "plan": "https://sg.melaleuca.com/help-center/incomestatistics", "join": "https://sg.melaleuca.com/account/create-account"}, "MY": {"catalog": "https://malaysia.melaleuca.com/productstore", "specials": "https://malaysia.melaleuca.com/productstore/extra-savings", "plan": "https://malaysia.melaleuca.com/help-center/incomestatistics", "join": "https://malaysia.melaleuca.com/account/create-account"}, "PH": {"catalog": "https://ph.melaleuca.com/productstore", "specials": "https://ph.melaleuca.com/productstore/extra-savings", "plan": "https://ph.melaleuca.com/help-center/incomestatistics", "join": "https://ph.melaleuca.com/account/create-account"}, "AU": {"catalog": "https://australia.melaleuca.com/productstore", "specials": "https://australia.melaleuca.com/productstore/extra-savings", "plan": "https://australia.melaleuca.com/help-center/incomestatistics", "join": "https://australia.melaleuca.com/account/create-account"}, "NZ": {"catalog": "https://newzealand.melaleuca.com/productstore", "specials": "https://newzealand.melaleuca.com/productstore/extra-savings", "plan": "https://newzealand.melaleuca.com/help-center/incomestatistics", "join": "https://newzealand.melaleuca.com/account/create-account"}, "GB": {"catalog": "https://uk.melaleuca.com/productstore", "specials": "https://uk.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://uk.melaleuca.com/account/create-account"}, "IE": {"catalog": "https://ie.melaleuca.com/productstore", "specials": "https://ie.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://ie.melaleuca.com/account/create-account"}, "DE": {"catalog": "https://de.melaleuca.com/productstore", "specials": "https://de.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://de.melaleuca.com/account/create-account"}, "AT": {"catalog": "https://de.melaleuca.com/productstore", "specials": "https://de.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://de.melaleuca.com/account/create-account"}, "NL": {"catalog": "https://nl.melaleuca.com/productstore", "specials": "https://nl.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://nl.melaleuca.com/account/create-account"}, "PL": {"catalog": "https://pl.melaleuca.com/productstore", "specials": "https://pl.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://pl.melaleuca.com/account/create-account"}, "LT": {"catalog": "https://lt.melaleuca.com/productstore", "specials": "https://lt.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://lt.melaleuca.com/account/create-account"}}, "defaultIso": "MX", "films": [{"id": "part1-company", "title": "part1-company", "src": "../../assets/global/films/part1-company.mp4", "subs": "../../assets/global/films/subs/part1-company/"}, {"id": "part2-products", "title": "part2-products", "src": "../../assets/global/films/part2-products.mp4", "subs": "../../assets/global/films/subs/part2-products/"}, {"id": "part3-membership", "title": "part3-membership", "src": "../../assets/global/films/part3-membership.mp4", "subs": "../../assets/global/films/subs/part3-membership/"}, {"id": "part4-director", "title": "part4-director", "src": "../../assets/global/films/part4-director.mp4", "subs": "../../assets/global/films/subs/part4-director/"}, {"id": "part5-start", "title": "part5-start", "src": "../../assets/global/films/part5-start.mp4", "subs": "../../assets/global/films/subs/part5-start/"}], "tracks": [{"code": "ko", "hl": "ko", "label": "한국어"}, {"code": "en", "hl": "en", "label": "English"}, {"code": "ja", "hl": "ja", "label": "日本語"}, {"code": "zhHant", "hl": "zh-Hant", "label": "繁體中文"}, {"code": "zhHans", "hl": "zh-Hans", "label": "简体中文"}, {"code": "es", "hl": "es", "label": "Español"}, {"code": "de", "hl": "de", "label": "Deutsch"}, {"code": "nl", "hl": "nl", "label": "Nederlands"}, {"code": "pl", "hl": "pl", "label": "Polski"}, {"code": "ms", "hl": "ms", "label": "Bahasa Melayu"}]},
-  ui: {"cuts.eyebrow": "Cuatro accesos rápidos para tu país", "cuts.lead": "Elige un país y abre el catálogo de ese mercado, las ofertas de este mes, el plan de compensación y el registro de membresía.", "cuts.catalog": "Catálogo", "cuts.specials": "Este mes", "cuts.plan": "Plan de compensación", "cuts.join": "Registrarse", "cuts.country": "País", "cuts.note": "Cada enlace abre el sitio oficial de Melaleuca de ese país. Los avisos locales rigen las ofertas, precios y condiciones.", "cuts.alt": "Sitio oficial", "films.eyebrow": "RESUMEN EN CINCO PARTES", "films.title": "Melaleuca en cinco cortos", "films.lead": "Cinco videos con narración en inglés, en total diecinueve minutos. Los subtítulos en el idioma de la página se activan automáticamente y puedes cambiar el idioma.", "films.p1": "1 · La empresa", "films.p2": "2 · Productos cotidianos", "films.p3": "3 · Membresía", "films.p4": "4 · Director y plan", "films.p5": "5 · Comenzando", "films.subLabel": "Idioma de subtítulos", "films.off": "Subtítulos desactivados", "films.note": "La narración está en inglés · los ingresos no están garantizados · esta es una guía independiente para distribuidores, no un sitio oficial.", "films.part": "Parte", "films.nojs": "Activa JavaScript para reproducir los videos.", "seven.eyebrow": "SIETE PASOS", "seven.title": "Los siete pasos", "seven.lead": "Siete actividades que funcionan en la práctica. Seguidas en orden, brindan a un nuevo socio el mismo camino que a uno experimentado.", "seven.s1t": "Haz una lista de las personas que conoces", "seven.s1s": "Familia, amigos, vecinos, compañeros de trabajo. Sin juzgar por ahora.", "seven.s2t": "Establece citas", "seven.s2s": "Quince minutos juntos, en un momento que les convenga.", "seven.s3t": "Presenta la visión general", "seven.s3s": "Utiliza las cinco películas o el material oficial para explicar la empresa y el plan.", "seven.s4t": "Haz un seguimiento dentro de 48 horas", "seven.s4s": "Responde las preguntas y acuerda el siguiente paso juntos.", "seven.s5t": "Establece una meta y celebra", "seven.s5s": "Escribe una meta de treinta días y márcala juntos cuando se alcance.", "seven.s6t": "Asiste a la capacitación oficial", "seven.s6s": "La capacitación oficial del mercado, con nuestro equipo de incorporación a su lado.", "seven.s7t": "Usa los productos a diario", "seven.s7s": "Solo alguien que los usa puede explicarlos con calma.", "lead.eyebrow": "LÍDERES DEL PAÍS", "lead.title": "Buscamos un líder en cada país", "lead.lead": "Hay un asiento por país: la persona que explica en el idioma de ese país y ayuda a sus miembros.", "lead.free": "Este asiento aún está disponible", "lead.taken": "Un líder ya está activo aquí", "lead.apply": "Solicitar ser líder", "lead.ask": "Preguntar sobre este puesto", "lead.get": "Lo que recibe un líder", "lead.g1": "Material en diez idiomas y cinco películas de resumen", "lead.g2": "La guía hablante y herramientas de consulta", "lead.g3": "El entrenamiento y orientación en siete pasos", "lead.g4": "Un enlace de invitación que lleva tu propio número de miembro", "lead.g5": "Un código de acceso personal para el equipo y tu propia sala", "lead.count": "de los mercados", "lead.note": "Los líderes construyen en su propio país; no patrocinamos directamente a través de fronteras, y no se publican detalles personales de los líderes. No se garantiza ingresos.", "team.eyebrow": "ACCESO AL EQUIPO", "team.title": "Tu código de acceso al equipo", "team.lead": "Cada socio recibe un código personal. Una vez dentro, tu nombre y número de miembro se integran directamente en el enlace de invitación y el referente de consulta de esta sala.", "team.code": "Código de acceso", "team.login": "Entrar", "team.logout": "Cerrar sesión", "team.name": "Nombre", "team.mid": "Número de miembro de Melaleuca", "team.save": "Guardar", "team.saved": "Guardado. Tu enlace de invitación ahora lo utiliza.", "team.plan": "Plan", "team.bad": "Verifica el código.", "team.err": "No se puede conectar en este momento. Por favor, intenta de nuevo más tarde.", "team.myLink": "Mi enlace de invitación", "team.copy": "Copiar", "team.admin": "Administrador", "team.adminTitle": "Administrador · códigos de socio", "team.key": "Clave de administrador", "team.load": "Cargar la lista", "team.add": "Agregar un socio", "team.suspend": "Suspender", "team.resume": "Rehabilitar", "team.planSet": "Plan", "team.seat": "Asiento de líder", "team.seatSet": "Hacer líder aquí", "team.seatClear": "Eliminar líder", "team.ok": "Listo.", "team.codeCopy": "Copiar código", "team.needCode": "Ingresa tu código primero.", "price.eyebrow": "CÓMO FUNCIONA", "price.title": "Gratis para cada miembro del equipo ahora", "price.lead": "Cada miembro del equipo está en el plan gratuito hoy. Los planes de pago se abrirán más adelante con aviso; no se cobrará nada hasta entonces.", "price.free": "Equipo gratis", "price.freeS": "Todos los miembros hoy, todas las funciones", "price.m": "15,000 KRW al mes", "price.mS": "Aproximadamente $11 · cuando comienzan los planes de pago", "price.a": "99,000 KRW al año", "price.aS": "Aproximadamente $72 · cuando comienzan los planes de pago", "price.now": "En uso ahora", "price.soon": "Preparado, no cobrado", "price.fx": "Las cifras en dólares varían con el tipo de cambio.", "ovr.eyebrow": "PELÍCULAS DE VISIÓN GENERAL", "ovr.title": "La visión general en cinco películas", "ovr.lead": "Cinco películas con narración en inglés, diecinueve minutos en total; los subtítulos en el idioma de tu página se activan automáticamente.", "cn.guideTitle": "China · 美乐家爱心之家", "cn.guideLead": "En China, este sitio solo cubre la experiencia del producto y la guía de membresía de 美悦会员; el contenido de reclutamiento y construcción de línea se omite bajo las reglas locales.", "cn.p1t": "美悦会员", "cn.p1s": "Desde 18 puntos al mes, 20% por debajo del precio de venta al público (en vigor desde el 1 de abril de 2026)", "cn.p2t": "Experiencia del producto", "cn.p2s": "Prueba los productos y pide consejo en un 健康生活馆.", "cn.p3t": "Contacto oficial", "cn.p3s": "021-2607-4000 · www.melaleuca.com.cn", "cn.note": "La estructura empresarial y la compensación en China se omiten aquí porque necesitan confirmación de las reglas oficiales de 美乐家(中国).", "cuts.title": "Elige tu país y entra directamente", "films.dur": "duración", "subcar.prev": "Idioma anterior", "subcar.next": "Idioma siguiente"},
+  data: {"greeting": "Respondemos de inmediato en esta sala sobre país, producto y requisitos de suscripción. Si lo deseas, también te ayudamos a organizar el proceso de registro.", "topics": [{"id": "c1", "label": "Condiciones para ser miembro preferente"}, {"id": "c2", "label": "Para convertirse en Director"}, {"id": "c3", "label": "Recomendación de productos"}, {"id": "c4", "label": "Los pasos de mi país"}, {"id": "c5", "label": "¿Se garantiza el ingreso?"}, {"id": "c6", "label": "Socio vs miembro"}, {"id": "c7", "label": "Cancelar o cambiar"}], "faq": [{"id": "c1", "q": "¿Cómo me convierto en Miembro Preferido?", "a": "La inscripción en Melaleuca comienza con una referencia de un cliente existente. En el sitio oficial de tu mercado, completas el acuerdo de membresía y te comprometes a 35 Puntos de Producto al mes, lo que desbloquea precios y recompensas para miembros. Las tarifas y descuentos varían según el mercado (por ejemplo, US$19 al año en EE. UU., A$25 en Australia). Deja el formulario a continuación y recibirás los pasos de ese mercado y un referente.", "kw": ["Miembro", "mo", "en", "me", "Preferido", "convierto", "member", "preferred", "우대", "회원", "入会", "会員", "会员", "membre", "miembro", "mitglied", "lid"]}, {"id": "c2", "q": "¿Cómo se convierte alguien en Director?", "a": "Director es el primer estatus de liderazgo. En los materiales de EE. UU., el primer objetivo son ocho clientes referidos personalmente, luego Director 2 y 3, Director Senior y Director Ejecutivo. Las comisiones se pagan por las compras de tus clientes y de tu organización, bajo el plan de cada mercado. Las cantidades y calificaciones varían según el país; consulta el plan de compensación oficial de ese mercado.", "kw": ["convierte", "mo", "en", "se", "Director", "alguien", "director", "디렉터", "ディレクター", "董事", "总监"]}, {"id": "c3", "q": "¿Con qué producto debo comenzar?", "a": "La mayoría de las personas comienzan con EcoSense para lavandería y cocina, Renew después de una ducha, luego aceite de árbol de té puro o el Paquete de Rendimiento Óptimo según la necesidad. La variedad varía según el mercado, así que consulta la tienda de tu país en el sitio oficial.", "kw": ["comenzar", "Con", "debo", "producto", "qu", "product", "제품", "製品", "产品", "producto", "produkt"]}, {"id": "c4", "q": "¿Puedo unirme desde mi país?", "a": "Melaleuca opera en Estados Unidos, Canadá, México, Reino Unido, Irlanda, Países Bajos, Alemania, Austria, Polonia, Lituania, Australia, Nueva Zelanda, Singapur, Malasia, Japón, Corea, China continental, Taiwán, Hong Kong y Filipinas. China opera a través de una empresa y dominio separados, con pasos diferentes. Abre la tarjeta de tu país en la sección de mercados para el sitio oficial y contactos.", "kw": ["unirme", "Puedo", "pa", "mi", "desde", "country", "국가", "나라", "国", "país", "land"]}, {"id": "c5", "q": "¿Se garantiza el ingreso?", "a": "No. Los ingresos del negocio de Melaleuca varían según la actividad y el mercado, y no se garantiza ninguna cantidad. Según los datos de la empresa, la mayoría de los compradores (aproximadamente el 81 %) son clientes que solo adquieren productos. Se recomienda iniciar el negocio en tiempo libre mientras se mantiene la ocupación principal.", "kw": ["ingreso", "Se", "el", "garantiza", "income", "수익", "수입", "収入", "收入", "ingreso", "einkommen"]}, {"id": "c6", "q": "¿Qué diferencia hay entre Preferred Member y Business Partner (Marketing Executive)?", "a": "Un Preferred Member es un cliente que compra los productos al precio de miembro. Un Business Partner (Marketing Executive) además de la misma condición de membresía recibe una comisión por las compras de los clientes que ha recomendado. Melaleuca se encarga directamente del inventario, la venta, el envío y la recaudación, por lo que el socio no tiene que mantener stock ni venderlo.", "kw": ["entre", "Partner", "Marketing", "Member", "diferencia", "Executive", "Qu", "Business", "hay", "Preferred", "partner", "파트너", "ビジネス", "partner", "socio"]}, {"id": "c7", "q": "¿Cómo se utiliza el enlace de invitación?", "a": "En la sección de socios, seleccione el idioma en la invitación, copie el texto y envíelo a sus conocidos. La persona que abra el enlace verá el sitio en su propio idioma y, al enviar la solicitud, el código de invitación se registrará automáticamente.", "kw": ["enlace", "mo", "de", "invitaci", "utiliza", "se", "el", "invite", "초대", "招待", "邀请", "invitación", "einladung"]}, {"id": "c8", "q": "¿Cómo cancelo o cambio mi membresía?", "a": "Cancela o pausa una membresía, cambia el Pedido de Respaldo, tarjeta o dirección desde Mi Cuenta, o pregunta a Melaleuca Corea al 1544-3600. Los pedidos ya pagados aún se envían, y volver a unirse comienza nuevamente desde un referido. Este sitio no procesa cancelaciones.", "kw": ["membres", "mo", "mi", "cancelo", "cambio", "cancel", "해지", "변경", "解約", "取消", "cancelar", "kündigen"]}, {"id": "c9", "q": "¿Cómo funcionan el envío y las devoluciones?", "a": "El envío y las devoluciones siguen la política oficial de cada mercado. En Corea, los pedidos de 35 puntos se envían gratis, y los problemas con un producto se dirigen al servicio al cliente al 1544-3600. Los plazos y condiciones varían según el mercado, así que verifica la guía oficial de tu país.", "kw": ["mo", "funcionan", "las", "devoluciones", "env", "el", "shipping", "배송", "반품", "配送", "退货", "envío", "versand"]}, {"id": "c10", "q": "¿Puedo construir un negocio internacional (IMEA)?", "a": "Melaleuca ofrece a cada Ejecutivo de Marketing una oportunidad internacional. Un IMEA tiene 18 años o más, es residente en Corea, tiene un contrato con Melaleuca Corea, y firma un acuerdo y consentimiento separado con cada mercado donde opera. Solo se pueden utilizar productos y materiales aprobados en cada país, y se prohíbe la importación o venta directa de productos no aprobados. Los bonos requieren las calificaciones de cada mercado, y no se garantiza el ingreso.", "kw": ["Puedo", "internacional", "negocio", "IMEA", "un", "construir", "imea", "international", "국제", "国際", "国际", "internacional"]}], "markets": [{"iso": "US", "name": "United States", "en": "United States", "region": "americas", "langs": ["EN", "ES"], "url": "https://www.melaleuca.com/", "phone": "+1 208-522-0870", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "CA", "name": "Canada", "en": "Canada", "region": "americas", "langs": ["EN", "FR"], "url": "https://ca.melaleuca.com/", "phone": "+1 800-282-3000", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "MX", "name": "México", "en": "Mexico", "region": "americas", "langs": ["ES"], "url": "https://mx.melaleuca.com/", "phone": "+52 55-8869-4480", "email": "soporte@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "KR", "name": "대한민국", "en": "Korea", "region": "asia", "langs": ["KO"], "url": "https://kr.melaleuca.com/", "phone": "+82 1544-3600", "email": "wellness@melaleuca.com", "note": "", "hash": "멜라루카", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "JP", "name": "日本", "en": "Japan", "region": "asia", "langs": ["JA"], "url": "https://jp.melaleuca.com/", "phone": "0120-515-055", "email": "japan@melaleuca.com", "note": "", "hash": "メラルーカ", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "CN", "name": "中国", "en": "China", "region": "asia", "langs": ["ZH"], "url": "https://www.melaleuca.com.cn/", "phone": "+86 21-2607-4000", "email": "melaservice9@melaleuca.com.cn", "note": "China opera como una entidad separada con su propio dominio (melaleuca.com.cn), y sus sistemas y procesos de registro difieren de los de otros países.", "hash": "美乐家", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "TW", "name": "台灣", "en": "Taiwan", "region": "asia", "langs": ["ZH-TW"], "url": "https://tw.melaleuca.com/home", "phone": "+886 2-8787-5442", "email": "melaservice@melaleuca.com", "note": "", "hash": "美樂家", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "HK", "name": "香港", "en": "Hong Kong", "region": "asia", "langs": ["ZH-HK"], "url": "https://hk.melaleuca.com/home", "phone": "+852 2577-5266", "email": "hkinfo@melaleuca.com", "note": "", "hash": "美樂家", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "SG", "name": "Singapore", "en": "Singapore", "region": "asia", "langs": ["EN", "ZH"], "url": "https://sg.melaleuca.com/", "phone": "+65 6737-0020", "email": "singapore@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "MY", "name": "Malaysia", "en": "Malaysia", "region": "asia", "langs": ["EN", "ZH", "MS"], "url": "https://malaysia.melaleuca.com/", "phone": "1-800-182-182", "email": "csmalaysia@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "PH", "name": "Philippines", "en": "Philippines", "region": "asia", "langs": ["EN"], "url": "https://ph.melaleuca.com/", "phone": "+63 2-8537-9070", "email": "customerserviceph@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "AU", "name": "Australia", "en": "Australia", "region": "oceania", "langs": ["EN"], "url": "https://australia.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "NZ", "name": "New Zealand", "en": "New Zealand", "region": "oceania", "langs": ["EN"], "url": "https://newzealand.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "GB", "name": "United Kingdom", "en": "United Kingdom", "region": "europe", "langs": ["EN"], "url": "https://uk.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutuk@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "IE", "name": "Ireland", "en": "Ireland", "region": "europe", "langs": ["EN"], "url": "https://ie.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutie@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "DE", "name": "Deutschland", "en": "Germany", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "+49 6105 9802401", "email": "germany@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "AT", "name": "Österreich", "en": "Austria", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "0800 123-44-22", "email": "austria@melaleuca.com", "note": "Austria se redirige al sitio alemán (de.melaleuca.com).", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "NL", "name": "Nederland", "en": "Netherlands", "region": "europe", "langs": ["NL"], "url": "https://nl.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutnl@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "PL", "name": "Polska", "en": "Poland", "region": "europe", "langs": ["PL"], "url": "https://pl.melaleuca.com/", "phone": "800-007-120", "email": "poland@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}, {"iso": "LT", "name": "Lietuva", "en": "Lithuania", "region": "europe", "langs": ["LT"], "url": "https://lt.melaleuca.com/", "phone": "+49 6105 9802800", "email": "customerservice@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "Si solo nos dejas tu nombre y el país que deseas, organizaremos los pasos de registro y los requisitos de membresía preferente para ese país y te contactaremos. Unirse a Melaleuca comienza con una recomendación."}], "marketIsos": ["US", "CA", "MX", "KR", "JP", "CN", "TW", "HK", "SG", "MY", "PH", "AU", "NZ", "GB", "IE", "DE", "AT", "NL", "PL", "LT"], "products": [{"id": "p1", "name": "EcoSense · MelaPower 9X", "title": "Detergente concentrado 9 veces", "usage": "Una cápsula líquida en lugar de polvo. Tres enzimas, cada una dirigida a proteínas, almidón y coloración, eliminan las manchas.", "img": "../../assets/global/product-melapower.png", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent", "tags": ["#EcoSense", "#MelaPower", "#laundry"]}, {"id": "p2", "name": "EcoSense", "title": "Limpieza del hogar concentrada", "usage": "Una botella de limpiador concentrado equivale a 12 botellas de spray. Con ingredientes de origen vegetal y biodegradables, limpia suavemente la cocina y el baño.", "img": "../../assets/global/product-ecosense.jpg", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning", "tags": ["#EcoSense", "#homecare"]}, {"id": "p3", "name": "Renew®", "title": "Terapia intensiva para la piel", "usage": "Aplica una capa ligera en todo tu cuerpo en los tres minutos posteriores a la ducha. En dos estudios clínicos se reportó que la barrera de hidratación de la piel se recupera 17 veces mejor que la de la marca líder.", "img": "../../assets/global/product-renew.png", "link": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy", "tags": ["#Renew", "#skincare"]}, {"id": "p4", "name": "Pure™ Aceites esenciales", "title": "Fragancia que nace del aceite de Melaleuca", "usage": "Aceite de árbol de té (Melaleuca) que ha estado presente desde nuestro primer producto en 1985. Una gota en la palma de la mano, o dos o tres gotas en el difusor nocturno.", "img": "../../assets/global/product-oils.png", "link": "https://australia.melaleuca.com/productstore/essential-oils", "tags": ["#MelaleucaOil", "#EssentialOils", "#teatree"]}, {"id": "p5", "name": "Peak Performance Pack", "title": "Seis suplementos diarios", "usage": "Un paquete junto al desayuno. Es una rutina diaria enfocada en los radicales libres y una nutrición equilibrada.", "img": "../../assets/global/nature-europe.jpg", "link": "https://www.melaleuca.com/productstore/supplements/peak-performance", "tags": ["#Vitality", "#supplements"]}, {"id": "p6", "name": "GC Control", "title": "Batido de proteína bajo en azúcar", "usage": "Una taza en lugar del tentempié de las 3 p.m. En un estudio clínico de 56 días se observó una mejora en energía, fatiga y apetito.", "img": "../../assets/global/nature-oceania.jpg", "link": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake", "tags": ["#GCControl", "#shake"]}], "portals": {"KR": ["kakao", "naverblog"], "JP": ["line", "x"], "CN": ["wechat", "xiaohongshu"], "TW": ["line", "facebook"], "HK": ["whatsapp", "facebook"], "SG": ["whatsapp", "facebook"], "MY": ["whatsapp", "facebook", "tiktok"], "US": ["facebook", "youtube", "reddit"], "CA": ["facebook", "youtube", "reddit"], "MX": ["facebook", "whatsapp"], "GB": ["facebook", "whatsapp", "youtube"], "IE": ["facebook", "whatsapp"], "DE": ["facebook", "whatsapp", "google"], "AT": ["facebook", "whatsapp"], "NL": ["facebook", "whatsapp"], "PL": ["facebook", "youtube"], "LT": ["facebook", "instagram"], "AU": ["facebook", "youtube"], "NZ": ["facebook", "youtube"], "PH": ["facebook", "tiktok"]}, "portalNames": {"instagram": "Instagram", "blog": "Blog / 네이버", "x": "X", "reddit": "Reddit", "xiaohongshu": "小紅書", "whatsapp": "WhatsApp", "facebook": "Facebook", "youtube": "YouTube Shorts", "line": "LINE", "kakao": "KakaoTalk", "wechat": "微信", "tiktok": "TikTok", "google": "Google Business"}, "langCodes": ["ko", "en", "ja", "zhHant", "zhHans", "es", "de", "nl", "pl", "ms"], "labelProduct": "Historia del producto (uso cotidiano)", "labelBusiness": "Historia de negocio (empresa·sistema)", "bizTitle": "Acumula recomendaciones y conviértete en Director", "bizLine": "La estructura de compensación de Melaleuca continúa cada mes mientras los clientes que he recomendado y los que mi organización recomienda sigan comprando. El Director es la primera etapa de liderazgo en esa estructura.", "bizPrefix": "Filosofía de la empresa", "businessBlocks": ["Seis pilares de bienestar total, iniciados en 1985 en Idaho.", "Precios para miembros de 30–50% · 30–50% de descuento sobre precios regulares en EE. UU., 20–40% en Australia — varía según el mercado.", "Según datos de EE. UU., la primera meta es obtener 8 recomendaciones personales. Luego se avanza a Director 2 y 3.", "Melaleuca ofrece a cualquier Marketing Executive la oportunidad de construir un negocio internacional. Si se aprueba como Empresario Independiente Internacional (IMEA), podrá operar también en mercados fuera de su país de origen, y será necesario firmar contratos y obtener acuerdos separados con cada sucursal nacional.", "Todos los clientes comienzan por la recomendación de otro cliente. No es publicidad, sino la gente quien abre el camino."], "slotLines": {"09": "9 a.m. · Producto que abre el día", "12": "12 p.m. · Un momento entre las tareas del hogar", "15": "3 p.m. · Reinicio de la tarde", "18": "6 p.m. · El aroma del hogar al volver", "21": "9 p.m. · Rutina antes de dormir"}, "cta": "Verifica el país y el idioma en los comentarios o en el enlace del perfil.", "ctaShort": "Melaleuca Corazón", "blogTitlePrefix": "Comenzamos con productos que se usan en la vida cotidiana", "copyLabel": "Copiar texto de invitación", "tags": {"wellness": "bienestar"}, "inviteBodies": {"ko": "안녕하세요, 멜라루카 이그제큐티브 디렉터 권기일입니다.\n\n제가 오래 써 온 멜라루카 제품과 회원 제도를 정리한 사랑방을 열었습니다. 20개국 공식 사이트와 국가별 가입 절차, 85초 소개 영상이 한곳에 있습니다.\n\n궁금하시면 아래 링크에서 편하신 언어로 보시고, 원하시는 국가를 남겨 주세요. 제가 그 나라 절차로 안내드리겠습니다.\n\n{link}", "en": "Hello, this is Kiil Kwon, a Melaleuca Executive Director.\n\nI have opened Sarangbang, a small house that gathers the Melaleuca products I have used for years and the membership system behind them — official sites for 20 markets, enrollment steps by country, and an 85-second introduction.\n\nIf you are curious, open the link below in the language you prefer and leave the country you would like to start in. I will walk you through that market's steps.\n\n{link}", "ja": "こんにちは、Melaleuca Executive Directorのクォン・ギイルです。\n\n私が長年愛用してきたMelaleucaの製品と会員制度をまとめたSarangbangを開設しました。20カ国の公式サイトと国別の加入手続き、85秒の紹介動画が一緒にあります。\n\nご興味がおありでしたら、下記のリンクからお好きな言語でご覧いただき、ご希望の国をお知らせください。その国の手続きでご案内いたします。\n\n{link}", "zhHant": "您好，我是 Melaleuca Executive Director 權基一。\n\n我開啟了整理我長期使用的 Melaleuca 產品與會員制度的 Sarangbang。這裡集結了 20 個國家的官方網站、各國加入流程以及 85 秒介紹影片。\n\n若您有興趣，請從下方連結以您習慣的語言查看，並告知我您想了解的國家。我將為您引導該國的加入流程。\n\n{link}", "zhHans": "您好，我是 Melaleuca Executive Director 权기일。\n\n我开设了一个整理了我长期使用的 Melaleuca 产品和会员制度的Sarangbang。这里汇集了20个国家的官方网站、各国的注册流程以及85秒的介绍视频。\n\n如果您感兴趣，请在下面的链接中选择您方便的语言查看，并留下您想要的国家。我将按照该国的流程为您指引。\n\n{link}", "es": "Hola, soy Kwon Ki-il, Executive Director de Melaleuca.\n\nHe abierto una Sarangbang donde he recopilado los productos de Melaleuca que he usado durante mucho tiempo y el sistema de membresía. Encontrarás los sitios oficiales de 20 países, los procedimientos de registro por país y un video de presentación de 85 segundos, todo en un solo lugar.\n\nSi tienes curiosidad, visita el enlace a continuación en el idioma que prefieras y déjanos el país que deseas. Te guiaré a través del proceso de ese país.\n\n{link}", "de": "Sehr geehrte Damen und Herren, mein Name ist Kwon Ki-il, Executive Director bei Melaleuca.\n\nIch habe einen Sarangbang eingerichtet, in dem ich die von mir seit langem genutzten Melaleuca‑Produkte und das Mitgliedschaftsprogramm zusammengefasst habe. Dort finden Sie die offiziellen Websites von 20 Ländern, die jeweiligen Anmeldeverfahren sowie ein 85‑Sekunden‑Vorstellungsvideo an einem Ort.\n\nFalls Sie Interesse haben, klicken Sie bitte auf den untenstehenden Link, wählen Sie Ihre bevorzugte Sprache und geben Sie das gewünschte Land an. Ich werde Sie dann durch das jeweilige Anmeldeverfahren führen.\n\n{link}", "nl": "Hallo, ik ben Kwon Ki-il, Executive Director bij Melaleuca.\n\nIk heb een Sarangbang opgezet waarin ik de Melaleuca-producten en het lidmaatschapsprogramma die ik al lange tijd gebruik, overzichtelijk heb samengevat. De officiële sites van 20 landen, de aanmeldprocedures per land en een introductievideo van 85 seconden staan allemaal op één plek.\n\nAls u nieuwsgierig bent, bekijk dan de onderstaande link in de taal die u prettig vindt en laat de gewenste land achter. Ik zal u vervolgens door de procedure van dat land leiden.\n\n{link}", "pl": "Cześć, nazywam się Kiil Kwon, jestem Dyrektorem Wykonawczym Melaleuca.\n\nOtworzyłem Sarangbang, mały dom, który gromadzi produkty Melaleuca, których używam od lat oraz system członkostwa, który je wspiera — oficjalne strony dla 20 rynków, kroki rejestracji według kraju oraz 85-sekundowe wprowadzenie.\n\nJeśli jesteś ciekawy, otwórz poniższy link w preferowanym przez siebie języku i podaj kraj, w którym chciałbyś zacząć. Poprowadzę cię przez kroki tego rynku.\n\n{link}", "ms": "Halo, ini Kiil Kwon, Pengarah Eksekutif Melaleuca.\n\nSaya telah membuka Sarangbang, sebuah rumah kecil yang mengumpulkan produk Melaleuca yang telah saya gunakan selama bertahun-tahun dan sistem keahlian di sebaliknya — laman rasmi untuk 20 pasaran, langkah pendaftaran mengikut negara, dan pengenalan selama 85 saat.\n\nJika anda ingin tahu, buka pautan di bawah dalam bahasa yang anda pilih dan tinggalkan negara yang anda ingin mulakan. Saya akan membimbing anda melalui langkah-langkah pasaran itu.\n\n{link}"}, "kb": [{"id": "kb_price", "q": "Ejemplos de precio para miembros de Corea / precio regular", "a": "Ejemplos de precio para miembros de Corea / precio regular · Sol-U-Mel 21,900 / 31,300 KRW · Tub & Tile 12X 10,600 / 15,200 KRW · Tough & Tender 12X 8,900 / 12,800 KRW · MelaPower 9X 39,900 / 81,600 KRW\nLos precios varían según el mercado y la fecha; estos ejemplos son de Corea.", "kw": ["가격", "얼마", "price", "cost", "値段", "価格", "价格", "precio", "preis", "prix"]}, {"id": "kb_dir", "q": "Compensación en Corea — Escalera de Director (edición diciembre 2026)", "a": "En Corea, el Director requiere ocho referencias personales y paga KRW 410,000; el Director 2 son diez referencias con KRW 1,072,500 acumulados; el Director 3 son once con KRW 2,561,250 acumulados.\nEste es el monto base oficial de Melaleuca Corea. Los ascensos y bonificaciones se otorgan al cumplir los requisitos y varían según el país y el momento.", "kw": ["디렉터", "승급", "director", "보상", "commission", "報酬", "奖励"]}, {"id": "kb_income", "q": "Divulgación del promedio de comisiones de patrocinio 2025", "a": "La divulgación de 2025 muestra KRW 6,226,670,157 pagados en total, promediando KRW 1,534,418 por persona. Los ingresos dependen del esfuerzo individual y no están garantizados.", "kw": ["수입", "수당", "income", "공시", "平均", "average"]}, {"id": "kb_dec", "q": "Diciembre: tres formas de comenzar", "a": "Diciembre trae la promoción Juntos (35 puntos en diciembre y enero por tres productos de bienestar), regalos por puntos en 55/75/95 puntos, once ofertas especiales y tres incentivos comerciales.\nLos avisos de Melaleuca Corea rigen los términos y fechas. Algunas promociones excluyen inscripciones por teléfono o carga de documentos.", "kw": ["12월", "행사", "프로모션", "december", "promotion", "キャンペーン", "活动"]}, {"id": "kb_prod", "q": "Comenzamos con productos que se usan en la vida cotidiana", "a": "El cuidado del hogar es EcoSense (MelaPower 9X, Sol-U-Mel, Tub & Tile), la piel es Renew y Sei Bella, la nutrición es el Peak Performance Pack y FiberWise, los aceites son de la línea Pure.", "kw": ["제품", "product", "제품군", "라인", "line", "产品", "製品"]}], "wizardMember": "A diferencia de los modelos de MLM impulsados por inventario, la Membresía Preferida de Melaleuca está diseñada para compradores cotidianos: 30–50% de descuento, catálogo mensual y ofertas/descuentos de MelaLife, Dólares de Compras por Lealtad y protección de Pedido de Respaldo sin venta obligatoria.", "wizardPartner": "La estructura de compensación de Melaleuca continúa cada mes mientras los clientes que he recomendado y los que mi organización recomienda sigan comprando. El Director es la primera etapa de liderazgo en esa estructura.", "shortcuts": {"US": {"catalog": "https://www.melaleuca.com/productstore", "specials": "https://www.melaleuca.com/productstore/extra-savings/monthly-specials", "plan": "https://www.melaleuca.com/help-center/incomestatistics", "join": "https://www.melaleuca.com/account/create-account"}, "CA": {"catalog": "https://ca.melaleuca.com/productstore", "specials": "https://ca.melaleuca.com/productstore/extra-savings/monthly-specials", "plan": "https://ca.melaleuca.com/help-center/incomestatistics", "join": "https://ca.melaleuca.com/account/create-account"}, "MX": {"catalog": "https://mx.melaleuca.com/productstore", "specials": "https://mx.melaleuca.com/productstore", "plan": "https://mx.melaleuca.com/help-center/incomestatistics", "join": "https://mx.melaleuca.com/account/create-account"}, "KR": {"catalog": "https://kr.melaleuca.com/productstore", "specials": "https://kr.melaleuca.com/productstore/ppup-promotion", "plan": "https://kr.melaleuca.com/help-center/incomestatistics", "join": "https://kr.melaleuca.com/account/create-account"}, "JP": {"catalog": "https://jp.melaleuca.com/productstore", "specials": "https://jp.melaleuca.com/productstore/extra-savings", "plan": "https://jp.melaleuca.com/help-center/incomestatistics", "join": "https://jp.melaleuca.com/account/create-account"}, "CN": {"catalog": "https://www.melaleuca.com.cn/productstore", "specials": "https://www.melaleuca.com.cn/productstore", "plan": "https://www.melaleuca.com.cn/our-story/become-a-member", "join": "https://www.melaleuca.com.cn/account/create-account"}, "TW": {"catalog": "https://tw.melaleuca.com/home/productstore", "specials": "https://tw.melaleuca.com/home/productstore/extra-savings/monthly-specials", "plan": "https://tw.melaleuca.com/home/help-center/incomestatistics", "join": "https://tw.melaleuca.com/home/account/create-account"}, "HK": {"catalog": "https://hk.melaleuca.com/home/productstore", "specials": "https://hk.melaleuca.com/home/productstore/extra-savings/monthly-specials", "plan": "https://hk.melaleuca.com/home/help-center/incomestatistics", "join": "https://hk.melaleuca.com/home/account/create-account"}, "SG": {"catalog": "https://sg.melaleuca.com/productstore", "specials": "https://sg.melaleuca.com/productstore/extra-savings", "plan": "https://sg.melaleuca.com/help-center/incomestatistics", "join": "https://sg.melaleuca.com/account/create-account"}, "MY": {"catalog": "https://malaysia.melaleuca.com/productstore", "specials": "https://malaysia.melaleuca.com/productstore/extra-savings", "plan": "https://malaysia.melaleuca.com/help-center/incomestatistics", "join": "https://malaysia.melaleuca.com/account/create-account"}, "PH": {"catalog": "https://ph.melaleuca.com/productstore", "specials": "https://ph.melaleuca.com/productstore/extra-savings", "plan": "https://ph.melaleuca.com/help-center/incomestatistics", "join": "https://ph.melaleuca.com/account/create-account"}, "AU": {"catalog": "https://australia.melaleuca.com/productstore", "specials": "https://australia.melaleuca.com/productstore/extra-savings", "plan": "https://australia.melaleuca.com/help-center/incomestatistics", "join": "https://australia.melaleuca.com/account/create-account"}, "NZ": {"catalog": "https://newzealand.melaleuca.com/productstore", "specials": "https://newzealand.melaleuca.com/productstore/extra-savings", "plan": "https://newzealand.melaleuca.com/help-center/incomestatistics", "join": "https://newzealand.melaleuca.com/account/create-account"}, "GB": {"catalog": "https://uk.melaleuca.com/productstore", "specials": "https://uk.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://uk.melaleuca.com/account/create-account"}, "IE": {"catalog": "https://ie.melaleuca.com/productstore", "specials": "https://ie.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://ie.melaleuca.com/account/create-account"}, "DE": {"catalog": "https://de.melaleuca.com/productstore", "specials": "https://de.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://de.melaleuca.com/account/create-account"}, "AT": {"catalog": "https://de.melaleuca.com/productstore", "specials": "https://de.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://de.melaleuca.com/account/create-account"}, "NL": {"catalog": "https://nl.melaleuca.com/productstore", "specials": "https://nl.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://nl.melaleuca.com/account/create-account"}, "PL": {"catalog": "https://pl.melaleuca.com/productstore", "specials": "https://pl.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://pl.melaleuca.com/account/create-account"}, "LT": {"catalog": "https://lt.melaleuca.com/productstore", "specials": "https://lt.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://lt.melaleuca.com/account/create-account"}}, "defaultIso": "MX", "films": [{"id": "part1-company", "title": "part1-company", "src": "../../assets/global/films/part1-company.mp4", "subs": "../../assets/global/films/subs/part1-company/"}, {"id": "part2-products", "title": "part2-products", "src": "../../assets/global/films/part2-products.mp4", "subs": "../../assets/global/films/subs/part2-products/"}, {"id": "part3-membership", "title": "part3-membership", "src": "../../assets/global/films/part3-membership.mp4", "subs": "../../assets/global/films/subs/part3-membership/"}, {"id": "part4-director", "title": "part4-director", "src": "../../assets/global/films/part4-director.mp4", "subs": "../../assets/global/films/subs/part4-director/"}, {"id": "part5-start", "title": "part5-start", "src": "../../assets/global/films/part5-start.mp4", "subs": "../../assets/global/films/subs/part5-start/"}], "tracks": [{"code": "ko", "hl": "ko", "label": "한국어"}, {"code": "en", "hl": "en", "label": "English"}, {"code": "ja", "hl": "ja", "label": "日本語"}, {"code": "zhHant", "hl": "zh-Hant", "label": "繁體中文"}, {"code": "zhHans", "hl": "zh-Hans", "label": "简体中文"}, {"code": "es", "hl": "es", "label": "Español"}, {"code": "de", "hl": "de", "label": "Deutsch"}, {"code": "nl", "hl": "nl", "label": "Nederlands"}, {"code": "pl", "hl": "pl", "label": "Polski"}, {"code": "ms", "hl": "ms", "label": "Bahasa Melayu"}]},
+  ui: {"cuts.eyebrow": "Cuatro accesos rápidos para tu país", "cuts.lead": "Elige un país y abre el catálogo de ese mercado, las ofertas de este mes, el plan de compensación y el registro de membresía.", "cuts.catalog": "Catálogo", "cuts.specials": "Este mes", "cuts.plan": "Plan de compensación", "cuts.join": "Registrarse", "cuts.country": "País", "cuts.note": "Cada enlace abre el sitio oficial de Melaleuca de ese país. Los avisos locales rigen las ofertas, precios y condiciones.", "cuts.open": "Abrir", "cuts.noteKr": "Toca una tarjeta y el documento se abre aquí mismo; pellizca o usa los botones + / − para ampliar. El enlace al sitio oficial está en la esquina de la tarjeta.", "cuts.alt": "Sitio oficial", "films.eyebrow": "RESUMEN EN CINCO PARTES", "films.title": "Melaleuca en cinco cortos", "films.lead": "Cinco videos con narración en inglés, en total diecinueve minutos. Los subtítulos en el idioma de la página se activan automáticamente y puedes cambiar el idioma.", "films.p1": "1 · La empresa", "films.p2": "2 · Productos cotidianos", "films.p3": "3 · Membresía", "films.p4": "4 · Director y plan", "films.p5": "5 · Comenzando", "films.subLabel": "Idioma de subtítulos", "films.off": "Subtítulos desactivados", "films.note": "La narración está en inglés · los ingresos no están garantizados · esta es una guía independiente para distribuidores, no un sitio oficial.", "films.part": "Parte", "films.nojs": "Activa JavaScript para reproducir los videos.", "seven.eyebrow": "SIETE PASOS", "seven.title": "Los siete pasos", "seven.lead": "Siete actividades que funcionan en la práctica. Seguidas en orden, brindan a un nuevo socio el mismo camino que a uno experimentado.", "seven.s1t": "Haz una lista de las personas que conoces", "seven.s1s": "Familia, amigos, vecinos, compañeros de trabajo. Sin juzgar por ahora.", "seven.s2t": "Establece citas", "seven.s2s": "Quince minutos juntos, en un momento que les convenga.", "seven.s3t": "Presenta la visión general", "seven.s3s": "Utiliza las cinco películas o el material oficial para explicar la empresa y el plan.", "seven.s4t": "Haz un seguimiento dentro de 48 horas", "seven.s4s": "Responde las preguntas y acuerda el siguiente paso juntos.", "seven.s5t": "Establece una meta y celebra", "seven.s5s": "Escribe una meta de treinta días y márcala juntos cuando se alcance.", "seven.s6t": "Asiste a la capacitación oficial", "seven.s6s": "La capacitación oficial del mercado, con nuestro equipo de incorporación a su lado.", "seven.s7t": "Usa los productos a diario", "seven.s7s": "Solo alguien que los usa puede explicarlos con calma.", "lead.eyebrow": "LÍDERES DEL PAÍS", "lead.title": "Buscamos un líder en cada país", "lead.lead": "Hay un asiento por país: la persona que explica en el idioma de ese país y ayuda a sus miembros.", "lead.free": "Este asiento aún está disponible", "lead.taken": "Un líder ya está activo aquí", "lead.apply": "Solicitar ser líder", "lead.ask": "Preguntar sobre este puesto", "lead.get": "Lo que recibe un líder", "lead.g1": "Material en diez idiomas y cinco películas de resumen", "lead.g2": "La guía hablante y herramientas de consulta", "lead.g3": "El entrenamiento y orientación en siete pasos", "lead.g4": "Un enlace de invitación que lleva tu propio número de miembro", "lead.g5": "Un código de acceso personal para el equipo y tu propia sala", "lead.count": "de los mercados", "lead.note": "Los líderes construyen en su propio país; no patrocinamos directamente a través de fronteras, y no se publican detalles personales de los líderes. No se garantiza ingresos.", "team.eyebrow": "ACCESO AL EQUIPO", "team.title": "Tu código de acceso al equipo", "team.lead": "Cada socio recibe un código personal. Una vez dentro, tu nombre y número de miembro se integran directamente en el enlace de invitación y el referente de consulta de esta sala.", "team.code": "Código de acceso", "team.login": "Entrar", "team.logout": "Cerrar sesión", "team.name": "Nombre", "team.mid": "Número de miembro de Melaleuca", "team.save": "Guardar", "team.saved": "Guardado. Tu enlace de invitación ahora lo utiliza.", "team.plan": "Plan", "team.bad": "Verifica el código.", "team.err": "No se puede conectar en este momento. Por favor, intenta de nuevo más tarde.", "team.myLink": "Mi enlace de invitación", "team.copy": "Copiar", "team.admin": "Administrador", "team.adminTitle": "Administrador · códigos de socio", "team.key": "Clave de administrador", "team.load": "Cargar la lista", "team.add": "Agregar un socio", "team.suspend": "Suspender", "team.resume": "Rehabilitar", "team.planSet": "Plan", "team.seat": "Asiento de líder", "team.seatSet": "Hacer líder aquí", "team.seatClear": "Eliminar líder", "team.ok": "Listo.", "team.codeCopy": "Copiar código", "team.needCode": "Ingresa tu código primero.", "price.eyebrow": "CÓMO FUNCIONA", "price.title": "Gratis para cada miembro del equipo ahora", "price.lead": "Cada miembro del equipo está en el plan gratuito hoy. Los planes de pago se abrirán más adelante con aviso; no se cobrará nada hasta entonces.", "price.free": "Equipo gratis", "price.freeS": "Todos los miembros hoy, todas las funciones", "price.m": "15,000 KRW al mes", "price.mS": "Aproximadamente $11 · cuando comienzan los planes de pago", "price.a": "99,000 KRW al año", "price.aS": "Aproximadamente $72 · cuando comienzan los planes de pago", "price.now": "En uso ahora", "price.soon": "Preparado, no cobrado", "price.fx": "Las cifras en dólares varían con el tipo de cambio.", "ovr.eyebrow": "PELÍCULAS DE VISIÓN GENERAL", "ovr.title": "La visión general en cinco películas", "ovr.lead": "Cinco películas con narración en inglés, diecinueve minutos en total; los subtítulos en el idioma de tu página se activan automáticamente.", "cn.guideTitle": "China · 美乐家爱心之家", "cn.guideLead": "En China, este sitio solo cubre la experiencia del producto y la guía de membresía de 美悦会员; el contenido de reclutamiento y construcción de línea se omite bajo las reglas locales.", "cn.p1t": "美悦会员", "cn.p1s": "Desde 18 puntos al mes, 20% por debajo del precio de venta al público (en vigor desde el 1 de abril de 2026)", "cn.p2t": "Experiencia del producto", "cn.p2s": "Prueba los productos y pide consejo en un 健康生活馆.", "cn.p3t": "Contacto oficial", "cn.p3s": "021-2607-4000 · www.melaleuca.com.cn", "cn.note": "La estructura empresarial y la compensación en China se omiten aquí porque necesitan confirmación de las reglas oficiales de 美乐家(中国).", "cuts.title": "Elige tu país y entra directamente", "films.dur": "duración", "subcar.prev": "Idioma anterior", "subcar.next": "Idioma siguiente"},
+  lib: {"view": "Abrir", "download": "Descargar", "close": "Cerrar", "fit": "Ajustar", "fullscreen": "Full screen", "loading": "Abriendo…", "error": "No se pudo abrir el archivo", "retry": "Reintentar", "page": "Página", "prev": "Previous page", "next": "Next page", "zoomIn": "Zoom in", "zoomOut": "Zoom out", "docs": "documents", "events": "events", "video": "Video", "image": "Image", "december": "Ver ventajas de diciembre", "source": "Fuente", "original": "Original"},
   fn: "https://melaleuca-sarangbang.netlify.app/.netlify/functions",
   i18n: {
     copied: "Copiado", sending: "Enviando…", okTitle: "¡Solicitud recibida!", okBody: "Le enviaremos, dentro de 24 horas, los pasos de afiliación para su país al contacto que nos dejó.", err: "No se pudo enviar. Por favor, inténtelo de nuevo más tarde o avísenos por correo electrónico.",
@@ -2315,21 +2342,48 @@ window.SB = {
   }
 
   /* ---------------- country shortcuts ---------------- */
+  /* 한국은 카드를 누르면 이 사이트 안 PDF 뷰어로 바로 열리고(library.js),
+     다른 나라는 현지 자료가 없으니 그 나라 공식 사이트로 보낸다. */
   var sc = D.shortcuts || {}, cutSel = $("#cutCountry"), cutGrid = $(".cutgrid");
+  var LOCAL_CUT = { KR: 1 };
   function paintCuts(iso) {
     if (!cutGrid) return;
-    var row = sc[iso] || {};
+    var row = sc[iso] || {}, local = !!LOCAL_CUT[iso];
+    var openLbl = U("cuts.open") || U("lib.ui.view") || U("cuts.alt");
     $$(".cut", cutGrid).forEach(function (a) {
       var k = a.getAttribute("data-cut"), u = row[k] || "";
       var em = a.querySelector("[data-cuturl]");
-      if (u) {
-        a.href = u; a.removeAttribute("aria-disabled");
-        if (em) { try { em.textContent = u.replace(/^https?:\/\//, "").replace(/\/$/, ""); } catch (e) {} }
+      var kr = a.getAttribute("data-pdf-kr"), kt = a.getAttribute("data-title-kr"),
+          kp = a.getAttribute("data-pages-kr");
+      var off = a.parentNode.querySelector(".cutoff");
+      if (local && kr) {
+        a.href = kr;
+        a.setAttribute("data-pdf", kr);
+        if (kt) a.setAttribute("data-title", kt);
+        a.removeAttribute("target"); a.removeAttribute("rel"); a.removeAttribute("aria-disabled");
+        a.classList.add("cutlocal");
+        if (em) em.textContent = (kp ? kp + "p · " : "") + openLbl;
+        if (off) {
+          off.href = u || "https://kr.melaleuca.com/";
+          off.hidden = !u;
+        }
       } else {
-        a.href = "https://www.melaleuca.com/"; a.setAttribute("aria-disabled", "true");
-        if (em) em.textContent = U("cuts.alt");
+        a.classList.remove("cutlocal");
+        a.removeAttribute("data-pdf"); a.removeAttribute("data-title");
+        if (u) {
+          a.href = u; a.setAttribute("target", "_blank"); a.setAttribute("rel", "noopener");
+          a.removeAttribute("aria-disabled");
+          if (em) { try { em.textContent = u.replace(/^https?:\/\//, "").replace(/\/$/, ""); } catch (e) {} }
+        } else {
+          a.href = "https://www.melaleuca.com/"; a.setAttribute("aria-disabled", "true");
+          if (em) em.textContent = U("cuts.alt");
+        }
+        if (off) off.hidden = true;
       }
     });
+    var nk = $("[data-note-kr]"), ne = $("[data-note-ext]");
+    if (nk) nk.hidden = !local;
+    if (ne) ne.hidden = local;
   }
   if (cutSel && cutGrid) {
     paintCuts(cutSel.value || cutGrid.getAttribute("data-default"));
@@ -2747,6 +2801,564 @@ window.SB = {
   wireFullscreenButtons();
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { scan(); wireFullscreenButtons(); });
   window.addEventListener("load", function () { scan(); wireFullscreenButtons(); });
+})();
+
+/* 2026-12-09 — 자료실(Library): category boxes + instant PDF viewer.
+   PDF.js is served from this site (/assets/pdfjs) — no CDN at runtime.
+   The viewer paints page 1 as soon as the file arrives and renders other pages on demand,
+   so the 34-page price list opens as fast as a one-page form. */
+(function () {
+  "use strict";
+  var SB = window.SB || {}, L = SB.lib || {}, base = SB.base || "";
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function label(k, d) { return L[k] || d; }
+
+  /* ------------------------------------------------ category boxes */
+  var sect = $("#library");
+  if (sect) {
+    var catBox = $("#libCats", sect), panels = $$(".libpanel", sect);
+    if (catBox) {
+      var buttons = $$(".libcat", catBox);
+      buttons.forEach(function (b) {
+        b.addEventListener("click", function () {
+          var cid = b.getAttribute("data-cat"), active = null;
+          buttons.forEach(function (x) {
+            var on = x === b;
+            x.classList.toggle("on", on);
+            x.setAttribute("aria-selected", on ? "true" : "false");
+          });
+          panels.forEach(function (p) {
+            var on = p.getAttribute("data-cat") === cid;
+            p.classList.toggle("on", on);
+            if (on) active = p;
+          });
+          if (active) {
+            var r = active.getBoundingClientRect();
+            if (r.top < 0 || r.top > window.innerHeight - 120) {
+              var top = active.getBoundingClientRect().top + window.pageYOffset - 78;
+              window.scrollTo({ top: top, behavior: "smooth" });
+            }
+          }
+        });
+        b.addEventListener("keydown", function (e) {
+          var i = buttons.indexOf(b), n = buttons.length, j = null;
+          if (e.key === "ArrowRight" || e.key === "ArrowDown") j = (i + 1) % n;
+          if (e.key === "ArrowLeft" || e.key === "ArrowUp") j = (i - 1 + n) % n;
+          if (e.key === "Home") j = 0;
+          if (e.key === "End") j = n - 1;
+          if (j !== null) { e.preventDefault(); buttons[j].focus(); buttons[j].click(); }
+        });
+      });
+    }
+    /* film cards: switch the five-film player to that part, then let the anchor scroll */
+    $$("a[data-part]", sect).forEach(function (a) {
+      a.addEventListener("click", function () {
+        var tab = $('.filmtabs button[data-part="' + a.getAttribute("data-part") + '"]');
+        if (tab) tab.click();
+      });
+    });
+  }
+
+  /* ------------------------------------------------ PDF viewer */
+  var v = null;
+  var st = { task: null, pdf: null, page: 1, pages: 0, zoom: 1, fit: 1, url: "", title: "",
+             token: 0, scrollY: 0, active: false, pinch: null, renderTimer: 0, real: false,
+             thumb: "", wh: "", pages0: 0 };
+  var libLoading = null;
+
+  /* 카드 표지(썸네일)는 이미 화면에 떠 있는 이미지라 즉시 그릴 수 있다.
+     PDF.js가 1페이지를 다 그리기 전까지 이 그림을 먼저 보여 줘서 기다림이 없게 한다. */
+  var thumbCache = {};
+
+  function paintThumb(url, wh) {
+    if (!url) return false;
+    var box = viewBox();
+    var tk = st.token;
+    var canvas = $(".pdfv-stage canvas", v), ctx = canvas.getContext("2d");
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var pw = 0, ph = 0;
+    if (wh && /^\d+x\d+$/.test(wh)) { var q = wh.split("x"); pw = +q[0]; ph = +q[1]; }
+    function put(img) {
+      if (st.real) return;
+      var iw = img.naturalWidth, ih = img.naturalHeight;
+      if (!iw || !ih) return;
+      if (!pw || !ph) { pw = iw; ph = ih; }
+      var sc = Math.min(box.w / pw, box.h / ph) || 1;
+      var cw = Math.round(pw * sc), chh = Math.round(ph * sc);
+      canvas.width = Math.max(1, Math.round(cw * dpr));
+      canvas.height = Math.max(1, Math.round(chh * dpr));
+      canvas.style.width = cw + "px";
+      canvas.style.height = chh + "px";
+      var s = Math.max(canvas.width / iw, canvas.height / ih);
+      var sw = canvas.width / s, sh = canvas.height / s;
+      ctx.drawImage(img, (iw - sw) / 2, (ih - sh) / 2, sw, sh, 0, 0, canvas.width, canvas.height);
+      canvas.dataset.thumb = "1";
+      spinner(false);
+    }
+    var hit = thumbCache[url];
+    if (hit && hit.complete && hit.naturalWidth) { put(hit); return true; }
+    var img = hit || new Image();
+    thumbCache[url] = img;
+    img.onload = function () { if (st.active && st.token === tk && !st.real) put(img); };
+    if (!hit) img.src = url;
+    return false;
+  }
+
+  function ensurePdf() {
+    if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
+    if (libLoading) return libLoading;
+    libLoading = new Promise(function (resolve, reject) {
+      var s = document.createElement("script");
+      s.src = base + "assets/pdfjs/pdf.min.js";
+      s.async = true;
+      s.onload = function () {
+        try {
+          window.pdfjsLib.GlobalWorkerOptions.workerSrc = base + "assets/pdfjs/pdf.worker.min.js";
+          resolve(window.pdfjsLib);
+        } catch (e) { reject(e); }
+      };
+      s.onerror = function () { libLoading = null; reject(new Error("pdfjs")); };
+      document.head.appendChild(s);
+    });
+    return libLoading;
+  }
+
+  /* ------------------------------------------------ warm the first PDF so a click opens at once */
+  var prime = { url: "", buf: null, doc: null, page: null, busy: false };
+
+  function warm(url) {
+    if (!url || prime.busy || (prime.url === url && (prime.doc || prime.buf))) return;
+    if (prime.doc && st.pdf !== prime.doc) { try { prime.doc.destroy(); } catch (e) {} }
+    prime = { url: url, buf: null, doc: null, page: null, busy: true };
+    ensurePdf().then(function (pdfjs) {
+      return fetch(url, { credentials: "same-origin" }).then(function (r) {
+        if (!r.ok) throw new Error("http " + r.status);
+        return r.arrayBuffer();
+      }).then(function (buf) {
+        if (prime.url !== url) return null;
+        prime.buf = buf;
+        return pdfjs.getDocument({ data: new Uint8Array(buf.slice(0)), isEvalSupported: false }).promise;
+      }).then(function (doc) {
+        if (!doc || prime.url !== url) return null;
+        prime.doc = doc;
+        return doc.getPage(1);
+      }).then(function (page) {
+        if (!page || prime.url !== url) return null;
+        var vp = page.getViewport({ scale: 1 });
+        var sc = Math.min(3, 1000 / vp.width);
+        var v2 = page.getViewport({ scale: sc });
+        var c = document.createElement("canvas");
+        c.width = Math.ceil(v2.width); c.height = Math.ceil(v2.height);
+        return page.render({ canvasContext: c.getContext("2d"), viewport: v2 }).promise.then(function () {
+          if (prime.url === url) prime.page = c;
+        });
+      });
+    }).catch(function () {}).then(function () { prime.busy = false; });
+  }
+
+  function paintPrimed() {
+    if (!v || !prime.page) return false;
+    var box = viewBox();
+    var pw = prime.page.width, ph = prime.page.height;
+    if (!pw || !ph) return false;
+    var sc = Math.min(box.w / pw, box.h / ph);
+    var canvas = $(".pdfv-stage canvas", v), ctx = canvas.getContext("2d");
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.max(1, Math.round(pw * sc * dpr));
+    canvas.height = Math.max(1, Math.round(ph * sc * dpr));
+    canvas.style.width = Math.round(pw * sc) + "px";
+    canvas.style.height = Math.round(ph * sc) + "px";
+    ctx.drawImage(prime.page, 0, 0, canvas.width, canvas.height);
+    return true;
+  }
+
+  function build() {
+    var d = document.createElement("div");
+    d.id = "pdfv";
+    d.className = "pdfv";
+    d.hidden = true;
+    d.setAttribute("role", "dialog");
+    d.setAttribute("aria-modal", "true");
+    d.innerHTML =
+      '<div class="pdfv-bar">' +
+        '<div class="pdfv-title"></div>' +
+        '<div class="pdfv-tools">' +
+          '<button type="button" data-z="out" aria-label="' + esc(label("zoomOut", "Zoom out")) + '">−</button>' +
+          '<span class="pdfv-z">100%</span>' +
+          '<button type="button" data-z="in" aria-label="' + esc(label("zoomIn", "Zoom in")) + '">+</button>' +
+          '<button type="button" data-fit>' + esc(label("fit", "Fit")) + '</button>' +
+          '<button type="button" data-prev aria-label="' + esc(label("prev", "Previous page")) + '">‹</button>' +
+          '<input class="pdfv-pg" type="text" inputmode="numeric" pattern="[0-9]*" value="1" aria-label="' + esc(label("page", "Page")) + '">' +
+          '<span class="pdfv-of">/ <b>0</b></span>' +
+          '<button type="button" data-next aria-label="' + esc(label("next", "Next page")) + '">›</button>' +
+          '<a class="pdfv-dl" download aria-label="' + esc(label("download", "Download")) + '">↓</a>' +
+          '<button type="button" data-fs aria-label="' + esc(label("fullscreen", "Full screen")) + '">⛶</button>' +
+          '<button type="button" data-close aria-label="' + esc(label("close", "Close")) + '">✕</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="pdfv-view">' +
+        '<div class="pdfv-stage"><canvas></canvas></div>' +
+        '<div class="pdfv-spin"><div><i></i>' + esc(label("loading", "Opening…")) + '</div></div>' +
+        '<div class="pdfv-err" hidden><div><b>' + esc(label("error", "Could not open this file")) + '</b>' +
+          '<p class="pdfv-msg"></p><div class="pdfv-acts">' +
+          '<button type="button" data-retry>' + esc(label("retry", "Try again")) + '</button>' +
+          '<a class="pdfv-dl2" download>' + esc(label("download", "Download")) + '</a>' +
+          '</div></div></div>' +
+      '</div>';
+
+    var view = $(".pdfv-view", d);
+    d.addEventListener("click", function (e) {
+      var b = e.target.closest ? e.target.closest("[data-z],[data-fit],[data-prev],[data-next],[data-close],[data-fs],[data-retry]") : null;
+      if (!b || !d.contains(b)) return;
+      if (b.hasAttribute("data-close")) { closeViewer(); return; }
+      if (b.hasAttribute("data-retry")) { openPdf(st.url, st.title, st.thumb, st.wh, st.pages0); return; }
+      if (b.hasAttribute("data-fs")) { toggleFs(); return; }
+      if (b.hasAttribute("data-fit")) { setZoom(1); return; }
+      if (b.hasAttribute("data-prev")) { goPage(st.page - 1); return; }
+      if (b.hasAttribute("data-next")) { goPage(st.page + 1); return; }
+      var z = b.getAttribute("data-z");
+      if (z) setZoom(z === "in" ? st.zoom * 1.25 : st.zoom / 1.25);
+    });
+
+    var input = $(".pdfv-pg", d);
+    function commitPage() {
+      var n = parseInt(input.value, 10);
+      if (isNaN(n)) { input.value = st.page; return; }
+      goPage(n);
+    }
+    input.addEventListener("change", commitPage);
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") { e.preventDefault(); commitPage(); input.blur(); }
+      if (e.key === "Escape") { input.value = st.page; input.blur(); }
+    });
+
+    /* touch: one finger scrolls natively (touch-action), two fingers pinch-zoom */
+    function dist(t) {
+      var dx = t[0].clientX - t[1].clientX, dy = t[0].clientY - t[1].clientY;
+      return Math.sqrt(dx * dx + dy * dy);
+    }
+    view.addEventListener("touchstart", function (e) {
+      if (e.touches.length === 2) st.pinch = { d: dist(e.touches), z: st.zoom };
+    }, { passive: true });
+    view.addEventListener("touchmove", function (e) {
+      if (!st.pinch || e.touches.length !== 2) return;
+      var dd = dist(e.touches);
+      if (st.pinch.d > 8) {
+        var z = st.pinch.z * (dd / st.pinch.d);
+        var nz = Math.min(3, Math.max(0.6, z));
+        if (Math.abs(nz - st.zoom) > 0.03) { st.zoom = nz; scheduleRender(); }
+      }
+      if (e.cancelable) e.preventDefault();
+    }, { passive: false });
+    function endPinch(e) {
+      if (e.touches.length < 2) {
+        st.pinch = null;
+        if (st.renderTimer) { clearTimeout(st.renderTimer); st.renderTimer = 0; rerender(); }
+      }
+    }
+    view.addEventListener("touchend", endPinch, { passive: true });
+    view.addEventListener("touchcancel", endPinch, { passive: true });
+    /* double tap: fit <-> 200% */
+    var lastTap = 0, lastPtr = "";
+    view.addEventListener("touchend", function (e) {
+      if (e.touches.length || e.changedTouches.length !== 1) return;
+      var now = Date.now();
+      if (now - lastTap < 320) { setZoom(st.zoom > 1.2 ? 1 : 2); lastTap = 0; }
+      else lastTap = now;
+    }, { passive: true });
+    /* desktop: double click = fit <-> 200%, drag = pan when zoomed in */
+    view.addEventListener("pointerdown", function (e) { lastPtr = e.pointerType || "mouse"; }, { passive: true });
+    view.addEventListener("dblclick", function (e) {
+      if (!st.pdf || lastPtr !== "mouse") return;
+      e.preventDefault();
+      setZoom(st.zoom > 1.2 ? 1 : 2);
+    });
+    var pan = null;
+    view.addEventListener("pointerdown", function (e) {
+      if (e.pointerType !== "mouse" || e.button !== 0 || st.zoom <= 1.01) return;
+      pan = { x: e.clientX, y: e.clientY, l: view.scrollLeft, t: view.scrollTop };
+      view.classList.add("pdfv-drag");
+    });
+    window.addEventListener("pointermove", function (e) {
+      if (!pan) return;
+      view.scrollLeft = pan.l - (e.clientX - pan.x);
+      view.scrollTop = pan.t - (e.clientY - pan.y);
+    });
+    window.addEventListener("pointerup", function () {
+      if (!pan) return;
+      pan = null;
+      view.classList.remove("pdfv-drag");
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (!st.active) return;
+      if (e.key === "Escape") { closeViewer(); return; }
+      if (e.target && /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+      if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); goPage(st.page + 1); }
+      if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); goPage(st.page - 1); }
+      if (e.key === "+" || e.key === "=") { e.preventDefault(); setZoom(st.zoom * 1.25); }
+      if (e.key === "-") { e.preventDefault(); setZoom(st.zoom / 1.25); }
+    });
+    document.body.appendChild(d);
+    return d;
+  }
+
+  function ensureViewer() { if (!v) v = build(); return v; }
+  function spinner(on) { var s = v && $(".pdfv-spin", v); if (s) s.hidden = !on; }
+  function showErr(on, msg) {
+    var x = v && $(".pdfv-err", v);
+    if (!x) return;
+    x.hidden = !on;
+    if (on && msg) $(".pdfv-msg", x).textContent = String(msg).slice(0, 160);
+  }
+  function fileName(url) {
+    try {
+      var n = decodeURIComponent(url.split("?")[0].split("/").pop() || "document.pdf");
+      return /\.pdf$/i.test(n) ? n : n + ".pdf";
+    } catch (e) { return "document.pdf"; }
+  }
+
+  function openPdf(url, title, thumb, wh, pages0) {
+    ensureViewer();
+    st.scrollY = window.pageYOffset || document.documentElement.scrollTop || 0;
+    st.active = true;
+    st.url = url;
+    st.title = title || fileName(url);
+    v.hidden = false;
+    document.body.classList.add("pdfv-open");
+    document.body.style.position = "fixed";
+    document.body.style.top = (-st.scrollY) + "px";
+    document.body.style.width = "100%";
+    $(".pdfv-title", v).textContent = st.title;
+    var dl = $(".pdfv-dl", v), dl2 = $(".pdfv-dl2", v);
+    dl.href = url; dl.setAttribute("download", fileName(url));
+    dl2.href = url; dl2.setAttribute("download", fileName(url));
+    $(".pdfv-z", v).textContent = "100%";
+    $(".pdfv-pg", v).value = "1";
+    $(".pdfv-of b", v).textContent = pages0 ? String(pages0) : "0";
+    $(".pdfv-view", v).scrollTop = 0;
+    st.page = 1; st.zoom = 1; st.pages = 0; st.fit = 1; st.real = false;
+    st.thumb = thumb || ""; st.wh = wh || ""; st.pages0 = pages0 || 0;
+    var cv = $(".pdfv-stage canvas", v); cv.width = 0; cv.height = 0;
+    delete cv.dataset.thumb;
+    showErr(false);
+    var token = ++st.token;
+    /* 1) 이미 프리렌더된 1페이지 → 2) 카드 표지 그림 → 3) 기다리며 스피너 */
+    var ready = (prime.url === url) ? prime : null;
+    var painted = ready && ready.page ? paintPrimed() : false;
+    if (!painted) painted = paintThumb(thumb, wh);
+    spinner(!(painted || (ready && ready.doc)));
+    ensurePdf().then(function (pdfjs) {
+      if (token !== st.token) return null;
+      if (ready && ready.doc) { st.pdf = ready.doc; return ready.doc; }
+      if (st.task) { try { st.task.destroy(); } catch (e) {} }
+      st.task = (ready && ready.buf)
+        ? pdfjs.getDocument({ data: new Uint8Array(ready.buf.slice(0)), isEvalSupported: false })
+        : pdfjs.getDocument({ url: url, isEvalSupported: false });
+      return st.task.promise;
+    }).then(function (pdf) {
+      if (!pdf || token !== st.token) return null;
+      st.pdf = pdf; st.pages = pdf.numPages;
+      $(".pdfv-of b", v).textContent = st.pages;
+      return pdf.getPage(1).then(function (page) {
+        if (token !== st.token) return null;
+        return draw(page, token, painted);
+      });
+    }).catch(function (e) {
+      if (token !== st.token) return;
+      spinner(false);
+      showErr(true, e && e.message ? e.message : "");
+    });
+  }
+
+  function viewBox() {
+    var el = $(".pdfv-view", v);
+    var cs = getComputedStyle(el);
+    var px = parseFloat(cs.paddingLeft || 0) + parseFloat(cs.paddingRight || 0);
+    var py = parseFloat(cs.paddingTop || 0) + parseFloat(cs.paddingBottom || 0);
+    return { w: Math.max(120, el.clientWidth - px), h: Math.max(160, el.clientHeight - py) };
+  }
+
+  function draw(page, token, keepWarm) {
+    var vp1 = page.getViewport({ scale: 1 });
+    var box = viewBox();
+    st.fit = Math.min(box.w / vp1.width, box.h / vp1.height) || 1;
+    var css = st.fit * st.zoom;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var vp = page.getViewport({ scale: css });
+    var rvp = page.getViewport({ scale: css * dpr });
+    var canvas = $(".pdfv-stage canvas", v);
+    var ctx = canvas.getContext("2d");
+    if (keepWarm) { canvas.style.width = Math.round(vp.width) + "px"; canvas.style.height = Math.round(vp.height) + "px"; }
+    canvas.width = Math.max(1, Math.floor(rvp.width));
+    canvas.height = Math.max(1, Math.floor(rvp.height));
+    canvas.style.width = Math.round(vp.width) + "px";
+    canvas.style.height = Math.round(vp.height) + "px";
+    st.real = true;
+    delete canvas.dataset.thumb;
+    $(".pdfv-z", v).textContent = Math.round(st.zoom * 100) + "%";
+    return page.render({ canvasContext: ctx, viewport: rvp }).promise.then(function () {
+      if (token !== st.token) return;
+      spinner(false);
+    });
+  }
+
+  function rerender() {
+    if (!st.pdf || !st.active) return;
+    var token = ++st.token;
+    var num = st.page;
+    st.pdf.getPage(num).then(function (page) {
+      if (token !== st.token) return;
+      spinner(false);
+      return draw(page, token);
+    }).catch(function () { if (token === st.token) spinner(false); });
+  }
+
+  function scheduleRender() {
+    if (st.renderTimer) clearTimeout(st.renderTimer);
+    st.renderTimer = setTimeout(function () { st.renderTimer = 0; rerender(); }, 140);
+  }
+
+  function setZoom(z) {
+    if (!st.pdf) return;
+    var nz = Math.min(3, Math.max(0.6, z));
+    if (Math.abs(nz - st.zoom) < 0.005) return;
+    st.zoom = nz;
+    rerender();
+  }
+
+  function goPage(n) {
+    if (!st.pdf) return;
+    var p = Math.max(1, Math.min(st.pages || 1, n | 0));
+    $(".pdfv-pg", v).value = p;
+    if (p === st.page) return;
+    st.page = p;
+    spinner(true);
+    $(".pdfv-view", v).scrollTop = 0;
+    rerender();
+  }
+
+  function toggleFs() {
+    if (!v) return;
+    if (document.fullscreenElement || document.webkitFullscreenElement) {
+      if (document.exitFullscreen) document.exitFullscreen();
+      else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+      return;
+    }
+    if (v.requestFullscreen) v.requestFullscreen();
+    else if (v.webkitRequestFullscreen) v.webkitRequestFullscreen();
+  }
+
+  function closeViewer() {
+    if (!v || !st.active) return;
+    st.active = false;
+    st.token++;
+    if (st.renderTimer) { clearTimeout(st.renderTimer); st.renderTimer = 0; }
+    if (st.task) { try { st.task.destroy(); } catch (e) {} st.task = null; }
+    st.pdf = null;
+    v.hidden = true;
+    var cv = $(".pdfv-stage canvas", v);
+    cv.width = 0; cv.height = 0;
+    document.body.classList.remove("pdfv-open");
+    document.body.style.position = "";
+    document.body.style.top = "";
+    document.body.style.width = "";
+    if (document.fullscreenElement || document.webkitFullscreenElement) {
+      if (document.exitFullscreen) document.exitFullscreen();
+      else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+    }
+    /* html{scroll-behavior:smooth} would animate a 20,000px jump; restore instantly */
+    var html = document.documentElement, sb = html.style.scrollBehavior;
+    html.style.scrollBehavior = "auto";
+    window.scrollTo(0, st.scrollY || 0);
+    html.style.scrollBehavior = sb;
+  }
+
+  function openFrom(el) {
+    var u = el.getAttribute("data-pdf");
+    if (!u) return false;
+    openPdf(u, el.getAttribute("data-title") || "", el.getAttribute("data-thumb") || "",
+            el.getAttribute("data-wh") || "", el.getAttribute("data-pages") || "");
+    return true;
+  }
+
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("[data-pdf]") : null;
+    if (b) {
+      e.preventDefault();
+      openFrom(b);
+      return;
+    }
+    /* the whole document card opens the viewer; the download link keeps its own job */
+    if (!e.target.closest || e.target.closest("a[download], a[href]")) return;
+    var card = e.target.closest(".libcard");
+    if (!card) return;
+    var ib = card.querySelector(".libopen[data-pdf]");
+    if (!ib) return;
+    e.preventDefault();
+    openFrom(ib);
+  });
+
+  /* start warming as soon as 자료실 comes near, and on hover/focus of any card */
+  function firstDocUrl() {
+    var b = $(".libpanel.on .libopen[data-pdf]") || $(".libopen[data-pdf]");
+    return b ? b.getAttribute("data-pdf") : "";
+  }
+  (function warmWiring() {
+    var lib = document.getElementById("library");
+    if (!lib) return;
+    var started = false;
+    function kick() { if (started) return; started = true; warm(firstDocUrl()); }
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (es) {
+        for (var i = 0; i < es.length; i++) if (es[i].isIntersecting) { kick(); io.disconnect(); break; }
+      }, { rootMargin: "1200px 0px" });
+      io.observe(lib);
+    }
+    if (document.readyState === "complete") setTimeout(kick, 1200);
+    else window.addEventListener("load", function () { setTimeout(kick, 1200); });
+    document.addEventListener("pointerover", function (e) {
+      var b = e.target.closest ? e.target.closest("[data-pdf]") : null;
+      if (b) warm(b.getAttribute("data-pdf"));
+    });
+    document.addEventListener("focusin", function (e) {
+      var b = e.target.closest ? e.target.closest("[data-pdf]") : null;
+      if (b) warm(b.getAttribute("data-pdf"));
+    });
+  })();
+
+  var rsz = 0;
+  window.addEventListener("resize", function () {
+    if (!st.active) return;
+    clearTimeout(rsz);
+    rsz = setTimeout(function () { rerender(); }, 220);
+  });
+})();
+
+/* 전 세계 20개국 카드 → 회원가입 폼의 국가 미리 선택 */
+(function () {
+  "use strict";
+  function $(s, r) { return (r || document).querySelector(s); }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest(".wg-cta[data-country]") : null;
+    if (!a) return;
+    var iso = a.getAttribute("data-country");
+    var sel = $("#formCountry");
+    if (sel) {
+      var hit = false;
+      Array.prototype.forEach.call(sel.options, function (o) { if (o.value === iso) hit = true; });
+      if (hit) {
+        sel.value = iso;
+        sel.dispatchEvent(new Event("change", { bubbles: true }));
+      }
+    }
+  });
 })();
 
 /* 자막 언어 carousel (2026-12-09).
