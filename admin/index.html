@@ -127,7 +127,7 @@ svg.chart{width:100%;height:110px;display:block}
         <div class="kpi"><span>어제</span><b id="k-yest">0</b><small>페이지뷰</small></div>
         <div class="kpi"><span>이번 달</span><b id="k-month">0</b><small>페이지뷰</small></div>
       </div>
-      <div class="panel"><h2>최근 28일</h2><svg class="chart" id="chart" viewBox="0 0 560 110" preserveAspectRatio="none"></svg></div>
+      <div class="panel"><h2>최근 30일</h2><svg class="chart" id="chart" viewBox="0 0 560 110" preserveAspectRatio="none"></svg></div>
       <div class="two">
         <div class="panel"><h2>국가</h2><div id="c-country"></div></div>
         <div class="panel"><h2>유입 경로</h2><div id="c-ref"></div></div>
@@ -234,13 +234,14 @@ $("#logout").addEventListener("click",function(){api("/admin",{op:"logout"}).the
 
 /* ---------- dashboard ---------- */
 var FLAG={KR:"🇰🇷",US:"🇺🇸",JP:"🇯🇵",CN:"🇨🇳",TW:"🇹🇼",HK:"🇭🇰",SG:"🇸🇬",AU:"🇦🇺",NZ:"🇳🇿",GB:"🇬🇧",DE:"🇩🇪",FR:"🇫🇷",NL:"🇳🇱",PL:"🇵🇱",LT:"🇱🇹",PH:"🇵🇭",MY:"🇲🇾",CA:"🇨🇦",ES:"🇪🇸",IT:"🇮🇹","??":"🌐"};
-function rows(el,arr){
+function rows(el,arr,total){
   if(!arr||!arr.length){el.innerHTML='<p style="font-size:12px;color:#5C6A60">아직 없습니다.</p>';return;}
   var max=Math.max.apply(null,arr.map(function(x){return x.n;}));
   el.innerHTML=arr.map(function(x){
     var nm=x.k||"direct";
     if(el.id==="c-country")nm=(FLAG[nm]||"🌐")+" "+nm;
-    return '<div class="row"><span class="g">'+esc(nm)+'</span><span class="bar" style="width:'+Math.max(4,Math.round(70*x.n/max))+'px"></span><b>'+x.n+'</b></div>';
+    var pct=(el.id==="c-country"&&total)?' <em style="font-style:normal;color:#8A6A2F;font-size:10.5px">'+Math.round(100*x.n/total)+'%</em>':'';
+    return '<div class="row"><span class="g">'+esc(nm)+pct+'</span><span class="bar" style="width:'+Math.max(4,Math.round(70*x.n/max))+'px"></span><b>'+x.n+'</b></div>';
   }).join("");
 }
 function loadStats(){
@@ -251,7 +252,7 @@ function loadStats(){
     $("#k-todayuv").textContent="고유 "+(j.uvToday||0);
     $("#k-yest").textContent=(j.yesterday&&j.yesterday.pv)||0;
     $("#k-month").textContent=j.monthPv||0;
-    rows($("#c-country"),j.countries);rows($("#c-ref"),j.refs);rows($("#c-page"),j.pages);
+    rows($("#c-country"),j.countries,(j.today&&j.today.pv)||0);rows($("#c-ref"),j.refs);rows($("#c-page"),j.pages);
     rows($("#c-dev"),j.devs);rows($("#c-dev"),j.devs);
     var dev=($("#c-dev").innerHTML||"");
     $("#c-dev").innerHTML=dev+'<div style="height:8px"></div>'+(j.langs||[]).map(function(x){return '<div class="row"><span class="g">'+esc(x.k)+'</span><b>'+x.n+'</b></div>';}).join("");
