@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="{'ko' if lang=='ko' else lang}"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terms of Use · © 2026 Melaleuca Sarangbang · Kiil Kwon</title>
+<meta name="description" content="Terms of Use — © 2026 Melaleuca Sarangbang · Kiil Kwon">
+<meta name="robots" content="index,follow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{--forest:#1C3B2B;--cream:#FAF8F3;--gold:#B57E45;--ink:#1D2620;--muted:#57645B;--line:rgba(28,59,43,.14)}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);line-height:1.75;
+ font-family:"Plus Jakarta Sans","Noto Sans KR",system-ui,sans-serif}
+.wrap{width:min(100% - 32px,860px);margin-inline:auto}
+header.top{background:var(--forest);color:#F7F4E9;padding:12px 0}
+header.top a{color:#F7F4E9;text-decoration:none;font-weight:700}
+header.top .row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+main{padding:32px 0 56px}
+h1{font-size:clamp(24px,3.4vw,34px);margin:0 0 6px}
+.eff{color:var(--muted);font-size:13px;margin:0 0 26px}
+h2{font-size:17px;margin:26px 0 6px;color:var(--forest)}
+p{margin:0 0 10px;font-size:14.5px}
+footer{background:#0F2E22;color:#CBD6CB;padding:22px 0;font-size:12.5px}
+footer a{color:#EAD8BD;text-decoration:none;margin-right:14px}
+.cb{position:fixed;left:0;right:0;bottom:0;z-index:9998;background:#0F2E22;color:#F4F1E8;padding:12px;
+ display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 -8px 24px rgba(0,0,0,.25)}
+.cb.hide{display:none}
+.cb p{margin:0;font-size:12.5px;line-height:1.5;flex:1 1 260px;color:#D7E2D7}
+.cb a{color:#EAD8BD}
+.cb button{min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);
+ background:rgba(255,255,255,.08);color:#fff;font-size:13px;font-weight:700}
+.cb button.pri{background:var(--gold);color:#241A0C;border-color:transparent}
+</style></head>
+<body>
+<header class="top"><div class="wrap row"><a href="/en/">← Melaleuca Sarangbang</a>
+<span style="opacity:.7;font-size:12px">Independent guide · not an official Melaleuca site · no products sold</span></div></header>
+<main><div class="wrap">
+<h1>Terms of Use</h1>
+<p class="eff">Effective: 2026-12-09</p>
+<h2>Purpose</h2><p>These terms set out the conditions for using Melaleuca Sarangbang (melasarang.com) and the rights and duties of visitors and the operator.</p><h2>Status of the site</h2><p>This is an independent information site about Melaleuca products and programmes. It is not Melaleuca&#x27;s official website and does not sell products. Joining, purchases, delivery and refunds follow each market&#x27;s official site and terms.</p><h2>Basis of information</h2><p>Prices, points, promotions and programmes follow official material at the time of writing and may differ by market and date. The official notice of that market prevails.</p><h2>Your conduct</h2><p>Ask on the basis of fact; do not use another person&#x27;s details or submit false requests. Do not copy, redistribute or sell the site&#x27;s text, images or films, or generate excessive automated traffic.</p><h2>Intellectual property</h2><p>Text on the site is written by Kiil Kwon (Ddol poet); music is produced with Suno (AI); product photos and business-overview slides are quoted from Melaleuca official material. Rights in quoted material remain with the original owner.</p><h2>Limitation of liability</h2><p>The site provides information only and guarantees no income or results. Official income disclosures are published on each market&#x27;s official site. Decisions and outcomes from using the site rest with the visitor.</p><h2>External links</h2><p>Official sites, videos and documents linked here follow their providers&#x27; terms.</p><h2>Governing law</h2><p>These terms follow the laws of the Republic of Korea; disputes are heard by the court of the operator&#x27;s address.</p><h2>Changes</h2><p>Changes are published on this page with an effective date.</p>
+</div></main>
+<footer><div class="wrap">
+<a href="/en/">© 2026 Melaleuca Sarangbang</a>
+<a href="privacy.html">Privacy Policy</a>
+<p style="margin:8px 0 0">© 2026 Melaleuca Sarangbang · Kiil Kwon</p>
+</div></footer>
+<div class="cb" id="cb" hidden><p>This site uses no tracking or advertising cookies. Only what the consultation form and the AI assistant need is used; browser storage remembers your referrer. <a href="privacy.html">Privacy Policy</a></p>
+<button type="button" data-c="ess">Essential only</button><button type="button" class="pri" data-c="all">Allow all</button></div>
+<script>
+(function(){var el=document.getElementById('cb');try{if(!localStorage.getItem('sb_consent'))el.hidden=false;}catch(e){}
+el.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;try{localStorage.setItem('sb_consent',b.getAttribute('data-c'));}catch(x){}el.classList.add('hide');});})();
+</script>
+</body></html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="{'ko' if lang=='ko' else lang}"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使用條款 · © 2026 美樂家沙龍 · 權起逸</title>
+<meta name="description" content="使用條款 — © 2026 美樂家沙龍 · 權起逸">
+<meta name="robots" content="index,follow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{--forest:#1C3B2B;--cream:#FAF8F3;--gold:#B57E45;--ink:#1D2620;--muted:#57645B;--line:rgba(28,59,43,.14)}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);line-height:1.75;
+ font-family:"Plus Jakarta Sans","Noto Sans KR",system-ui,sans-serif}
+.wrap{width:min(100% - 32px,860px);margin-inline:auto}
+header.top{background:var(--forest);color:#F7F4E9;padding:12px 0}
+header.top a{color:#F7F4E9;text-decoration:none;font-weight:700}
+header.top .row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+main{padding:32px 0 56px}
+h1{font-size:clamp(24px,3.4vw,34px);margin:0 0 6px}
+.eff{color:var(--muted);font-size:13px;margin:0 0 26px}
+h2{font-size:17px;margin:26px 0 6px;color:var(--forest)}
+p{margin:0 0 10px;font-size:14.5px}
+footer{background:#0F2E22;color:#CBD6CB;padding:22px 0;font-size:12.5px}
+footer a{color:#EAD8BD;text-decoration:none;margin-right:14px}
+.cb{position:fixed;left:0;right:0;bottom:0;z-index:9998;background:#0F2E22;color:#F4F1E8;padding:12px;
+ display:flex;gap:10px;flex-wrap:wrap;align-items:center;box-shadow:0 -8px 24px rgba(0,0,0,.25)}
+.cb.hide{display:none}
+.cb p{margin:0;font-size:12.5px;line-height:1.5;flex:1 1 260px;color:#D7E2D7}
+.cb a{color:#EAD8BD}
+.cb button{min-height:44px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.28);
+ background:rgba(255,255,255,.08);color:#fff;font-size:13px;font-weight:700}
+.cb button.pri{background:var(--gold);color:#241A0C;border-color:transparent}
+</style></head>
+<body>
+<header class="top"><div class="wrap row"><a href="/zh-tw/">← Melaleuca Sarangbang</a>
+<span style="opacity:.7;font-size:12px">Independent guide · not an official Melaleuca site · no products sold</span></div></header>
+<main><div class="wrap">
+<h1>使用條款</h1>
+<p class="eff">生效日: 2026-12-09</p>
+<h2>目的</h2><p>本條款規範美樂家沙龍（melasarang.com）的使用條件與雙方權利義務。</p><h2>網站定位</h2><p>本網站為介紹美樂家產品與制度的獨立資訊網站，不是官方網站，也不販售產品；加入、購買、配送與退款依各國官方網站條款。</p><h2>資訊基準</h2><p>價格、點數、活動與制度依撰寫時官方資料，可能因國家與時間而異；最終依各國官方公告。</p><h2>使用者義務</h2><p>請依事實諮詢，不得盜用他人資料或提出虛假申請；禁止未經授權複製、散布、販售本網站文字、圖片、影片，或過度自動存取。</p><h2>智慧財產</h2><p>文字由權起逸（똘詩人）撰寫，音樂以 Suno（AI）製作，產品照片與事業說明簡報引用美樂家官方資料，引用資料權利屬原權利人。</p><h2>責任限制</h2><p>本網站僅提供資訊，不保證收入或成果；官方收入揭露請見各國官方網站。</p><h2>外部連結</h2><p>連結的官方網站、影片與資料依各提供者條款。</p><h2>準據法</h2><p>本條款依大韓民國法律，爭議由營運者地址所在地法院管轄。</p><h2>變更</h2><p>變更將於本頁公告並標示生效日。</p>
+</div></main>
+<footer><div class="wrap">
+<a href="/zh-tw/">© 2026 美樂家沙龍</a>
+<a href="privacy.html">隱私權政策</a>
+<p style="margin:8px 0 0">© 2026 美樂家沙龍 · 權起逸</p>
+</div></footer>
+<div class="cb" id="cb" hidden><p>本網站不使用追蹤或廣告 Cookie。僅使用諮詢表單與 AI 諮詢所需資訊，瀏覽器僅記住推薦人。 <a href="privacy.html">隱私權政策</a></p>
+<button type="button" data-c="ess">僅必要</button><button type="button" class="pri" data-c="all">全部允許</button></div>
+<script>
+(function(){var el=document.getElementById('cb');try{if(!localStorage.getItem('sb_consent'))el.hidden=false;}catch(e){}
+el.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;try{localStorage.setItem('sb_consent',b.getAttribute('data-c'));}catch(x){}el.classList.add('hide');});})();
+</script>
+</body></html>
