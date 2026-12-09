@@ -3289,7 +3289,11 @@ window.SB = {
       if (document.exitFullscreen) document.exitFullscreen();
       else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
     }
+    /* html{scroll-behavior:smooth} would animate a 20,000px jump; restore instantly */
+    var html = document.documentElement, sb = html.style.scrollBehavior;
+    html.style.scrollBehavior = "auto";
     window.scrollTo(0, st.scrollY || 0);
+    html.style.scrollBehavior = sb;
   }
 
   document.addEventListener("click", function (e) {
