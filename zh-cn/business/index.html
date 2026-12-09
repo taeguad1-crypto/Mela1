@@ -222,9 +222,9 @@ video::cue{background:rgba(6,24,17,.74);color:#FDFBF2;font-size:15px;line-height
 .dark .subdots .sdot.on::before{background:var(--gold2)}
 .subcar.fits .arw{visibility:hidden}
 /* 히어로 자동 슬라이드 영상 (예시 캐러셀, 소리 없음) */
-.ovslide{width:100%;max-width:360px;margin:0 auto 14px;border-radius:22px;overflow:hidden;background:#0A2118;box-shadow:0 22px 48px rgba(0,0,0,.42)}
-.ovslide video{width:100%;display:block;aspect-ratio:1080/1258;object-fit:cover;background:#0A2118}
-@media(max-width:960px){.ovslide{max-width:340px;border-radius:18px;margin-bottom:12px}}
+.ovslide{width:100%;margin:0 0 14px;border-radius:16px;overflow:hidden;background:#0A2118;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.ovslide video{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;background:#0A2118}
+@media(max-width:960px){.ovslide{border-radius:14px;margin-bottom:10px}}
 .subcar .subchips button{color:var(--forest);border-color:rgba(28,59,43,.22)}
 .dark .subcar .subchips button{color:#DDE4D8;border-color:rgba(231,213,172,.34)}
 .filmsubcar{max-width:760px;margin:0 0 12px}
@@ -288,8 +288,18 @@ section[id],div[id],article[id],video[id]{scroll-margin-top:78px}
 .step i{font-style:normal;font-family:var(--serif);font-size:26px;color:var(--gold);display:block;line-height:1}
 .step b{display:block;margin-top:8px;font-size:14.5px}
 .step span{display:block;margin-top:4px;font-size:12.5px;color:var(--muted);line-height:1.55}
-@media(max-width:800px){.steps{grid-template-columns:1fr 1fr}}
-@media(max-width:480px){.steps{grid-template-columns:1fr}}
+.dark .step b{color:var(--forest)}
+/* picture cards: 01 영상으로 이해 ~ 04 가입·상담 */
+.steps.pic{gap:14px;margin-top:clamp(24px,3.4vw,38px)}
+.steps.pic .step{padding:0;overflow:hidden;display:flex;flex-direction:column;border-radius:16px}
+.steps.pic .step img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--sand)}
+.steps.pic .sbody{display:flex;flex-direction:column;gap:3px;padding:14px 15px 16px}
+.steps.pic .step i{font-size:23px;line-height:1.1}
+.steps.pic .step b{margin-top:5px;color:var(--forest);font-size:14.5px;line-height:1.3}
+.steps.pic .step span{font-size:12.2px;line-height:1.5}
+@media(max-width:800px){.steps{grid-template-columns:1fr 1fr}.steps.pic{gap:10px}}
+@media(max-width:800px){.steps.pic .sbody{padding:11px 12px 13px}.steps.pic .step i{font-size:20px}.steps.pic .step b{font-size:13.2px}.steps.pic .step span{font-size:11.5px}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}.steps.pic{grid-template-columns:1fr 1fr}}
 
 /* pillars */
 .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
@@ -679,6 +689,7 @@ html.js .rv.in{opacity:1;transform:none}
 .libcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .libcard{display:flex;flex-direction:column;min-width:0;background:var(--ivory);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow-sm);transition:.18s}
 .libcard:hover{box-shadow:0 16px 34px rgba(10,33,24,.13);transform:translateY(-2px);border-color:rgba(181,126,69,.5)}
+.libcard:has(.libopen){cursor:pointer}
 .libthumb{position:relative;aspect-ratio:3/4;background:var(--sand);overflow:hidden;border-bottom:1px solid var(--line)}
 .libthumb img{width:100%;height:100%;object-fit:cover;object-position:top center}
 .libbadge{position:absolute;left:10px;top:10px;font-style:normal;font-size:10px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#20180A;background:var(--gold2);border-radius:999px;padding:4px 9px}
