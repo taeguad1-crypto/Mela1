@@ -56,7 +56,7 @@ footer a{color:#EBD9AE}
 <div class="top"><div class="wrap top-in">
 <a class="b" href=""><i></i>멜라루카 사랑방</a>
 <nav class="h"><a href="">홈</a><a href="keywords/">제품 키워드 209</a>
-<a class="on" href="qna.html">Q&amp;A</a><a href="#join">AI에게 먼저 물어보기</a></nav>
+<a class="on" href="qna.html">Q&amp;A</a><a href="?chat=1">AI에게 먼저 물어보기</a></nav>
 </div></div>
 <main><div class="wrap">
 <h1>자주 묻는 질문 — 멜라루카 우대회원·가격·가입</h1>
@@ -92,6 +92,8 @@ footer a{color:#EBD9AE}
 <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></div></footer>
 <script>
 (function(){
+ try{var sd=sessionStorage.getItem('sb_sid');if(!sd){sd=(crypto.randomUUID?crypto.randomUUID():String(Date.now()));sessionStorage.setItem('sb_sid',sd);}
+   fetch('https://melasarang.com/.netlify/functions/api/stat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({p:location.pathname,ref:document.referrer,lang:'ko',dw:innerWidth<600?'mobile':'desktop',sid:sd}),keepalive:true}).catch(function(){});}catch(e){}
  var FN='https://melasarang.com/.netlify/functions/api/qna';
  var f=document.getElementById('qf'), ok=document.getElementById('qok'), er=document.getElementById('qerr'),
      btn=document.getElementById('qsend'), list=document.getElementById('qlist');

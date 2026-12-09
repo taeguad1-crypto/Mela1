@@ -56,7 +56,7 @@ footer a{color:#EBD9AE}
 <div class="top"><div class="wrap top-in">
 <a class="b" href="../"><i></i>美乐家会客厅</a>
 <nav class="h"><a href="../">首页</a><a href="../keywords/">产品关键词 209</a>
-<a class="on" href="../qna.html">Q&amp;A</a><a href="../#join">先问 AI</a></nav>
+<a class="on" href="../qna.html">Q&amp;A</a><a href="../?chat=1">先问 AI</a></nav>
 </div></div>
 <main><div class="wrap">
 <h1>常见问题 — 美乐家优待会员·价格·加入</h1>
@@ -92,6 +92,8 @@ footer a{color:#EBD9AE}
 <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></div></footer>
 <script>
 (function(){
+ try{var sd=sessionStorage.getItem('sb_sid');if(!sd){sd=(crypto.randomUUID?crypto.randomUUID():String(Date.now()));sessionStorage.setItem('sb_sid',sd);}
+   fetch('https://melasarang.com/.netlify/functions/api/stat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({p:location.pathname,ref:document.referrer,lang:'zhHans',dw:innerWidth<600?'mobile':'desktop',sid:sd}),keepalive:true}).catch(function(){});}catch(e){}
  var FN='https://melasarang.com/.netlify/functions/api/qna';
  var f=document.getElementById('qf'), ok=document.getElementById('qok'), er=document.getElementById('qerr'),
      btn=document.getElementById('qsend'), list=document.getElementById('qlist');

@@ -931,7 +931,7 @@ h2{line-height:1.17}
    상단 띠·헤더·버튼·카드·강조색을 한 팔레트로 통일한다.
    ============================================================ */
 :root{--mel:#12352A;--mel2:#174231;--melink:#EBD9AE;--goldline:rgba(201,164,92,.34)}
-.top{background:linear-gradient(180deg,#17482F 0%,#12352A 62%,#0F2E22 100%);
+.top{background-color:#12352A;background-image:linear-gradient(180deg,#17482F 0%,#12352A 62%,#0F2E22 100%);
   border-bottom:1px solid rgba(235,217,174,.26);box-shadow:0 8px 22px rgba(5,22,15,.20)}
 .top .home{color:#F6EEDC;border-color:rgba(235,217,174,.34);background:rgba(255,255,255,.06)}
 .top .brand b{color:#FBF8EE}
@@ -954,13 +954,13 @@ h2{line-height:1.17}
 .legal{background:#0A2118;color:#EBD9AE;border-bottom:1px solid rgba(235,217,174,.18);
   letter-spacing:.015em;padding:9px 16px;position:relative}
 .legal:before{content:"\1F512";position:static;margin-right:6px;font-size:10px;opacity:.85}
-.srchband{background:linear-gradient(180deg,#12352A 0%,#17482F 100%);color:#FBF8EE;padding:10px 0 0;
+.srchband{background-color:#12352A;background-image:linear-gradient(180deg,#12352A 0%,#17482F 100%);color:#FBF8EE;padding:10px 0 0;
   border-bottom:1px solid rgba(235,217,174,.20)}
 .srchform{background:#FFFDF7;height:47px;box-shadow:0 3px 0 rgba(0,0,0,.14),0 10px 26px rgba(3,16,10,.22)}
 .srchform:focus-within{box-shadow:0 0 0 2px rgba(201,164,92,.65),0 10px 26px rgba(3,16,10,.24)}
 .srchform>svg{color:#5E6F62}
 .srchform input{color:#16241C}
-.catrow{background:rgba(255,255,255,.055);margin-top:10px;border-top:1px solid rgba(235,217,174,.18)}
+.catrow{background-color:#164231;background-image:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));margin-top:10px;border-top:1px solid rgba(235,217,174,.18)}
 .catrow a{color:#F2EEDF;font-size:13.5px;letter-spacing:.01em;border-right:1px solid rgba(235,217,174,.18);position:relative}
 .catrow a:after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:2px;border-radius:2px;
   background:linear-gradient(90deg,#C9A45C,#EBD9AE);transform:scaleX(0);transform-origin:left;transition:transform .22s var(--ease)}
@@ -995,6 +995,12 @@ h2{line-height:1.17}
     border:1.6px solid rgba(235,217,174,.72);color:#F3E3BC;box-shadow:none}
   .dlbtn:hover{background:rgba(235,217,174,.2);color:#FFF6E2}
 }
+.dubrow{display:flex;justify-content:flex-end;margin:8px 0 0}
+.dubbtn{border:1px solid rgba(235,217,174,.34);background:rgba(255,255,255,.06);color:#E9E3D2;
+  border-radius:999px;font-size:11.5px;font-weight:800;padding:7px 12px;letter-spacing:.01em}
+.dubbtn:hover{border-color:rgba(201,164,92,.8);color:#FFF6E2}
+.dubbtn.on{background:linear-gradient(180deg,#E3C685,#C9A45C);color:#1B1305;border-color:#C9A45C}
+@media(max-width:600px){.dubrow{margin-top:6px}.dubbtn{font-size:11px;padding:7px 10px}}
 @media(prefers-contrast:more){.top .brand small{color:#E7EDE7}.catrow a{color:#FFF9EC}}
 
 /* ---- 사랑방 채팅 서랍 (chat2) ---- */
@@ -1229,6 +1235,7 @@ html.c2-open,html.c2-open body{overflow:hidden}
       <div class="filmtabs" role="tablist"><button data-part="0" class="on">第1集 · 公司与理念<small>3:58</small></button>
 <button data-part="1" class="">第2集 · 日常产品<small>3:43</small></button>
 <button data-part="2" class="">第3集 · 会员制度<small>3:44</small></button></div>
+      <div class="dubrow"><button class="dubbtn" type="button" data-dub aria-pressed="false">语音：英文原音</button></div>
       <div class="subcar filmsubcar" data-subcar role="group" aria-label="字幕语言">
         <div class="subcar-top"><span class="subcar-lbl">字幕语言</span></div>
         <div class="subcar-row">
@@ -1239,6 +1246,7 @@ html.c2-open,html.c2-open body{overflow:hidden}
         <div class="subdots" data-sub-dots></div>
       </div>
       <div class="player filmp"><div class="player-in">
+        <audio id="filmDub" preload="none"></audio>
         <video id="filmMain" controls controlslist="nofullscreen noremoteplayback" disablepictureinpicture playsinline preload="metadata" poster="../../assets/global/films/poster.jpg">
           <source src="../../assets/global/films/part1-company.mp4" type="video/mp4">
           <track kind="subtitles" srclang="ko" label="한국어" src="../../assets/global/films/subs/part1-company/ko.vtt">
@@ -1888,7 +1896,7 @@ window.SB = {
     guard = setTimeout(end, Math.max(4000, text.length * 130));
     fetch(FN + "/api/voice-tts", {
       method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ text: text.slice(0, 900), lang: SITE_LANG })
+      body: JSON.stringify({ text: text.slice(0, 900), lang: SITE_LANG, voice: (localStorage.getItem("sb_voice_gender")||"male") })
     }).then(function (r) {
       if (!r.ok) throw new Error("tts");
       var ct = (r.headers.get("content-type") || "").toLowerCase();

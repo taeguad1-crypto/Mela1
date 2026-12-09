@@ -129,7 +129,7 @@
       var guard = setTimeout(done, Math.max(3500, text.length * 95));
       fetch(FN + "/api/voice-tts", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ text: text, lang: fnLang })
+        body: JSON.stringify({ text: text, lang: fnLang, voice: (localStorage.getItem("sb_voice_gender")||"male") })
       }).then(function (r) {
         if (!r.ok) throw new Error("tts");
         var ct = (r.headers.get("content-type") || "").toLowerCase();
