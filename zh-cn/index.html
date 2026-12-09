@@ -204,6 +204,30 @@ video::cue{background:rgba(6,24,17,.74);color:#FDFBF2;font-size:15px;line-height
 .subchips{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:16px}
 .subchips button{padding:7px 11px;border-radius:999px;border:1px solid rgba(231,213,172,.34);background:transparent;color:#DDE4D8;font-size:11.5px}
 .subchips button.on{background:var(--gold);border-color:var(--gold);color:#20180A;font-weight:800}
+/* 자막 언어 carousel — the chip row sits above the film (2026-12-09) */
+.subcar{width:100%;max-width:420px;margin:0 auto;min-width:0}
+.subcar-top{display:flex;align-items:center;gap:8px;margin:0 2px 6px}
+.subcar-lbl{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold3);font-weight:800}
+.dark .subcar-lbl{color:var(--gold2)}
+.subcar-row{position:relative;display:flex;align-items:center;gap:6px;min-width:0}
+.subcar .subchips{flex:1 1 auto;min-width:0;display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:6px;margin:0;padding:2px 2px 4px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.subcar .subchips::-webkit-scrollbar{display:none}
+.subcar .subchips button{flex:0 0 auto;scroll-snap-align:start}
+.subcar .arw{flex:0 0 auto;width:32px;height:32px;border-radius:999px;display:grid;place-items:center;border:1px solid rgba(28,59,43,.22);background:rgba(28,59,43,.05);color:var(--forest);transition:opacity .2s,border-color .2s,background .2s,transform .15s}
+.subcar .arw svg{pointer-events:none}
+.subcar .arw:active{transform:scale(.94)}
+.subcar .arw[disabled]{opacity:.26;cursor:default}
+.dark .subcar .arw{border-color:rgba(231,213,172,.42);background:rgba(255,255,255,.07);color:#F4E8CC}
+.subdots{display:flex;align-items:center;justify-content:center;gap:2px;margin-top:5px;flex-wrap:wrap}
+.subdots .sdot{width:20px;height:16px;border:0;background:transparent;padding:0;display:grid;place-items:center}
+.subdots .sdot::before{content:"";width:5px;height:5px;border-radius:999px;background:rgba(28,59,43,.24);transition:width .2s,background .2s}
+.subdots .sdot.on::before{width:15px;background:var(--gold3)}
+.dark .subdots .sdot::before{background:rgba(231,213,172,.32)}
+.dark .subdots .sdot.on::before{background:var(--gold2)}
+.subcar.fits .arw{visibility:hidden}
+.subcar .subchips button{color:var(--forest);border-color:rgba(28,59,43,.22)}
+.dark .subcar .subchips button{color:#DDE4D8;border-color:rgba(231,213,172,.34)}
+.filmsubcar{max-width:760px;margin:0 0 12px}
 .deck{margin-top:18px;font-size:12px;color:#AEBBAF;text-align:center}
 /* overview sits at the very top of the page */
 .ovsec{padding-top:clamp(16px,2.8vw,52px)}
@@ -222,6 +246,11 @@ video::cue{background:rgba(6,24,17,.74);color:#FDFBF2;font-size:15px;line-height
   .ovsec .subchips{margin-top:10px;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:2px 0 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
   .ovsec .subchips::-webkit-scrollbar{display:none}
   .ovsec .subchips button{flex:0 0 auto;font-size:11px;padding:6px 11px;min-height:40px}
+  .ovsec .subcar{max-width:none;margin:0 0 10px}
+  .ovsec .subcar .subchips{margin:0;padding:2px 0 4px}
+  .ovsec .subcar .subchips button{min-height:40px}
+  .ovsec .subcar .arw{width:34px;height:34px}
+  .ovsec .subcar-top{margin:0 2px 5px}
   .ovsec .deck{margin-top:8px}
   .ovsec .shead h2{font-size:clamp(21px,5.8vw,27px);line-height:1.18}
   .ovsec .shead .lead{font-size:12.5px;line-height:1.45;margin-top:2px}
@@ -805,6 +834,15 @@ h2{line-height:1.17}
     </div>
     <div class="ov-grid">
       <div class="ov-video">
+        <div class="subcar" data-subcar role="group" aria-label="字幕语言">
+          <div class="subcar-top"><span class="subcar-lbl">字幕语言</span></div>
+          <div class="subcar-row">
+            <button class="arw" type="button" data-sub-prev aria-label="上一种语言"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <div class="subchips" id="subChips" data-sub-track tabindex="0" role="group" aria-label="字幕语言"><button data-href="https://melaleuca-sarangbang.netlify.app/">한국어</button><button data-href="https://melaleuca-sarangbang.netlify.app/en/">English</button><button data-href="https://melaleuca-sarangbang.netlify.app/ja/">日本語</button><button data-href="https://melaleuca-sarangbang.netlify.app/zh-tw/">繁體中文</button><button data-href="https://melaleuca-sarangbang.netlify.app/zh-cn/" class="on">简体中文</button><button data-href="https://melaleuca-sarangbang.netlify.app/es/">Español</button><button data-href="https://melaleuca-sarangbang.netlify.app/de/">Deutsch</button><button data-href="https://melaleuca-sarangbang.netlify.app/nl/">Nederlands</button><button data-href="https://melaleuca-sarangbang.netlify.app/pl/">Polski</button><button data-href="https://melaleuca-sarangbang.netlify.app/ms/">Bahasa Melayu</button></div>
+            <button class="arw" type="button" data-sub-next aria-label="下一种语言"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+          <div class="subdots" data-sub-dots></div>
+        </div>
         <div class="player">
           <div class="player-in">
             <video id="film" playsinline muted loop preload="metadata" poster="../assets/global/blueprint-poster.jpg">
@@ -825,7 +863,6 @@ h2{line-height:1.17}
             <button class="snd" id="soundBtn" type="button" aria-label="开启声音">开启声音</button>
           </div>
         </div>
-        <div class="subchips" id="subChips"><button data-href="https://melaleuca-sarangbang.netlify.app/">한국어</button><button data-href="https://melaleuca-sarangbang.netlify.app/en/">English</button><button data-href="https://melaleuca-sarangbang.netlify.app/ja/">日本語</button><button data-href="https://melaleuca-sarangbang.netlify.app/zh-tw/">繁體中文</button><button data-href="https://melaleuca-sarangbang.netlify.app/zh-cn/" class="on">简体中文</button><button data-href="https://melaleuca-sarangbang.netlify.app/es/">Español</button><button data-href="https://melaleuca-sarangbang.netlify.app/de/">Deutsch</button><button data-href="https://melaleuca-sarangbang.netlify.app/nl/">Nederlands</button><button data-href="https://melaleuca-sarangbang.netlify.app/pl/">Polski</button><button data-href="https://melaleuca-sarangbang.netlify.app/ms/">Bahasa Melayu</button></div>
         <p class="deck">会员概览 · 健康蓝图 · 字幕 10 种语言 · 韩语原音</p>
       </div>
       <div class="ov-info">
@@ -1007,6 +1044,15 @@ h2{line-height:1.17}
       <div class="filmtabs" role="tablist"><button data-part="0" class="on">第1集 · 公司与理念<small>3:58</small></button>
 <button data-part="1" class="">第2集 · 日常产品<small>3:43</small></button>
 <button data-part="2" class="">第3集 · 会员制度<small>3:44</small></button></div>
+      <div class="subcar filmsubcar" data-subcar role="group" aria-label="字幕语言">
+        <div class="subcar-top"><span class="subcar-lbl">字幕语言</span></div>
+        <div class="subcar-row">
+          <button class="arw" type="button" data-sub-prev aria-label="上一种语言"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <div class="subchips" id="filmSubs" data-sub-track tabindex="0" role="group" aria-label="字幕语言"><button data-l="ko">한국어</button><button data-l="en">English</button><button data-l="ja">日本語</button><button data-l="zhHant">繁體中文</button><button data-l="zhHans">简体中文</button><button data-l="es">Español</button><button data-l="de">Deutsch</button><button data-l="nl">Nederlands</button><button data-l="pl">Polski</button><button data-l="ms">Bahasa Melayu</button><button data-l="off">关闭字幕</button></div>
+          <button class="arw" type="button" data-sub-next aria-label="下一种语言"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="subdots" data-sub-dots></div>
+      </div>
       <div class="player filmp"><div class="player-in">
         <video id="filmMain" controls controlslist="nofullscreen noremoteplayback" disablepictureinpicture playsinline preload="metadata" poster="../assets/global/films/poster.jpg">
           <source src="../assets/global/films/part1-company.mp4" type="video/mp4">
@@ -1024,9 +1070,6 @@ h2{line-height:1.17}
         <div class="subov" aria-live="polite"><span></span></div>
         <button class="fs fs-main" type="button" data-fs-main aria-label="fullscreen"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5"/><path d="M20 15v5h-5"/><path d="M15 4h5v5"/><path d="M9 20H4v-5"/></svg></button>
       </div></div>
-      <div class="filmsubrow"><span>字幕语言</span>
-        <div class="subchips" id="filmSubs"><button data-l="ko">한국어</button><button data-l="en">English</button><button data-l="ja">日本語</button><button data-l="zhHant">繁體中文</button><button data-l="zhHans">简体中文</button><button data-l="es">Español</button><button data-l="de">Deutsch</button><button data-l="nl">Nederlands</button><button data-l="pl">Polski</button><button data-l="ms">Bahasa Melayu</button><button data-l="off">关闭字幕</button></div>
-      </div>
       <p class="note filmnote">旁白为英语 · 收入不予保证 · 本站为独立事业者指南，非官方站点。</p>
     </div>
   </div>
@@ -1588,7 +1631,7 @@ window.SB = {
   referrer: "1611466936",
   inviteLink: "https://melaleuca-sarangbang.netlify.app/zh-cn/",
   data: {"greeting": "在此房间即时解答国家·产品·加入条件。如有需要，我们还能帮您梳理加入流程。", "topics": [{"id": "c1", "label": "美悦会员"}, {"id": "c3", "label": "产品体验"}, {"id": "c4", "label": "官方联系"}], "faq": [{"id": "c1", "q": "我如何成为美悦会员？", "a": "美悦会员每月从18个积分开始，会员价比零售价低20%。可以在美乐家中国官网 www.melaleuca.com.cn 注册，或拨打官方客服热线 021-2607-4000 咨询加入步骤。", "kw": ["会员", "美悦", "入会", "18", "积分", "折扣", "18个积分"]}, {"id": "c3", "q": "产品怎么开始体验？", "a": "很多人从 EcoSense 的洗衣与厨房产品开始，洗澡后使用 Renew，再按需要选用纯茶树精油或 Peak Performance Pack。产品种类和价格以中国官网商店与官方客服的说明为准。", "kw": ["产品", "体验", "EcoSense", "Renew", "精油"]}, {"id": "c4", "q": "官方联系方式是什么？", "a": "美乐家（中国）官方客服热线 021-2607-4000，官网 www.melaleuca.com.cn。本站是独立指南，不是美乐家官方页面。", "kw": ["联系方式", "电话", "官网", "客服", "021"]}], "markets": [{"iso": "US", "name": "United States", "en": "United States", "region": "americas", "langs": ["EN", "ES"], "url": "https://www.melaleuca.com/", "phone": "+1 208-522-0870", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "CA", "name": "Canada", "en": "Canada", "region": "americas", "langs": ["EN", "FR"], "url": "https://ca.melaleuca.com/", "phone": "+1 800-282-3000", "email": "info@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "MX", "name": "México", "en": "Mexico", "region": "americas", "langs": ["ES"], "url": "https://mx.melaleuca.com/", "phone": "+52 55-8869-4480", "email": "soporte@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "KR", "name": "대한민국", "en": "Korea", "region": "asia", "langs": ["KO"], "url": "https://kr.melaleuca.com/", "phone": "+82 1544-3600", "email": "wellness@melaleuca.com", "note": "", "hash": "멜라루카", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "JP", "name": "日本", "en": "Japan", "region": "asia", "langs": ["JA"], "url": "https://jp.melaleuca.com/", "phone": "0120-515-055", "email": "japan@melaleuca.com", "note": "", "hash": "メラルーカ", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "CN", "name": "中国", "en": "China", "region": "asia", "langs": ["ZH"], "url": "https://www.melaleuca.com.cn/", "phone": "+86 21-2607-4000", "email": "melaservice9@melaleuca.com.cn", "note": "中国由独立法人及域名(melaleuca.com.cn)运营，其制度与加入流程与其他国家不同。", "hash": "美乐家", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "TW", "name": "台灣", "en": "Taiwan", "region": "asia", "langs": ["ZH-TW"], "url": "https://tw.melaleuca.com/home", "phone": "+886 2-8787-5442", "email": "melaservice@melaleuca.com", "note": "", "hash": "美樂家", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "HK", "name": "香港", "en": "Hong Kong", "region": "asia", "langs": ["ZH-HK"], "url": "https://hk.melaleuca.com/home", "phone": "+852 2577-5266", "email": "hkinfo@melaleuca.com", "note": "", "hash": "美樂家", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "SG", "name": "Singapore", "en": "Singapore", "region": "asia", "langs": ["EN", "ZH"], "url": "https://sg.melaleuca.com/", "phone": "+65 6737-0020", "email": "singapore@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "MY", "name": "Malaysia", "en": "Malaysia", "region": "asia", "langs": ["EN", "ZH", "MS"], "url": "https://malaysia.melaleuca.com/", "phone": "1-800-182-182", "email": "csmalaysia@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "PH", "name": "Philippines", "en": "Philippines", "region": "asia", "langs": ["EN"], "url": "https://ph.melaleuca.com/", "phone": "+63 2-8537-9070", "email": "customerserviceph@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "AU", "name": "Australia", "en": "Australia", "region": "oceania", "langs": ["EN"], "url": "https://australia.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "NZ", "name": "New Zealand", "en": "New Zealand", "region": "oceania", "langs": ["EN"], "url": "https://newzealand.melaleuca.com/", "phone": "1800-07-33-99", "email": "anz@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "GB", "name": "United Kingdom", "en": "United Kingdom", "region": "europe", "langs": ["EN"], "url": "https://uk.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutuk@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "IE", "name": "Ireland", "en": "Ireland", "region": "europe", "langs": ["EN"], "url": "https://ie.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutie@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "DE", "name": "Deutschland", "en": "Germany", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "+49 6105 9802401", "email": "germany@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "AT", "name": "Österreich", "en": "Austria", "region": "europe", "langs": ["DE"], "url": "https://de.melaleuca.com/", "phone": "0800 123-44-22", "email": "austria@melaleuca.com", "note": "奥地利将跳转至德国站点(de.melaleuca.com)。", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "NL", "name": "Nederland", "en": "Netherlands", "region": "europe", "langs": ["NL"], "url": "https://nl.melaleuca.com/", "phone": "+49 6105 9802800", "email": "aboutnl@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "PL", "name": "Polska", "en": "Poland", "region": "europe", "langs": ["PL"], "url": "https://pl.melaleuca.com/", "phone": "800-007-120", "email": "poland@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}, {"iso": "LT", "name": "Lietuva", "en": "Lithuania", "region": "europe", "langs": ["LT"], "url": "https://lt.melaleuca.com/", "phone": "+49 6105 9802800", "email": "customerservice@melaleuca.com", "note": "", "hash": "Melaleuca", "steps": "只需留下姓名和意向国家，我们将为您整理该国的加入流程与美悦会员条件并与您联系。Melaleuca 会员资格由推荐开启。"}], "marketIsos": ["US", "CA", "MX", "KR", "JP", "CN", "TW", "HK", "SG", "MY", "PH", "AU", "NZ", "GB", "IE", "DE", "AT", "NL", "PL", "LT"], "products": [{"id": "p1", "name": "EcoSense · MelaPower 9X", "title": "9倍浓缩洗衣液", "usage": "一盖液体代替粉末。三种分别针对蛋白质、淀粉、褪色的酶分解污渍。", "img": "../assets/global/product-melapower.png", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/melapower-9x-detergent", "tags": ["#EcoSense", "#MelaPower", "#laundry"]}, {"id": "p2", "name": "EcoSense", "title": "浓缩家居清洁", "usage": "一瓶浓缩清洁剂相当于12瓶喷雾用量。采用植物源、可生物降解成分，轻松清洁厨房和浴室。", "img": "../assets/global/product-ecosense.jpg", "link": "https://www.melaleuca.com/productstore/cleaning-and-laundry/cleaning", "tags": ["#EcoSense", "#homecare"]}, {"id": "p3", "name": "Renew®", "title": "强效肌肤疗法", "usage": "淋浴后3分钟内薄涂全身。两次临床测试显示，其修复皮肤保湿屏障的效果是代表品牌的17倍。", "img": "../assets/global/product-renew.png", "link": "https://www.melaleuca.com/productstore/personal-care/renew-intensive-skin-therapy", "tags": ["#Renew", "#skincare"]}, {"id": "p4", "name": "Pure™ Essential Oils", "title": "源自Melaleuca油的香气", "usage": "自1985年首款产品以来延续的茶树(Melaleuca)油。手心一滴，或晚间香薰机两三滴。", "img": "../assets/global/product-oils.png", "link": "https://australia.melaleuca.com/productstore/essential-oils", "tags": ["#MelaleucaOil", "#EssentialOils", "#teatree"]}, {"id": "p5", "name": "Peak Performance Pack", "title": "6种每日营养补充剂", "usage": "早餐时一包。针对自由基与均衡营养的每日常规。", "img": "../assets/global/nature-europe.jpg", "link": "https://www.melaleuca.com/productstore/supplements/peak-performance", "tags": ["#Vitality", "#supplements"]}, {"id": "p6", "name": "GC Control", "title": "低糖蛋白奶昔", "usage": "用一杯代替下午3点的加餐。56天临床试验报告显示精力、疲劳感、食欲等指标均有改善。", "img": "../assets/global/nature-oceania.jpg", "link": "https://www.melaleuca.com/productstore/healthy-foods-and-drinks/gc-control-weight-management-shake", "tags": ["#GCControl", "#shake"]}], "portals": {"KR": ["kakao", "naverblog"], "JP": ["line", "x"], "CN": ["wechat", "xiaohongshu"], "TW": ["line", "facebook"], "HK": ["whatsapp", "facebook"], "SG": ["whatsapp", "facebook"], "MY": ["whatsapp", "facebook", "tiktok"], "US": ["facebook", "youtube", "reddit"], "CA": ["facebook", "youtube", "reddit"], "MX": ["facebook", "whatsapp"], "GB": ["facebook", "whatsapp", "youtube"], "IE": ["facebook", "whatsapp"], "DE": ["facebook", "whatsapp", "google"], "AT": ["facebook", "whatsapp"], "NL": ["facebook", "whatsapp"], "PL": ["facebook", "youtube"], "LT": ["facebook", "instagram"], "AU": ["facebook", "youtube"], "NZ": ["facebook", "youtube"], "PH": ["facebook", "tiktok"]}, "portalNames": {"instagram": "Instagram", "blog": "Blog / 네이버", "x": "X", "reddit": "Reddit", "xiaohongshu": "小紅書", "whatsapp": "WhatsApp", "facebook": "Facebook", "youtube": "YouTube Shorts", "line": "LINE", "kakao": "KakaoTalk", "wechat": "微信", "tiktok": "TikTok", "google": "Google Business"}, "langCodes": ["ko", "en", "ja", "zhHant", "zhHans", "es", "de", "nl", "pl", "ms"], "labelProduct": "产品故事（日常使用）", "labelBusiness": "商业故事（公司·制度）", "bizTitle": "推荐累积即可成为Director", "bizLine": "Melaleuca的薪酬结构只要您推荐的客户及团队推荐的客户持续购买，每月就会持续产生收益。Director是该结构中的首个领导阶段。", "bizPrefix": "哲学", "businessBlocks": ["自1985年以来在爱达荷州的六种全面健康。", "会员价 30~50% · 以美国建议零售价为基准享30~50%优惠。澳大利亚为20~40%，各国有所不同。", "根据美国资料，个人推荐8人为首个目标。随后可晋升为Director 2、3。", "美乐家为每位市场执行官提供建立国际业务的机会。一旦获得国际独立市场执行官（IMEA）资格，您可以在超出您本国的市场中工作，每个市场需签署单独的协议和同意书。", "所有客户均通过他人推荐加入。人传人，而非广告。"], "slotLines": {"09": "上午 9 点 · 开启一天的产品", "12": "中午 12 点 · 家务间的瞬间", "15": "下午 3 点 · 下午的重置", "18": "晚上 6 点 · 回家的味道", "21": "晚上 9 点 · 睡前的例行"}, "cta": "请在评论或个人资料链接中查看国家和语言。", "ctaShort": "美乐家爱心之家", "blogTitlePrefix": "从日常用品开始", "copyLabel": "复制邀请文案", "tags": {"wellness": "健康生活"}, "inviteBodies": {"ko": "안녕하세요, 멜라루카 이그제큐티브 디렉터 권기일입니다.\n\n제가 오래 써 온 멜라루카 제품과 회원 제도를 정리한 사랑방을 열었습니다. 20개국 공식 사이트와 국가별 가입 절차, 85초 소개 영상이 한곳에 있습니다.\n\n궁금하시면 아래 링크에서 편하신 언어로 보시고, 원하시는 국가를 남겨 주세요. 제가 그 나라 절차로 안내드리겠습니다.\n\n{link}", "en": "Hello, this is Kiil Kwon, a Melaleuca Executive Director.\n\nI have opened Sarangbang, a small house that gathers the Melaleuca products I have used for years and the membership system behind them — official sites for 20 markets, enrollment steps by country, and an 85-second introduction.\n\nIf you are curious, open the link below in the language you prefer and leave the country you would like to start in. I will walk you through that market's steps.\n\n{link}", "ja": "こんにちは、Melaleuca Executive Directorのクォン・ギイルです。\n\n私が長年愛用してきたMelaleucaの製品と会員制度をまとめたSarangbangを開設しました。20カ国の公式サイトと国別の加入手続き、85秒の紹介動画が一緒にあります。\n\nご興味がおありでしたら、下記のリンクからお好きな言語でご覧いただき、ご希望の国をお知らせください。その国の手続きでご案内いたします。\n\n{link}", "zhHant": "您好，我是 Melaleuca Executive Director 權基一。\n\n我開啟了整理我長期使用的 Melaleuca 產品與會員制度的 Sarangbang。這裡集結了 20 個國家的官方網站、各國加入流程以及 85 秒介紹影片。\n\n若您有興趣，請從下方連結以您習慣的語言查看，並告知我您想了解的國家。我將為您引導該國的加入流程。\n\n{link}", "zhHans": "您好，我是 Melaleuca Executive Director 权기일。\n\n我开设了一个整理了我长期使用的 Melaleuca 产品和会员制度的Sarangbang。这里汇集了20个国家的官方网站、各国的注册流程以及85秒的介绍视频。\n\n如果您感兴趣，请在下面的链接中选择您方便的语言查看，并留下您想要的国家。我将按照该国的流程为您指引。\n\n{link}", "es": "Hola, soy Kwon Ki-il, Executive Director de Melaleuca.\n\nHe abierto una Sarangbang donde he recopilado los productos de Melaleuca que he usado durante mucho tiempo y el sistema de membresía. Encontrarás los sitios oficiales de 20 países, los procedimientos de registro por país y un video de presentación de 85 segundos, todo en un solo lugar.\n\nSi tienes curiosidad, visita el enlace a continuación en el idioma que prefieras y déjanos el país que deseas. Te guiaré a través del proceso de ese país.\n\n{link}", "de": "Sehr geehrte Damen und Herren, mein Name ist Kwon Ki-il, Executive Director bei Melaleuca.\n\nIch habe einen Sarangbang eingerichtet, in dem ich die von mir seit langem genutzten Melaleuca‑Produkte und das Mitgliedschaftsprogramm zusammengefasst habe. Dort finden Sie die offiziellen Websites von 20 Ländern, die jeweiligen Anmeldeverfahren sowie ein 85‑Sekunden‑Vorstellungsvideo an einem Ort.\n\nFalls Sie Interesse haben, klicken Sie bitte auf den untenstehenden Link, wählen Sie Ihre bevorzugte Sprache und geben Sie das gewünschte Land an. Ich werde Sie dann durch das jeweilige Anmeldeverfahren führen.\n\n{link}", "nl": "Hallo, ik ben Kwon Ki-il, Executive Director bij Melaleuca.\n\nIk heb een Sarangbang opgezet waarin ik de Melaleuca-producten en het lidmaatschapsprogramma die ik al lange tijd gebruik, overzichtelijk heb samengevat. De officiële sites van 20 landen, de aanmeldprocedures per land en een introductievideo van 85 seconden staan allemaal op één plek.\n\nAls u nieuwsgierig bent, bekijk dan de onderstaande link in de taal die u prettig vindt en laat de gewenste land achter. Ik zal u vervolgens door de procedure van dat land leiden.\n\n{link}", "pl": "Cześć, nazywam się Kiil Kwon, jestem Dyrektorem Wykonawczym Melaleuca.\n\nOtworzyłem Sarangbang, mały dom, który gromadzi produkty Melaleuca, których używam od lat oraz system członkostwa, który je wspiera — oficjalne strony dla 20 rynków, kroki rejestracji według kraju oraz 85-sekundowe wprowadzenie.\n\nJeśli jesteś ciekawy, otwórz poniższy link w preferowanym przez siebie języku i podaj kraj, w którym chciałbyś zacząć. Poprowadzę cię przez kroki tego rynku.\n\n{link}", "ms": "Halo, ini Kiil Kwon, Pengarah Eksekutif Melaleuca.\n\nSaya telah membuka Sarangbang, sebuah rumah kecil yang mengumpulkan produk Melaleuca yang telah saya gunakan selama bertahun-tahun dan sistem keahlian di sebaliknya — laman rasmi untuk 20 pasaran, langkah pendaftaran mengikut negara, dan pengenalan selama 85 saat.\n\nJika anda ingin tahu, buka pautan di bawah dalam bahasa yang anda pilih dan tinggalkan negara yang anda ingin mulakan. Saya akan membimbing anda melalui langkah-langkah pasaran itu.\n\n{link}"}, "kb": [{"id": "kb_price", "q": "韩国会员/常规价格示例", "a": "韩国会员/常规价格示例 · Sol-U-Mel 21,900 / 31,300 KRW · Tub & Tile 12X 10,600 / 15,200 KRW · Tough & Tender 12X 8,900 / 12,800 KRW · MelaPower 9X 39,900 / 81,600 KRW\n价格因市场和日期而异；这些示例为韩国。", "kw": ["가격", "얼마", "price", "cost", "値段", "価格", "价格", "precio", "preis", "prix"]}, {"id": "kb_dir", "q": "韩国奖励 — Director 阶梯 (2026年12月版)", "a": "在韩国，董事需要八个个人推荐，支付410,000韩元；董事2需要十个推荐，累计1,072,500韩元；董事3需要十一推荐，累计2,561,250韩元。\nMelaleuca Korea 官方概览基准金额。晋升·激励金在满足条件时发放，且因国家和时间点而异。", "kw": ["디렉터", "승급", "director", "보상", "commission", "報酬", "奖励"]}, {"id": "kb_income", "q": "2025年平均赞助佣金公示", "a": "2025年的披露显示，总共支付了6,226,670,157韩元，平均每人1,534,418韩元。收入取决于个人努力，并不保证。", "kw": ["수입", "수당", "income", "공시", "平均", "average"]}, {"id": "kb_dec", "q": "12月，爱心之家开启的三大亮点", "a": "十二月带来“团结”促销（在十二月和一月购买三种健康产品可获得35积分），在55/75/95积分时提供积分奖励，十一项特别优惠和三项商业激励。\n活动条件·期限以Melaleuca Korea公告为准。电话·文件上传登记部分活动不适用。", "kw": ["12월", "행사", "프로모션", "december", "promotion", "キャンペーン", "活动"]}, {"id": "kb_prod", "q": "从日常用品开始", "a": "家庭护理是EcoSense（MelaPower 9X、Sol-U-Mel、Tub & Tile），护肤是Renew和Sei Bella，营养是Peak Performance Pack和FiberWise，精油是Pure系列。", "kw": ["제품", "product", "제품군", "라인", "line", "产品", "製品"]}], "wizardMember": "Melaleuca会员每月完成指定积分，即可享受会员价与奖励。加入需由现有会员推荐。", "wizardPartner": "Melaleuca的薪酬结构只要您推荐的客户及团队推荐的客户持续购买，每月就会持续产生收益。Director是该结构中的首个领导阶段。", "shortcuts": {"US": {"catalog": "https://www.melaleuca.com/productstore", "specials": "https://www.melaleuca.com/productstore/extra-savings/monthly-specials", "plan": "https://www.melaleuca.com/help-center/incomestatistics", "join": "https://www.melaleuca.com/account/create-account"}, "CA": {"catalog": "https://ca.melaleuca.com/productstore", "specials": "https://ca.melaleuca.com/productstore/extra-savings/monthly-specials", "plan": "https://ca.melaleuca.com/help-center/incomestatistics", "join": "https://ca.melaleuca.com/account/create-account"}, "MX": {"catalog": "https://mx.melaleuca.com/productstore", "specials": "https://mx.melaleuca.com/productstore", "plan": "https://mx.melaleuca.com/help-center/incomestatistics", "join": "https://mx.melaleuca.com/account/create-account"}, "KR": {"catalog": "https://kr.melaleuca.com/productstore", "specials": "https://kr.melaleuca.com/productstore/ppup-promotion", "plan": "https://kr.melaleuca.com/help-center/incomestatistics", "join": "https://kr.melaleuca.com/account/create-account"}, "JP": {"catalog": "https://jp.melaleuca.com/productstore", "specials": "https://jp.melaleuca.com/productstore/extra-savings", "plan": "https://jp.melaleuca.com/help-center/incomestatistics", "join": "https://jp.melaleuca.com/account/create-account"}, "CN": {"catalog": "https://www.melaleuca.com.cn/productstore", "specials": "https://www.melaleuca.com.cn/productstore", "plan": "https://www.melaleuca.com.cn/our-story/become-a-member", "join": "https://www.melaleuca.com.cn/account/create-account"}, "TW": {"catalog": "https://tw.melaleuca.com/home/productstore", "specials": "https://tw.melaleuca.com/home/productstore/extra-savings/monthly-specials", "plan": "https://tw.melaleuca.com/home/help-center/incomestatistics", "join": "https://tw.melaleuca.com/home/account/create-account"}, "HK": {"catalog": "https://hk.melaleuca.com/home/productstore", "specials": "https://hk.melaleuca.com/home/productstore/extra-savings/monthly-specials", "plan": "https://hk.melaleuca.com/home/help-center/incomestatistics", "join": "https://hk.melaleuca.com/home/account/create-account"}, "SG": {"catalog": "https://sg.melaleuca.com/productstore", "specials": "https://sg.melaleuca.com/productstore/extra-savings", "plan": "https://sg.melaleuca.com/help-center/incomestatistics", "join": "https://sg.melaleuca.com/account/create-account"}, "MY": {"catalog": "https://malaysia.melaleuca.com/productstore", "specials": "https://malaysia.melaleuca.com/productstore/extra-savings", "plan": "https://malaysia.melaleuca.com/help-center/incomestatistics", "join": "https://malaysia.melaleuca.com/account/create-account"}, "PH": {"catalog": "https://ph.melaleuca.com/productstore", "specials": "https://ph.melaleuca.com/productstore/extra-savings", "plan": "https://ph.melaleuca.com/help-center/incomestatistics", "join": "https://ph.melaleuca.com/account/create-account"}, "AU": {"catalog": "https://australia.melaleuca.com/productstore", "specials": "https://australia.melaleuca.com/productstore/extra-savings", "plan": "https://australia.melaleuca.com/help-center/incomestatistics", "join": "https://australia.melaleuca.com/account/create-account"}, "NZ": {"catalog": "https://newzealand.melaleuca.com/productstore", "specials": "https://newzealand.melaleuca.com/productstore/extra-savings", "plan": "https://newzealand.melaleuca.com/help-center/incomestatistics", "join": "https://newzealand.melaleuca.com/account/create-account"}, "GB": {"catalog": "https://uk.melaleuca.com/productstore", "specials": "https://uk.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://uk.melaleuca.com/account/create-account"}, "IE": {"catalog": "https://ie.melaleuca.com/productstore", "specials": "https://ie.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://ie.melaleuca.com/account/create-account"}, "DE": {"catalog": "https://de.melaleuca.com/productstore", "specials": "https://de.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://de.melaleuca.com/account/create-account"}, "AT": {"catalog": "https://de.melaleuca.com/productstore", "specials": "https://de.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://de.melaleuca.com/account/create-account"}, "NL": {"catalog": "https://nl.melaleuca.com/productstore", "specials": "https://nl.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://nl.melaleuca.com/account/create-account"}, "PL": {"catalog": "https://pl.melaleuca.com/productstore", "specials": "https://pl.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://pl.melaleuca.com/account/create-account"}, "LT": {"catalog": "https://lt.melaleuca.com/productstore", "specials": "https://lt.melaleuca.com/productstore/extra-savings", "plan": "", "join": "https://lt.melaleuca.com/account/create-account"}}, "defaultIso": "CN", "films": [{"id": "part1-company", "title": "part1-company", "src": "../assets/global/films/part1-company.mp4", "subs": "../assets/global/films/subs/part1-company/"}, {"id": "part2-products", "title": "part2-products", "src": "../assets/global/films/part2-products.mp4", "subs": "../assets/global/films/subs/part2-products/"}, {"id": "part3-membership", "title": "part3-membership", "src": "../assets/global/films/part3-membership.mp4", "subs": "../assets/global/films/subs/part3-membership/"}, {"id": "part4-director", "title": "part4-director", "src": "../assets/global/films/part4-director.mp4", "subs": "../assets/global/films/subs/part4-director/"}, {"id": "part5-start", "title": "part5-start", "src": "../assets/global/films/part5-start.mp4", "subs": "../assets/global/films/subs/part5-start/"}], "tracks": [{"code": "ko", "hl": "ko", "label": "한국어"}, {"code": "en", "hl": "en", "label": "English"}, {"code": "ja", "hl": "ja", "label": "日本語"}, {"code": "zhHant", "hl": "zh-Hant", "label": "繁體中文"}, {"code": "zhHans", "hl": "zh-Hans", "label": "简体中文"}, {"code": "es", "hl": "es", "label": "Español"}, {"code": "de", "hl": "de", "label": "Deutsch"}, {"code": "nl", "hl": "nl", "label": "Nederlands"}, {"code": "pl", "hl": "pl", "label": "Polski"}, {"code": "ms", "hl": "ms", "label": "Bahasa Melayu"}]},
-  ui: {"cuts.eyebrow": "各国四大快捷入口", "cuts.lead": "选择国家，直接打开该国官方站点的产品目录、本月活动与会员注册页面。", "cuts.catalog": "产品目录", "cuts.specials": "本月活动", "cuts.plan": "美悦会员", "cuts.join": "会员注册", "cuts.country": "国家", "cuts.note": "各链接均打开该国美乐家官方站点。活动、价格与制度以当地公告为准。", "cuts.alt": "官方站点", "films.eyebrow": "五集概览", "films.title": "五集短片看懂美乐家", "films.lead": "五集短片为英语旁白，共19分16秒。字幕按页面语言自动开启，也可自行切换。", "films.p1": "第1集 · 公司与理念", "films.p2": "第2集 · 日常产品", "films.p3": "第3集 · 会员制度", "films.p4": "第4集 · 晋升与奖励", "films.p5": "第5集 · 开始与全球团队", "films.subLabel": "字幕语言", "films.off": "关闭字幕", "films.note": "旁白为英语 · 收入不予保证 · 本站为独立事业者指南，非官方站点。", "films.part": "集", "films.nojs": "请开启 JavaScript 以播放影片。", "seven.eyebrow": "成功七步骤", "seven.title": "成功的七个步骤", "seven.lead": "这是经过验证的七项行动。按顺序做，新手也能走同样的路。", "seven.s1t": "列出认识的人", "seven.s1s": "家人、朋友、邻居、同事，先写下来。", "seven.s2t": "约好时间", "seven.s2s": "约15分钟见面谈谈。", "seven.s3t": "介绍概览", "seven.s3s": "用五集短片或官方资料介绍公司与制度。", "seven.s4t": "48小时内跟进", "seven.s4s": "回答问题，一起决定下一步。", "seven.s5t": "设定目标并庆祝", "seven.s5s": "写下30天目标，达成时一起庆祝。", "seven.s6t": "参加官方培训", "seven.s6s": "参加该国官方培训，并配合团队入门课。", "seven.s7t": "每天使用产品", "seven.s7s": "只有亲自使用的人，才能自然地讲给人听。", "team.eyebrow": "团队专区", "team.title": "团队访问码", "team.lead": "每位伙伴都有专属访问码。登录后，您的姓名与会员号会自动用于本页的邀请链接与咨询推荐人。", "team.code": "访问码", "team.login": "登入", "team.logout": "登出", "team.name": "姓名", "team.mid": "美乐家会员号", "team.save": "保存", "team.saved": "已保存，邀请链接已更新。", "team.plan": "使用方案", "team.bad": "请确认访问码。", "team.err": "暂时无法连接，请稍后再试。", "team.myLink": "我的邀请链接", "team.copy": "复制", "team.admin": "管理员", "team.adminTitle": "管理员 · 伙伴访问码", "team.key": "管理员密钥", "team.load": "载入清单", "team.add": "新增伙伴", "team.suspend": "停用", "team.resume": "重新启用", "team.planSet": "方案", "team.seat": "负责人席位", "team.seatSet": "指定为该国负责人", "team.seatClear": "取消负责人", "team.ok": "已完成。", "team.codeCopy": "复制访问码", "team.needCode": "请先输入访问码。", "price.eyebrow": "使用说明", "price.title": "目前团队成员全部免费", "price.lead": "目前团队成员均使用免费团队方案。付费方案上线前会先通知，在此之前不收取任何费用。", "price.free": "团队免费", "price.freeS": "现有成员，全部功能", "price.m": "每月15,000韩元", "price.mS": "约11美元 · 付费方案启用后", "price.a": "每年99,000韩元", "price.aS": "约72美元 · 付费方案启用后", "price.now": "目前适用", "price.soon": "准备中，暂不收费", "price.fx": "美元金额随汇率变动。", "ovr.eyebrow": "概览影片", "ovr.title": "五集概览", "ovr.lead": "五集英语旁白，共19分16秒，字幕按页面语言自动开启。", "cn.guideTitle": "美乐家爱心之家 · 产品体验与美悦会员指南", "cn.guideLead": "在中国，本站只介绍产品体验与美悦会员制度，不涉及招募或团队层级内容。", "cn.p1t": "美悦会员", "cn.p1s": "每月18点以上，较零售价优惠20%（2026年4月1日施行）", "cn.p2t": "产品体验", "cn.p2s": "可在健康生活馆亲自体验并接受咨询。", "cn.p3t": "官方咨询", "cn.p3s": "021-2607-4000 · www.melaleuca.com.cn", "cn.note": "涉及中国经营结构与奖励的内容，需以美乐家（中国）官方规定为准，本页不作说明。", "cuts.title": "选择国家，直接进入", "films.dur": "时长"},
+  ui: {"cuts.eyebrow": "各国四大快捷入口", "cuts.lead": "选择国家，直接打开该国官方站点的产品目录、本月活动与会员注册页面。", "cuts.catalog": "产品目录", "cuts.specials": "本月活动", "cuts.plan": "美悦会员", "cuts.join": "会员注册", "cuts.country": "国家", "cuts.note": "各链接均打开该国美乐家官方站点。活动、价格与制度以当地公告为准。", "cuts.alt": "官方站点", "films.eyebrow": "五集概览", "films.title": "五集短片看懂美乐家", "films.lead": "五集短片为英语旁白，共19分16秒。字幕按页面语言自动开启，也可自行切换。", "films.p1": "第1集 · 公司与理念", "films.p2": "第2集 · 日常产品", "films.p3": "第3集 · 会员制度", "films.p4": "第4集 · 晋升与奖励", "films.p5": "第5集 · 开始与全球团队", "films.subLabel": "字幕语言", "films.off": "关闭字幕", "films.note": "旁白为英语 · 收入不予保证 · 本站为独立事业者指南，非官方站点。", "films.part": "集", "films.nojs": "请开启 JavaScript 以播放影片。", "seven.eyebrow": "成功七步骤", "seven.title": "成功的七个步骤", "seven.lead": "这是经过验证的七项行动。按顺序做，新手也能走同样的路。", "seven.s1t": "列出认识的人", "seven.s1s": "家人、朋友、邻居、同事，先写下来。", "seven.s2t": "约好时间", "seven.s2s": "约15分钟见面谈谈。", "seven.s3t": "介绍概览", "seven.s3s": "用五集短片或官方资料介绍公司与制度。", "seven.s4t": "48小时内跟进", "seven.s4s": "回答问题，一起决定下一步。", "seven.s5t": "设定目标并庆祝", "seven.s5s": "写下30天目标，达成时一起庆祝。", "seven.s6t": "参加官方培训", "seven.s6s": "参加该国官方培训，并配合团队入门课。", "seven.s7t": "每天使用产品", "seven.s7s": "只有亲自使用的人，才能自然地讲给人听。", "team.eyebrow": "团队专区", "team.title": "团队访问码", "team.lead": "每位伙伴都有专属访问码。登录后，您的姓名与会员号会自动用于本页的邀请链接与咨询推荐人。", "team.code": "访问码", "team.login": "登入", "team.logout": "登出", "team.name": "姓名", "team.mid": "美乐家会员号", "team.save": "保存", "team.saved": "已保存，邀请链接已更新。", "team.plan": "使用方案", "team.bad": "请确认访问码。", "team.err": "暂时无法连接，请稍后再试。", "team.myLink": "我的邀请链接", "team.copy": "复制", "team.admin": "管理员", "team.adminTitle": "管理员 · 伙伴访问码", "team.key": "管理员密钥", "team.load": "载入清单", "team.add": "新增伙伴", "team.suspend": "停用", "team.resume": "重新启用", "team.planSet": "方案", "team.seat": "负责人席位", "team.seatSet": "指定为该国负责人", "team.seatClear": "取消负责人", "team.ok": "已完成。", "team.codeCopy": "复制访问码", "team.needCode": "请先输入访问码。", "price.eyebrow": "使用说明", "price.title": "目前团队成员全部免费", "price.lead": "目前团队成员均使用免费团队方案。付费方案上线前会先通知，在此之前不收取任何费用。", "price.free": "团队免费", "price.freeS": "现有成员，全部功能", "price.m": "每月15,000韩元", "price.mS": "约11美元 · 付费方案启用后", "price.a": "每年99,000韩元", "price.aS": "约72美元 · 付费方案启用后", "price.now": "目前适用", "price.soon": "准备中，暂不收费", "price.fx": "美元金额随汇率变动。", "ovr.eyebrow": "概览影片", "ovr.title": "五集概览", "ovr.lead": "五集英语旁白，共19分16秒，字幕按页面语言自动开启。", "cn.guideTitle": "美乐家爱心之家 · 产品体验与美悦会员指南", "cn.guideLead": "在中国，本站只介绍产品体验与美悦会员制度，不涉及招募或团队层级内容。", "cn.p1t": "美悦会员", "cn.p1s": "每月18点以上，较零售价优惠20%（2026年4月1日施行）", "cn.p2t": "产品体验", "cn.p2s": "可在健康生活馆亲自体验并接受咨询。", "cn.p3t": "官方咨询", "cn.p3s": "021-2607-4000 · www.melaleuca.com.cn", "cn.note": "涉及中国经营结构与奖励的内容，需以美乐家（中国）官方规定为准，本页不作说明。", "cuts.title": "选择国家，直接进入", "films.dur": "时长", "subcar.prev": "上一种语言", "subcar.next": "下一种语言"},
   lib: {"view": "立即开启", "download": "下载", "close": "关闭", "fit": "Fit", "fullscreen": "Full screen", "loading": "Opening…", "error": "Couldn't open this file", "retry": "Try again", "page": "Page", "prev": "Previous page", "next": "Next page", "zoomIn": "Zoom in", "zoomOut": "Zoom out", "docs": "documents", "events": "events", "video": "Video", "image": "Image", "december": "See December benefits", "source": "Source", "original": "Original"},
   fn: "https://melaleuca-sarangbang.netlify.app/.netlify/functions",
   i18n: {
@@ -3329,6 +3372,137 @@ window.SB = {
       }
     }
   });
+})();
+
+/* 자막 언어 carousel (2026-12-09).
+   The language chip rows moved above their film, so they are a real carousel now:
+   side arrows step the track, the dots under it show where it is, the track swipes
+   with scroll-snap, and the page's own language is brought into view on load.
+   There is deliberately no auto-advance — a language must never change on its own.
+   The chips keep their own click behaviour (data-href -> that language's page,
+   data-l -> subtitle track); nothing here touches or cancels those clicks. */
+(function () {
+  "use strict";
+
+  function init(root) {
+    if (!root || root.__lc) return;
+    var track = root.querySelector("[data-sub-track]");
+    if (!track) return;
+    var chips = [];
+    for (var i = 0; i < track.children.length; i++) {
+      if (track.children[i].tagName === "BUTTON") chips.push(track.children[i]);
+    }
+    if (!chips.length) return;
+    root.__lc = true;
+
+    var prev = root.querySelector("[data-sub-prev]");
+    var next = root.querySelector("[data-sub-next]");
+    var dotBox = root.querySelector("[data-sub-dots]");
+    var dots = [];
+
+    if (dotBox) {
+      chips.forEach(function (chip, idx) {
+        var d = document.createElement("button");
+        d.type = "button";
+        d.className = "sdot";
+        d.setAttribute("aria-label", (chip.textContent || "").trim());
+        d.addEventListener("click", function () { to(idx); });
+        dotBox.appendChild(d);
+        dots.push(d);
+      });
+    }
+
+    function maxLeft() { return Math.max(0, track.scrollWidth - track.clientWidth); }
+
+    function leftOf(idx) {
+      return chips[idx].getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft;
+    }
+
+    function scrollToLeft(x, smooth) {
+      x = Math.max(0, Math.min(maxLeft(), x));
+      if (smooth && track.scrollTo) {
+        try { track.scrollTo({ left: x, behavior: "smooth" }); return; } catch (e) {}
+      }
+      track.scrollLeft = x;
+    }
+
+    function to(idx, smooth) {
+      scrollToLeft(leftOf(idx) - 2, smooth !== false);
+    }
+
+    function current() {
+      var x = track.scrollLeft, best = 0, bd = Infinity;
+      for (var k = 0; k < chips.length; k++) {
+        var d = Math.abs(leftOf(k) - x);
+        if (d < bd) { bd = d; best = k; }
+      }
+      if (x >= maxLeft() - 2) best = chips.length - 1;
+      return best;
+    }
+
+    function paint() {
+      var fits = maxLeft() < 4;
+      root.classList.toggle("fits", fits);
+      if (dotBox) dotBox.hidden = fits || chips.length < 2;
+      if (prev) { prev.hidden = fits; prev.disabled = track.scrollLeft <= 3; }
+      if (next) { next.hidden = fits; next.disabled = track.scrollLeft >= maxLeft() - 3; }
+      if (fits || !dots.length) return;
+      var cur = current();
+      for (var k = 0; k < dots.length; k++) {
+        dots[k].classList.toggle("on", k === cur);
+        if (k === cur) dots[k].setAttribute("aria-current", "true");
+        else dots[k].removeAttribute("aria-current");
+      }
+    }
+
+    function step(dir) {
+      var w = Math.max(90, Math.round(track.clientWidth * 0.8));
+      scrollToLeft(track.scrollLeft + dir * w, true);
+    }
+
+    if (prev) prev.addEventListener("click", function () { step(-1); });
+    if (next) next.addEventListener("click", function () { step(1); });
+
+    var raf = 0;
+    track.addEventListener("scroll", function () {
+      if (raf) return;
+      raf = requestAnimationFrame(function () { raf = 0; paint(); });
+    }, { passive: true });
+
+    track.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
+      else if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
+    });
+
+    window.addEventListener("resize", paint);
+
+    /* show the language this page is already in, without scrolling the page itself */
+    var onChip = track.querySelector("button.on");
+    var putInView = function () {
+      if (!onChip) return;
+      var idx = chips.indexOf(onChip);
+      if (idx < 0) return;
+      var l = leftOf(idx);
+      if (l > track.scrollLeft + track.clientWidth - 8 || l < track.scrollLeft) {
+        scrollToLeft(l - 2, false);
+      }
+    };
+    putInView();
+    paint();
+    setTimeout(function () { putInView(); paint(); }, 350);
+    setTimeout(function () { putInView(); paint(); }, 1200);
+    window.addEventListener("load", function () { putInView(); paint(); });
+  }
+
+  function scan() {
+    var rows = document.querySelectorAll("[data-subcar]");
+    for (var i = 0; i < rows.length; i++) init(rows[i]);
+  }
+
+  scan();
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", scan);
+  }
 })();
 </script>
 <script src="../assets/global/presenter.js" defer></script>
