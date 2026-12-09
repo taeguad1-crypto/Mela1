@@ -221,6 +221,7 @@ video::cue{background:rgba(6,24,17,.74);color:#FDFBF2;font-size:15px;line-height
 .subov span{display:none;max-width:100%;background:rgba(6,24,17,.82);color:#FDFBF2;border:1px solid rgba(231,213,172,.18);border-radius:11px;padding:6px 9px;font-family:var(--sans);font-size:13px;line-height:1.4;text-align:center;white-space:pre-line;text-shadow:0 1px 2px rgba(0,0,0,.55);box-shadow:0 6px 18px rgba(0,0,0,.28)}
 .subov.on span{display:inline-block}
 .filmp .subov{padding-top:8px}
+.player .snd{position:absolute;right:10px;bottom:10px;z-index:6;border:1px solid rgba(231,213,172,.9);border-radius:999px;padding:6px 12px;font-size:11px;font-weight:800;color:#20180A;background:rgba(231,213,172,.92);box-shadow:0 4px 12px rgba(0,0,0,.3)}
 @media(min-width:700px){.subov span{font-size:14px}}
 section[id],div[id]{scroll-margin-top:74px}
 
@@ -652,6 +653,7 @@ footer b{color:#EFEBDD}
 <track kind="subtitles" srclang="ms" label="Bahasa Melayu" src="../assets/global/subs/ms.vtt">
             </video>
             <div class="subov" aria-live="polite"><span></span></div>
+            <button class="snd" id="soundBtn" type="button" aria-label="开启声音">开启声音</button>
           </div>
         </div>
         <div class="subchips" id="subChips"><button data-href="https://taeguad1-crypto.github.io/Mela1/">한국어</button><button data-href="https://taeguad1-crypto.github.io/Mela1/en/">English</button><button data-href="https://taeguad1-crypto.github.io/Mela1/ja/">日本語</button><button data-href="https://taeguad1-crypto.github.io/Mela1/zh-tw/">繁體中文</button><button data-href="https://taeguad1-crypto.github.io/Mela1/zh-cn/" class="on">简体中文</button><button data-href="https://taeguad1-crypto.github.io/Mela1/es/">Español</button><button data-href="https://taeguad1-crypto.github.io/Mela1/de/">Deutsch</button><button data-href="https://taeguad1-crypto.github.io/Mela1/nl/">Nederlands</button><button data-href="https://taeguad1-crypto.github.io/Mela1/pl/">Polski</button><button data-href="https://taeguad1-crypto.github.io/Mela1/ms/">Bahasa Melayu</button></div>
